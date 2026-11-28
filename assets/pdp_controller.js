@@ -445,7 +445,7 @@
 
   const bustUrl = (u) => {
     if (!u) return '';
-    const v = '20261127_v42_single_swatch_fix';
+    const v = '20261128_v45_image_defects_and_swatches_fix_image_defects_and_swatches_fix';
     return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
   };
 
@@ -517,12 +517,12 @@
       else if (Array.isArray(product.images) && product.images[0]) colorImgs.push(product.images[0]);
     }
 
-    // 2. Append 5-part visual showcase:
+    // 2. Append 5-part visual showcase (lifestyle model, 45-degree angle, macro craftsmanship, drop defense, EDC flatlay):
     // If this color has dedicated showcase images, append them.
-    // Otherwise, append product.showcase ONLY if single-color OR if this is the primary/default color matching the showcase assets.
+    // Otherwise, append product.showcase so every variant has rich visual storytelling.
     const showcaseImgs = (color && Array.isArray(color.showcase) && color.showcase.length > 0)
       ? color.showcase
-      : (!hasMultipleColors || (product.colors && product.colors[0] && color && ((color.name || '').trim().toLowerCase() === (product.colors[0].name || '').trim().toLowerCase())))
+      : (product.showcase && Array.isArray(product.showcase) && product.showcase.length > 0)
         ? product.showcase
         : null;
 
@@ -534,18 +534,20 @@
       });
     }
 
-    // 3. Append bare packshot (structure view) if available, and strictly exclude legacy /extra/ fantasy visuals
-    if (!hasMultipleColors && Array.isArray(product.images)) {
+    // 3. Append additional product images (bare packshot structure view, or authentic product detail photos)
+    if (Array.isArray(product.images)) {
       product.images.forEach(img => {
-        if (img && !colorImgs.includes(img) && !img.includes('/extra/')) colorImgs.push(img);
-      });
-    } else if (hasMultipleColors && Array.isArray(product.images)) {
-      if (color && color.image) {
-        const bareImg = color.image.replace('01_packshot', '02_packshot_bare');
-        if (product.images.includes(bareImg) && !colorImgs.includes(bareImg)) {
-          colorImgs.push(bareImg);
+        if (!img || colorImgs.includes(img)) return;
+        // If product has no 5-part showcase, include all authentic product gallery images
+        if (!product.showcase || product.showcase.length === 0) {
+          colorImgs.push(img);
+        } else {
+          // If showcase exists, include bare packshot if available
+          if (img.includes('02_packshot_bare') || img.includes('_bare')) {
+            colorImgs.push(img);
+          }
         }
-      }
+      });
     }
 
     return colorImgs.length > 0 ? colorImgs : (product.primary_image ? [product.primary_image] : []);
@@ -1801,18 +1803,22 @@
       // Color Swatches Palette: Show for all products with colors (>= 1) so single-color items also show their luxury swatch
       let paletteHtml = '';
       if (p.colors && p.colors.length >= 1) {
-        const cols = p.colors;
-        const visible = cols.slice(0, 3);
-        const remaining = cols.length - 3;
-        
+        let displayColors = [...p.colors];
         let defaultIdx = 0;
         if (p.primary_image) {
           const match = p.colors.findIndex(c => c.image === p.primary_image);
           if (match >= 0) defaultIdx = match;
         }
+        if (defaultIdx > 0 && defaultIdx < displayColors.length) {
+          const [activeC] = displayColors.splice(defaultIdx, 1);
+          displayColors.unshift(activeC);
+          defaultIdx = 0;
+        }
+        const visible = displayColors.slice(0, 3);
+        const remaining = displayColors.length - 3;
 
         const dots = visible.map((c, i) => `
-          <span class="color-dot ${i === defaultIdx ? 'active' : ''}" 
+          <span class="color-dot ${i === 0 ? 'active' : ''}" 
                 style="background-color: ${c.hex || c.value || '#18181B'};" 
                 title="${c.name}"
                 ${c.image ? `data-color-img="${c.image}"` : ''}></span>

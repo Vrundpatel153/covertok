@@ -799,18 +799,24 @@
     // Cache buster to ensure clients and CDNs immediately receive freshly updated packshots
     const bustUrl = (u) => {
       if (!u) return '';
-      const v = '20261127_v42_single_swatch_fix';
+      const v = '20261128_v45_image_defects_and_swatches_fix_image_defects_and_swatches_fix';
       return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
     };
 
     // Color Swatches Palette: Show for all products with colors (>= 1) so single-color items also display their luxury swatch
     let paletteHtml = '';
     if (hasColors && product.colors.length >= 1) {
-      const cols = product.colors;
-      const visible = cols.slice(0, 3);
-      const remaining = cols.length - 3;
+      // Ensure default/active color is always first among visible swatches
+      let displayColors = [...product.colors];
+      if (defaultColorIdx > 0 && defaultColorIdx < displayColors.length) {
+        const [activeC] = displayColors.splice(defaultColorIdx, 1);
+        displayColors.unshift(activeC);
+        defaultColorIdx = 0;
+      }
+      const visible = displayColors.slice(0, 3);
+      const remaining = displayColors.length - 3;
       const dots = visible.map((c, i) => `
-        <span class="color-dot ${i === defaultColorIdx ? 'active' : ''}" 
+        <span class="color-dot ${i === 0 ? 'active' : ''}" 
               style="background-color: ${c.hex || c.value || '#18181B'};" 
               title="${c.name}"
               ${c.image ? `data-color-img="${bustUrl(c.image)}"` : ''}></span>
