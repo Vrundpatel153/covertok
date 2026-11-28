@@ -21,8 +21,9 @@
     
     let displayColors = [...colors];
     let defaultColorIdx = 0;
-    if (p.primary_image) {
-      const matchIdx = colors.findIndex(c => c.image === p.primary_image);
+    const cleanPrimary = (p.primary_image || '').split('?')[0];
+    if (cleanPrimary) {
+      const matchIdx = colors.findIndex(c => ((c.image || c.img || '').split('?')[0]) === cleanPrimary);
       if (matchIdx >= 0) defaultColorIdx = matchIdx;
     }
     if (defaultColorIdx > 0 && defaultColorIdx < displayColors.length) {
@@ -35,14 +36,17 @@
 
     return `
       <div class="product-color-palette" style="display: flex; align-items: center; gap: 4px;">
-        ${visibleColors.map((c, i) => `
-          <span class="color-swatch-dot ${i === 0 ? 'active' : ''}" 
-                style="background-color: ${c.hex || c.value || '#18181B'}; width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1.5px solid ${i === 0 ? '#171513' : '#E5E7EB'}; box-shadow: 0 1px 2px rgba(0,0,0,0.06); cursor: pointer;"
-                title="${c.name}"
-                data-img="${c.image || ''}"
-                onclick="event.stopPropagation(); const img = document.getElementById('${targetImgId}'); if (img && this.dataset.img) { img.src = this.dataset.img; this.parentElement.querySelectorAll('.color-swatch-dot').forEach(d => { d.classList.remove('active'); d.style.borderColor = '#E5E7EB'; }); this.classList.add('active'); this.style.borderColor = '#171513'; }">
-          </span>
-        `).join('')}
+        ${visibleColors.map((c, i) => {
+          const cImg = c.image || c.img || '';
+          return `
+            <span class="color-swatch-dot ${i === 0 ? 'active' : ''}" 
+                  style="background-color: ${c.hex || c.value || '#18181B'}; width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 1.5px solid ${i === 0 ? '#171513' : '#E5E7EB'}; box-shadow: 0 1px 2px rgba(0,0,0,0.06); cursor: pointer;"
+                  title="${c.name}"
+                  data-img="${cImg}"
+                  onclick="event.stopPropagation(); const img = document.getElementById('${targetImgId}'); if (img && this.dataset.img) { img.src = this.dataset.img; this.parentElement.querySelectorAll('.color-swatch-dot').forEach(d => { d.classList.remove('active'); d.style.borderColor = '#E5E7EB'; }); this.classList.add('active'); this.style.borderColor = '#171513'; }">
+            </span>
+          `;
+        }).join('')}
         ${remainingColors > 0 ? `<span style="font-size: 0.68rem; font-weight: 700; color: #8C827A; margin-left: 2px;">+${remainingColors}</span>` : ''}
       </div>
     `;

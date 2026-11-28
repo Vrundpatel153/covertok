@@ -445,7 +445,7 @@
 
   const bustUrl = (u) => {
     if (!u) return '';
-    const v = '20261128_v45_image_defects_and_swatches_fix_image_defects_and_swatches_fix';
+    const v = '20261128_v46_all_defects_and_swatches_fixed_image_defects_and_swatches_fix';
     return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
   };
 
@@ -502,7 +502,8 @@
 
     // 1. Collect this selected color's dedicated images strictly
     const colorImgs = [];
-    if (color && color.image) colorImgs.push(color.image);
+    const mainColorImg = (color && (color.image || color.img)) ? (color.image || color.img) : null;
+    if (mainColorImg) colorImgs.push(mainColorImg);
     if (color && Array.isArray(color.images)) {
       color.images.forEach(img => {
         if (img && !colorImgs.includes(img)) {
@@ -534,18 +535,26 @@
       });
     }
 
-    // 3. Append additional product images (bare packshot structure view, or authentic product detail photos)
+    // 3. Append additional authentic product detail photos (bare packshot, craftsmanship, extra packaging views):
+    // For charms, accessories, powerbanks, chargers: populate extra photos so gallery has rich thumbnails (4-6+)
     if (Array.isArray(product.images)) {
-      product.images.forEach(img => {
-        if (!img || colorImgs.includes(img)) return;
-        // If product has no 5-part showcase, include all authentic product gallery images
-        if (!product.showcase || product.showcase.length === 0) {
-          colorImgs.push(img);
-        } else {
-          // If showcase exists, include bare packshot if available
-          if (img.includes('02_packshot_bare') || img.includes('_bare')) {
-            colorImgs.push(img);
+      // Find other colors' packshots to avoid mixing up other color variants
+      const otherColorPackshots = new Set();
+      if (Array.isArray(product.colors)) {
+        product.colors.forEach(c => {
+          if (color && c.name && color.name && c.name.trim().toLowerCase() !== color.name.trim().toLowerCase()) {
+            const ci = c.image || c.img;
+            if (ci) otherColorPackshots.add(ci);
+            if (Array.isArray(c.images)) c.images.forEach(x => otherColorPackshots.add(x));
           }
+        });
+      }
+
+      product.images.forEach(img => {
+        if (!img || colorImgs.includes(img) || otherColorPackshots.has(img)) return;
+        // Include extra views, bare packshot, or craftsmanship angles
+        if (img.includes('/extra/') || img.includes('/showcase/') || img.includes('02_packshot_bare') || img.includes('_bare') || !product.showcase || product.showcase.length === 0) {
+          colorImgs.push(img);
         }
       });
     }
@@ -658,7 +667,7 @@
         <button type="button" 
           class="pdp-color-swatch ${(selectedColor ? (c.name || '').trim().toLowerCase() === (selectedColor.name || '').trim().toLowerCase() : idx === 0) ? 'active' : ''}" 
           data-color="${c.name}" 
-          data-img="${c.image || (c.images && c.images[0])}"
+          data-img="${c.image || c.img || (c.images && c.images[0])}"
           title="${c.name}"
           aria-label="${c.name}">
           <span class="swatch-circle" style="background: ${c.hex || c.value || '#18181B'};"></span>
@@ -672,7 +681,7 @@
 
           const cName = swatch.getAttribute('data-color');
           const cImg = swatch.getAttribute('data-img');
-          selectedColor = product.colors.find(c => c.name === cName) || { name: cName, image: cImg };
+          selectedColor = product.colors.find(c => (c.name || '').trim().toLowerCase() === (cName || '').trim().toLowerCase()) || { name: cName, image: cImg };
 
           if (colorLabel) colorLabel.textContent = cName;
           if (stickyColor) stickyColor.textContent = cName;
@@ -1806,7 +1815,8 @@
         let displayColors = [...p.colors];
         let defaultIdx = 0;
         if (p.primary_image) {
-          const match = p.colors.findIndex(c => c.image === p.primary_image);
+          const cleanP = p.primary_image.split('?')[0];
+          const match = p.colors.findIndex(c => ((c.image || c.img || '').split('?')[0]) === cleanP);
           if (match >= 0) defaultIdx = match;
         }
         if (defaultIdx > 0 && defaultIdx < displayColors.length) {
@@ -1817,12 +1827,15 @@
         const visible = displayColors.slice(0, 3);
         const remaining = displayColors.length - 3;
 
-        const dots = visible.map((c, i) => `
-          <span class="color-dot ${i === 0 ? 'active' : ''}" 
-                style="background-color: ${c.hex || c.value || '#18181B'};" 
-                title="${c.name}"
-                ${c.image ? `data-color-img="${c.image}"` : ''}></span>
-        `).join('');
+        const dots = visible.map((c, i) => {
+          const cImg = c.image || c.img || '';
+          return `
+            <span class="color-dot ${i === 0 ? 'active' : ''}" 
+                  style="background-color: ${c.hex || c.value || '#18181B'};" 
+                  title="${c.name}"
+                  ${cImg ? `data-color-img="${cImg}"` : ''}></span>
+          `;
+        }).join('');
         const morePill = remaining > 0 ? `<span class="color-more-pill">+${remaining}</span>` : '';
         paletteHtml = `
           <div class="product-color-palette" aria-label="Available Colors">

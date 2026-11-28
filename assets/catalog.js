@@ -776,13 +776,17 @@
     const hasColors = product.colors && product.colors.length > 0;
     
     // Globally match default color swatch to product's actual primary image
+    const cleanPrimary = (product.primary_image || '').split('?')[0];
     let defaultColorIdx = 0;
-    if (hasColors && product.primary_image) {
-      const matchIdx = product.colors.findIndex(c => c.image === product.primary_image);
+    if (hasColors && cleanPrimary) {
+      const matchIdx = product.colors.findIndex(c => {
+        const cImg = (c.image || c.img || '').split('?')[0];
+        return cImg === cleanPrimary;
+      });
       if (matchIdx >= 0) defaultColorIdx = matchIdx;
     }
     const defaultColor = hasColors ? product.colors[defaultColorIdx] : null;
-    const initialImg = (defaultColor && defaultColor.image) ? defaultColor.image : (product.primary_image || '');
+    const initialImg = (defaultColor && (defaultColor.image || defaultColor.img)) ? (defaultColor.image || defaultColor.img) : (product.primary_image || '');
 
     // Clean Discount Pill Only (No arbitrary text labeling)
     let badgeHtml = '';
@@ -799,7 +803,7 @@
     // Cache buster to ensure clients and CDNs immediately receive freshly updated packshots
     const bustUrl = (u) => {
       if (!u) return '';
-      const v = '20261128_v45_image_defects_and_swatches_fix_image_defects_and_swatches_fix';
+      const v = '20261128_v46_all_defects_and_swatches_fixed';
       return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
     };
 
@@ -815,12 +819,15 @@
       }
       const visible = displayColors.slice(0, 3);
       const remaining = displayColors.length - 3;
-      const dots = visible.map((c, i) => `
-        <span class="color-dot ${i === 0 ? 'active' : ''}" 
-              style="background-color: ${c.hex || c.value || '#18181B'};" 
-              title="${c.name}"
-              ${c.image ? `data-color-img="${bustUrl(c.image)}"` : ''}></span>
-      `).join('');
+      const dots = visible.map((c, i) => {
+        const cImg = c.image || c.img || '';
+        return `
+          <span class="color-dot ${i === 0 ? 'active' : ''}" 
+                style="background-color: ${c.hex || c.value || '#18181B'};" 
+                title="${c.name}"
+                ${cImg ? `data-color-img="${bustUrl(cImg)}"` : ''}></span>
+        `;
+      }).join('');
       const morePill = remaining > 0 ? `<span class="color-more-pill"><span class="more-pc">+${remaining} more</span><span class="more-mob">+${remaining}</span></span>` : '';
       paletteHtml = `
         <div class="product-color-palette" aria-label="Available Colors">
