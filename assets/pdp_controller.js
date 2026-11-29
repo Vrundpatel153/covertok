@@ -447,7 +447,7 @@
 
   const bustUrl = (u) => {
     if (!u) return '';
-    const v = '20261129_v48_full_bleed_live';
+    const v = '20261129_v49_glow_sand_pearl_bow_minimal_banners';
     return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
   };
 
