@@ -17,6 +17,8 @@
   let selectedBundleItems = [];
 
   function initPDP() {
+    window.CovertokProducts = window.CovertokProducts || window.PRODUCTS;
+    window.PRODUCTS = window.PRODUCTS || window.CovertokProducts;
     if (!window.CovertokProducts || !window.CovertokProducts.length) {
       console.warn('CovertokProducts not ready');
       return;

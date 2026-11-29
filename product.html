@@ -26,8 +26,11 @@
     // Synchronous Pre-Bootstrap: Universal Product Resolver supporting paths, handles, slugs, and IDs
     (function() {
       try {
+        window.CovertokProducts = window.CovertokProducts || window.PRODUCTS;
+        window.PRODUCTS = window.PRODUCTS || window.CovertokProducts;
         function resolveProduct() {
-          if (!window.CovertokProducts || !window.CovertokProducts.length) return null;
+          var prods = window.CovertokProducts || window.PRODUCTS;
+          if (!prods || !prods.length) return null;
           var params = new URLSearchParams(window.location.search);
           var handleParam = params.get('handle');
           var idParam = params.get('id') || params.get('prodId');
