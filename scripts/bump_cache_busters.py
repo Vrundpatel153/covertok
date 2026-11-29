@@ -1,12 +1,11 @@
-import os, re
+import os
 
-old_cb = "20261128_v46_all_defects_and_swatches_fixed_image_defects_and_swatches_fix"
-new_cb = "20261129_v47_full_1_1_bleed_no_space"
+old_cb = "20261129_v47_full_1_1_bleed_no_space"
+new_cb = "20261129_v48_full_bleed_live"
 
 updated_files = []
 
 for root, dirs, files in os.walk('.'):
-    # Skip git, brain, node_modules
     if any(x in root for x in ['.git', '.gemini', 'node_modules', 'scripts/test_out']):
         continue
     for f in files:

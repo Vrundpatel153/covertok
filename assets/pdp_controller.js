@@ -447,7 +447,7 @@
 
   const bustUrl = (u) => {
     if (!u) return '';
-    const v = '20261129_v47_full_1_1_bleed_no_space';
+    const v = '20261129_v48_full_bleed_live';
     return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
   };
 
