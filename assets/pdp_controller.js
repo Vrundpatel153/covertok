@@ -447,7 +447,7 @@
 
   const bustUrl = (u) => {
     if (!u) return '';
-    const v = '20261129_v49_glow_sand_pearl_bow_minimal_banners';
+    const v = '20261129_v51';
     return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
   };
 
@@ -502,27 +502,48 @@
       }
     }
 
-    // 1. Collect this selected color's dedicated images strictly
-    const colorImgs = [];
+    // Extract selected color folder slug (e.g. 'wine-red' from 'assets/products/.../wine-red/01_packshot.webp')
     const mainColorImg = (color && (color.image || color.img)) ? (color.image || color.img) : null;
-    if (mainColorImg) colorImgs.push(mainColorImg);
+    const selectedFolder = (() => {
+      if (!mainColorImg) return '';
+      const segs = mainColorImg.split('?')[0].split('/');
+      return segs.length >= 2 ? segs[segs.length - 2] : '';
+    })();
+
+    // 1. Collect this selected color's dedicated images strictly in proper order (packshot -> variant gallery -> same-folder angles)
+    const colorImgs = [];
+    const pushUnique = (img) => {
+      if (img && !colorImgs.includes(img)) colorImgs.push(img);
+    };
+
+    if (mainColorImg) pushUnique(mainColorImg);
     if (color && Array.isArray(color.images)) {
-      color.images.forEach(img => {
-        if (img && !colorImgs.includes(img)) {
-          colorImgs.push(img);
+      color.images.forEach(pushUnique);
+    }
+
+    // Include additional images in product.images ONLY if they belong to the same color folder (never other colors' extra/lifestyle!)
+    if (Array.isArray(product.images)) {
+      if (hasMultipleColors) {
+        if (selectedFolder && selectedFolder !== 'extra' && selectedFolder !== 'showcase') {
+          product.images.forEach(img => {
+            if (img && img.includes(`/${selectedFolder}/`)) {
+              pushUnique(img);
+            }
+          });
         }
-      });
+      } else {
+        if (product.primary_image) pushUnique(product.primary_image);
+        product.images.forEach(pushUnique);
+      }
     }
 
     // Fallback to primary image if no color packshot
     if (colorImgs.length === 0) {
-      if (product.primary_image) colorImgs.push(product.primary_image);
-      else if (Array.isArray(product.images) && product.images[0]) colorImgs.push(product.images[0]);
+      if (product.primary_image) pushUnique(product.primary_image);
+      else if (Array.isArray(product.images) && product.images[0]) pushUnique(product.images[0]);
     }
 
-    // 2. Append 5-part visual showcase (lifestyle model, 45-degree angle, macro craftsmanship, drop defense, EDC flatlay):
-    // If this color has dedicated showcase images, append them.
-    // Otherwise, append product.showcase so every variant has rich visual storytelling.
+    // 2. Append editorial visual showcase images (product-wide or color-specific showcase, placed after selected color shots)
     const showcaseImgs = (color && Array.isArray(color.showcase) && color.showcase.length > 0)
       ? color.showcase
       : (product.showcase && Array.isArray(product.showcase) && product.showcase.length > 0)
@@ -530,35 +551,7 @@
         : null;
 
     if (Array.isArray(showcaseImgs) && showcaseImgs.length > 0) {
-      showcaseImgs.forEach(img => {
-        if (img && !colorImgs.includes(img)) {
-          colorImgs.push(img);
-        }
-      });
-    }
-
-    // 3. Append additional authentic product detail photos (bare packshot, craftsmanship, extra packaging views):
-    // For charms, accessories, powerbanks, chargers: populate extra photos so gallery has rich thumbnails (4-6+)
-    if (Array.isArray(product.images)) {
-      // Find other colors' packshots to avoid mixing up other color variants
-      const otherColorPackshots = new Set();
-      if (Array.isArray(product.colors)) {
-        product.colors.forEach(c => {
-          if (color && c.name && color.name && c.name.trim().toLowerCase() !== color.name.trim().toLowerCase()) {
-            const ci = c.image || c.img;
-            if (ci) otherColorPackshots.add(ci);
-            if (Array.isArray(c.images)) c.images.forEach(x => otherColorPackshots.add(x));
-          }
-        });
-      }
-
-      product.images.forEach(img => {
-        if (!img || colorImgs.includes(img) || otherColorPackshots.has(img)) return;
-        // Include extra views, bare packshot, or craftsmanship angles
-        if (img.includes('/extra/') || img.includes('/showcase/') || img.includes('02_packshot_bare') || img.includes('_bare') || !product.showcase || product.showcase.length === 0) {
-          colorImgs.push(img);
-        }
-      });
+      showcaseImgs.forEach(pushUnique);
     }
 
     return colorImgs.length > 0 ? colorImgs : (product.primary_image ? [product.primary_image] : []);
