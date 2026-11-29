@@ -1,4 +1,4 @@
-window.PRODUCTS = [
+window.CovertokProducts = [
   {
     "id": "10017625375018",
     "handle": "premium-magnetic-phone-holder-with-360-rotation-strong-adhesive-mount",
@@ -13507,3 +13507,4 @@ window.PRODUCTS = [
     ]
   }
 ];
+window.PRODUCTS = window.CovertokProducts;
