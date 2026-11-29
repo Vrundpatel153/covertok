@@ -58337,12 +58337,14 @@ body.mobile-nav-open {
   grid-row: auto !important;
   opacity: 0 !important;
   pointer-events: none !important;
-  transition: opacity 0.35s ease !important;
+  transform: scale(1.015) !important;
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1) !important;
 }
 
 .bento-slideshow-stage .bento-card.is-active {
   opacity: 1 !important;
   pointer-events: auto !important;
+  transform: scale(1) !important;
   z-index: 2 !important;
 }
 
