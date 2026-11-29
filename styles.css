@@ -22395,7 +22395,7 @@ a.footer-contact-main:hover {
 
 
 
-  background: #0E0F12 url('assets/combo/combo_master_stage.png') no-repeat center bottom / cover;
+  background: #FFFFFF url('assets/combo/combo_master_stage.png?v=20261129_v54') no-repeat center bottom / cover;
 
 
 
@@ -22403,11 +22403,11 @@ a.footer-contact-main:hover {
 
 
 
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(0, 0, 0, 0.08);
 
 
 
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
 
 
 
@@ -22427,7 +22427,7 @@ a.footer-contact-main:hover {
 
 
 
-  background: #0E0F12 url('assets/combo/combo_master_stage.png') no-repeat center bottom / cover;
+  background: #FFFFFF url('assets/combo/combo_master_stage.png?v=20261129_v54') no-repeat center bottom / cover;
 
 
 
@@ -22579,7 +22579,7 @@ a.footer-contact-main:hover {
 
 
 
-  color: rgba(255, 255, 255, 0.95);
+  color: #71717A;
 
 
 
@@ -22639,7 +22639,7 @@ a.footer-contact-main:hover {
 
 
 
-  color: #FFFFFF;
+  color: #0E0F12;
 
 
 
@@ -22655,7 +22655,7 @@ a.footer-contact-main:hover {
 
 
 
-  color: #FFFFFF;
+  color: #C59B27;
 
 
 
@@ -22663,7 +22663,7 @@ a.footer-contact-main:hover {
 
 
 
-  -webkit-text-fill-color: #FFFFFF;
+  -webkit-text-fill-color: #C59B27;
 
 
 
@@ -22699,7 +22699,7 @@ a.footer-contact-main:hover {
 
 
 
-  color: #FFFFFF;
+  color: #27272A;
 
 
 
@@ -22735,7 +22735,7 @@ a.footer-contact-main:hover {
 
 
 
-  color: #FFFFFF;
+  color: #0E0F12;
 
 
 
@@ -25128,611 +25128,206 @@ a.footer-contact-main:hover {
 
 
 
-  .combo-container {
-
-
-
+    .combo-container {
     width: 100% !important;
-
-
-
     max-width: 100% !important;
-
-
-
     height: auto !important;
-
-
-
     min-height: auto !important;
-
-
-
     aspect-ratio: auto !important;
-
-
-
     display: flex !important;
-
-
-
     flex-direction: column !important;
-
-
-
     align-items: center !important;
-
-
-
-    padding: 24px 16px 28px 16px !important;
-
-
-
+    padding: 20px 14px 22px 14px !important;
     position: relative !important;
-
-
-
     background: #0E0F12 !important;
-
-
-
     border-radius: 24px !important;
-
-
-
     border: 1px solid rgba(255, 255, 255, 0.08) !important;
-
-
-
     box-shadow: 0 12px 36px rgba(0, 0, 0, 0.2) !important;
-
-
-
     box-sizing: border-box !important;
-
-
-
     overflow: hidden !important;
-
-
-
   }
-
-
-
-
-
-
 
   .combo-header-brand {
-
-
-
     position: static !important;
-
-
-
     text-align: center !important;
-
-
-
     align-items: center !important;
-
-
-
-    margin-bottom: 12px !important;
-
-
-
+    margin-bottom: 6px !important;
     order: 1 !important;
-
-
-
   }
-
-
-
-
-
-
 
   .combo-eyebrow {
-
-
-
-    font-size: 0.85rem !important;
-
-
-
+    font-size: 0.72rem !important;
+    letter-spacing: 0.16em !important;
     margin-bottom: 2px !important;
-
-
-
+    color: rgba(255, 255, 255, 0.7) !important;
   }
-
-
-
-
-
-
 
   .combo-title {
-
-
-
-    font-size: 3.2rem !important;
-
-
-
-    margin-bottom: 6px !important;
-
-
-
+    font-size: 2.2rem !important;
+    margin-bottom: 3px !important;
+    line-height: 1 !important;
   }
 
+  .combo-title-light {
+    color: #FFFFFF !important;
+  }
 
-
-
-
-
+  .combo-title-gold {
+    color: #D4AF37 !important;
+    -webkit-text-fill-color: #D4AF37 !important;
+  }
 
   .combo-subtitle {
-
-
-
-    font-size: 0.95rem !important;
-
-
-
+    font-size: 0.85rem !important;
     justify-content: center !important;
-
-
-
+    margin-bottom: 4px !important;
+    color: rgba(255, 255, 255, 0.85) !important;
   }
 
-
-
-
-
-
+  .combo-price-tag {
+    color: #FFFFFF !important;
+    font-size: 1.1em !important;
+  }
 
   .combo-stage-visual {
-
-
-
-    background: #0E0F12 url('assets/combo/combo_master_stage.png') no-repeat center / cover !important;
-
-
-
+    background: #FFFFFF !important;
     position: relative !important;
-
-
-
     inset: auto !important;
-
-
-
     width: 100% !important;
-
-
-
     max-width: 440px !important;
-
-
-
-    aspect-ratio: 16 / 10 !important;
-
-
-
+    aspect-ratio: 4 / 3 !important;
     border-radius: 20px !important;
-
-
-
     overflow: hidden !important;
-
-
-
-    margin: 12px 0 20px 0 !important;
-
-
-
-    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4) !important;
-
-
-
+    margin: 8px 0 12px 0 !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45) !important;
     order: 2 !important;
-
-
-
   }
-
-
-
-
-
-
 
   .combo-stage-img {
-
-
-
     width: 100% !important;
-
-
-
     height: 100% !important;
-
-
-
-    object-fit: cover !important;
-
-
-
+    object-fit: contain !important;
     object-position: center !important;
-
-
-
+    padding: 4px !important;
+    transform: scale(1.32) !important;
+    box-sizing: border-box !important;
   }
-
-
-
-
-
-
 
   .combo-cards-col {
-
-
-
     position: static !important;
-
-
-
     width: 100% !important;
-
-
-
     max-width: 440px !important;
-
-
-
     display: grid !important;
-
-
-
     grid-template-columns: repeat(2, 1fr) !important;
-
-
-
-    gap: 10px !important;
-
-
-
-    margin-bottom: 10px !important;
-
-
-
+    gap: 8px !important;
+    margin-bottom: 8px !important;
   }
-
-
-
-
-
-
 
   .combo-cards-left {
-
-
-
     order: 3 !important;
-
-
-
   }
-
-
-
-
-
-
 
   .combo-cards-right {
-
-
-
     order: 4 !important;
-
-
-
   }
-
-
-
-
-
-
 
   .combo-feature-card {
-
-
-
     width: 100% !important;
-
-
-
-    padding: 12px 14px !important;
-
-
-
-    gap: 12px !important;
-
-
-
-    border-radius: 16px !important;
-
-
-
+    padding: 8px 10px !important;
+    gap: 8px !important;
+    border-radius: 12px !important;
+    min-height: 42px !important;
+    display: flex !important;
+    align-items: center !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
     box-sizing: border-box !important;
-
-
-
+    transition: transform 0.2s ease, background 0.2s ease !important;
   }
-
-
-
-
-
-
 
   .combo-card-icon {
-
-
-
-    width: 32px !important;
-
-
-
-    height: 32px !important;
-
-
-
+    width: 20px !important;
+    height: 20px !important;
+    min-width: 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
   }
-
-
-
-
-
-
 
   .combo-card-icon svg {
-
-
-
-    width: 24px !important;
-
-
-
-    height: 24px !important;
-
-
-
+    width: 16px !important;
+    height: 16px !important;
   }
 
-
-
-
-
-
+  .combo-card-text {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    min-width: 0 !important;
+    flex: 1 !important;
+  }
 
   .combo-card-heading {
-
-
-
-    font-size: 0.88rem !important;
-
-
-
-    line-height: 1.15 !important;
-
-
-
-    margin-bottom: 2px !important;
-
-
-
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    color: #FFFFFF !important;
   }
 
-
-
-
-
-
+  .combo-card-heading br {
+    display: none !important;
+  }
 
   .combo-card-caption {
-
-
-
-    font-size: 0.72rem !important;
-
-
-
+    display: none !important;
   }
-
-
-
-
-
-
 
   .combo-bottom-bar-wrap {
-
-
-
-    position: static !important;
-
-
-
-    width: 100% !important;
-
-
-
-    max-width: 440px !important;
-
-
-
-    margin-top: 14px !important;
-
-
-
-    transform: none !important;
-
-
-
-    left: auto !important;
-
-
-
-    bottom: auto !important;
-
-
-
     order: 5 !important;
-
-
-
+    position: static !important;
+    width: 100% !important;
+    max-width: 440px !important;
+    margin-top: 6px !important;
+    transform: none !important;
+    left: auto !important;
+    bottom: auto !important;
   }
-
-
-
-
-
-
 
   .combo-bottom-pill-bar {
-
-
-
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    display: flex !important;
     flex-direction: column !important;
-
-
-
-    gap: 12px !important;
-
-
-
-    border-radius: 20px !important;
-
-
-
-    padding: 16px 20px !important;
-
-
-
+    gap: 0 !important;
     width: 100% !important;
-
-
-
     box-sizing: border-box !important;
-
-
-
-    text-align: center !important;
-
-
-
-    align-items: center !important;
-
-
-
   }
-
-
-
-
-
-
 
   .combo-pill-lead {
-
-
-
-    align-items: center !important;
-
-
-
-    text-align: center !important;
-
-
-
+    display: none !important;
   }
-
-
-
-
-
-
-
-  .combo-pill-subtitle {
-
-
-
-    font-size: 0.8rem !important;
-
-
-
-  }
-
-
-
-
-
-
-
-  .combo-pill-price-val {
-
-
-
-    font-size: 1.45rem !important;
-
-
-
-  }
-
-
-
-
-
-
 
   .combo-pill-cta-btn {
-
-
-
     width: 100% !important;
-
-
-
     justify-content: center !important;
-
-
-
-    padding: 12px 24px !important;
-
-
-
-    font-size: 0.88rem !important;
-
-
-
+    padding: 12px 20px !important;
+    font-size: 0.82rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.05em !important;
+    border-radius: 999px !important;
+    background: #FFFFFF !important;
+    color: #0E0F12 !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35) !important;
+    box-sizing: border-box !important;
   }
 
-
-
-
-
-
-
-  .combo-modal-container {
+.combo-modal-container {
 
 
 
