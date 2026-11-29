@@ -196,7 +196,7 @@
       price: 649,
       mrp: 999,
       badge: '3 for ₹1,199',
-      img: 'assets/products/9989730304298/packshot_white_1.webp',
+      img: 'assets/products/transparent-magnetic-wireless-charging-phone-case/cosmic-orange/01_packshot.webp',
       url: 'product.html?id=9989730304298'
     },
     {
@@ -206,7 +206,7 @@
       price: 949,
       mrp: 1299,
       badge: 'Top Rated',
-      img: 'assets/products/9982201299242/packshot_white_1.webp',
+      img: 'assets/products/crystal-studded-luxe-case-orange/cosmic-orange/01_packshot.webp',
       url: 'product.html?id=9982201299242'
     },
     {
@@ -216,7 +216,7 @@
       price: 599,
       mrp: 999,
       badge: '3 for ₹1,199',
-      img: 'assets/products/9981786390826/packshot_white_1.webp',
+      img: 'assets/products/ultra-clear-sideless-anti-yellow-back-case/crystal-clear/01_packshot.webp',
       url: 'product.html?id=9981786390826'
     },
     {
@@ -226,7 +226,7 @@
       price: 399,
       mrp: 598,
       badge: '3 for ₹1,199',
-      img: 'assets/products/9893318426922/packshot_white_1.webp',
+      img: 'assets/products/wavy-edge-transparent-shockproof-pastel-cover/pink/01_packshot.webp',
       url: 'product.html?id=9893318426922'
     }
   ];

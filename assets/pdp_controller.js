@@ -17,6 +17,8 @@
   let selectedBundleItems = [];
 
   function initPDP() {
+    window.CovertokProducts = window.CovertokProducts || window.PRODUCTS;
+    window.PRODUCTS = window.PRODUCTS || window.CovertokProducts;
     if (!window.CovertokProducts || !window.CovertokProducts.length) {
       console.warn('CovertokProducts not ready');
       return;
@@ -445,7 +447,7 @@
 
   const bustUrl = (u) => {
     if (!u) return '';
-    const v = '20261127_v42_single_swatch_fix';
+    const v = '20261129_v49_glow_sand_pearl_bow_minimal_banners';
     return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
   };
 
@@ -502,7 +504,8 @@
 
     // 1. Collect this selected color's dedicated images strictly
     const colorImgs = [];
-    if (color && color.image) colorImgs.push(color.image);
+    const mainColorImg = (color && (color.image || color.img)) ? (color.image || color.img) : null;
+    if (mainColorImg) colorImgs.push(mainColorImg);
     if (color && Array.isArray(color.images)) {
       color.images.forEach(img => {
         if (img && !colorImgs.includes(img)) {
@@ -517,12 +520,12 @@
       else if (Array.isArray(product.images) && product.images[0]) colorImgs.push(product.images[0]);
     }
 
-    // 2. Append 5-part visual showcase:
+    // 2. Append 5-part visual showcase (lifestyle model, 45-degree angle, macro craftsmanship, drop defense, EDC flatlay):
     // If this color has dedicated showcase images, append them.
-    // Otherwise, append product.showcase ONLY if single-color OR if this is the primary/default color matching the showcase assets.
+    // Otherwise, append product.showcase so every variant has rich visual storytelling.
     const showcaseImgs = (color && Array.isArray(color.showcase) && color.showcase.length > 0)
       ? color.showcase
-      : (!hasMultipleColors || (product.colors && product.colors[0] && color && ((color.name || '').trim().toLowerCase() === (product.colors[0].name || '').trim().toLowerCase())))
+      : (product.showcase && Array.isArray(product.showcase) && product.showcase.length > 0)
         ? product.showcase
         : null;
 
@@ -534,18 +537,28 @@
       });
     }
 
-    // 3. Append bare packshot (structure view) if available, and strictly exclude legacy /extra/ fantasy visuals
-    if (!hasMultipleColors && Array.isArray(product.images)) {
-      product.images.forEach(img => {
-        if (img && !colorImgs.includes(img) && !img.includes('/extra/')) colorImgs.push(img);
-      });
-    } else if (hasMultipleColors && Array.isArray(product.images)) {
-      if (color && color.image) {
-        const bareImg = color.image.replace('01_packshot', '02_packshot_bare');
-        if (product.images.includes(bareImg) && !colorImgs.includes(bareImg)) {
-          colorImgs.push(bareImg);
-        }
+    // 3. Append additional authentic product detail photos (bare packshot, craftsmanship, extra packaging views):
+    // For charms, accessories, powerbanks, chargers: populate extra photos so gallery has rich thumbnails (4-6+)
+    if (Array.isArray(product.images)) {
+      // Find other colors' packshots to avoid mixing up other color variants
+      const otherColorPackshots = new Set();
+      if (Array.isArray(product.colors)) {
+        product.colors.forEach(c => {
+          if (color && c.name && color.name && c.name.trim().toLowerCase() !== color.name.trim().toLowerCase()) {
+            const ci = c.image || c.img;
+            if (ci) otherColorPackshots.add(ci);
+            if (Array.isArray(c.images)) c.images.forEach(x => otherColorPackshots.add(x));
+          }
+        });
       }
+
+      product.images.forEach(img => {
+        if (!img || colorImgs.includes(img) || otherColorPackshots.has(img)) return;
+        // Include extra views, bare packshot, or craftsmanship angles
+        if (img.includes('/extra/') || img.includes('/showcase/') || img.includes('02_packshot_bare') || img.includes('_bare') || !product.showcase || product.showcase.length === 0) {
+          colorImgs.push(img);
+        }
+      });
     }
 
     return colorImgs.length > 0 ? colorImgs : (product.primary_image ? [product.primary_image] : []);
@@ -656,7 +669,7 @@
         <button type="button" 
           class="pdp-color-swatch ${(selectedColor ? (c.name || '').trim().toLowerCase() === (selectedColor.name || '').trim().toLowerCase() : idx === 0) ? 'active' : ''}" 
           data-color="${c.name}" 
-          data-img="${c.image || (c.images && c.images[0])}"
+          data-img="${c.image || c.img || (c.images && c.images[0])}"
           title="${c.name}"
           aria-label="${c.name}">
           <span class="swatch-circle" style="background: ${c.hex || c.value || '#18181B'};"></span>
@@ -670,7 +683,7 @@
 
           const cName = swatch.getAttribute('data-color');
           const cImg = swatch.getAttribute('data-img');
-          selectedColor = product.colors.find(c => c.name === cName) || { name: cName, image: cImg };
+          selectedColor = product.colors.find(c => (c.name || '').trim().toLowerCase() === (cName || '').trim().toLowerCase()) || { name: cName, image: cImg };
 
           if (colorLabel) colorLabel.textContent = cName;
           if (stickyColor) stickyColor.textContent = cName;
@@ -1891,22 +1904,30 @@
       // Color Swatches Palette: Show for all products with colors (>= 1) so single-color items also show their luxury swatch
       let paletteHtml = '';
       if (p.colors && p.colors.length >= 1) {
-        const cols = p.colors;
-        const visible = cols.slice(0, 3);
-        const remaining = cols.length - 3;
-        
+        let displayColors = [...p.colors];
         let defaultIdx = 0;
         if (p.primary_image) {
-          const match = p.colors.findIndex(c => c.image === p.primary_image);
+          const cleanP = p.primary_image.split('?')[0];
+          const match = p.colors.findIndex(c => ((c.image || c.img || '').split('?')[0]) === cleanP);
           if (match >= 0) defaultIdx = match;
         }
+        if (defaultIdx > 0 && defaultIdx < displayColors.length) {
+          const [activeC] = displayColors.splice(defaultIdx, 1);
+          displayColors.unshift(activeC);
+          defaultIdx = 0;
+        }
+        const visible = displayColors.slice(0, 3);
+        const remaining = displayColors.length - 3;
 
-        const dots = visible.map((c, i) => `
-          <span class="color-dot ${i === defaultIdx ? 'active' : ''}" 
-                style="background-color: ${c.hex || c.value || '#18181B'};" 
-                title="${c.name}"
-                ${c.image ? `data-color-img="${c.image}"` : ''}></span>
-        `).join('');
+        const dots = visible.map((c, i) => {
+          const cImg = c.image || c.img || '';
+          return `
+            <span class="color-dot ${i === 0 ? 'active' : ''}" 
+                  style="background-color: ${c.hex || c.value || '#18181B'};" 
+                  title="${c.name}"
+                  ${cImg ? `data-color-img="${cImg}"` : ''}></span>
+          `;
+        }).join('');
         const morePill = remaining > 0 ? `<span class="color-more-pill">+${remaining}</span>` : '';
         paletteHtml = `
           <div class="product-color-palette" aria-label="Available Colors">

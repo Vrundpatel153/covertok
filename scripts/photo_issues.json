@@ -1,0 +1,339 @@
+[
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/02_lifestyle.webp",
+    "left": 256,
+    "right": 256,
+    "top": 0,
+    "bot": 0,
+    "top_edge": 225.2568865740741,
+    "bot_edge": 233.21846064814815,
+    "center_mean": 183.3839885570385,
+    "size": [
+      1536,
+      1536
+    ],
+    "product": "magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/02_lifestyle.webp",
+    "left": 256,
+    "right": 256,
+    "top": 0,
+    "bot": 0,
+    "top_edge": 224.18362268518518,
+    "bot_edge": 230.8712962962963,
+    "center_mean": 148.38545000994648,
+    "size": [
+      1536,
+      1536
+    ],
+    "product": "magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-bowknot-phone-case-with-detachable-pearl-bracelet/black/01_packshot.webp",
+    "left": 329,
+    "right": 333,
+    "top": 14,
+    "bot": 35,
+    "top_edge": 252.6435763888889,
+    "bot_edge": 255.0,
+    "center_mean": 125.59353129069011,
+    "size": [
+      1024,
+      1024
+    ],
+    "product": "premium-bowknot-phone-case-with-detachable-pearl-bracelet",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-bowknot-phone-case-with-detachable-pearl-bracelet/showcase/01_model.webp",
+    "left": 170,
+    "right": 170,
+    "top": 0,
+    "bot": 0,
+    "top_edge": 201.72686631944444,
+    "bot_edge": 207.5134765625,
+    "center_mean": 147.6191889444987,
+    "size": [
+      1024,
+      1024
+    ],
+    "product": "premium-bowknot-phone-case-with-detachable-pearl-bracelet",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-bowknot-phone-case-with-detachable-pearl-bracelet/showcase/03_quality.webp",
+    "left": 127,
+    "right": 126,
+    "top": 0,
+    "bot": 0,
+    "top_edge": 223.6184027777778,
+    "bot_edge": 207.4128472222222,
+    "center_mean": 216.4283650716146,
+    "size": [
+      1024,
+      1024
+    ],
+    "product": "premium-bowknot-phone-case-with-detachable-pearl-bracelet",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/extra/01_extra.webp",
+    "left": 198,
+    "right": 144,
+    "top": 69,
+    "bot": 6,
+    "top_edge": 251.50625,
+    "bot_edge": 248.28014322916667,
+    "center_mean": 60.48525365193685,
+    "size": [
+      1024,
+      1024
+    ],
+    "product": "transparent-rugged-apple-watch-case-with-orange-sports-strap-copy",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-3/extra/08_extra.webp",
+    "left": 104,
+    "right": 92,
+    "top": 243,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 209.31785555555555,
+    "center_mean": 164.88701366666666,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-3",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-3/extra/09_extra.webp",
+    "left": 42,
+    "right": 48,
+    "top": 307,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 213.3171111111111,
+    "center_mean": 178.34002566666666,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-3",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-2/extra/10_extra.webp",
+    "left": 102,
+    "right": 91,
+    "top": 209,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 202.96996666666666,
+    "center_mean": 123.57812733333333,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-2",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-2/extra/11_extra.webp",
+    "left": 41,
+    "right": 46,
+    "top": 303,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 188.02204444444445,
+    "center_mean": 138.69765133333334,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-2",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-1/extra/08_extra.webp",
+    "left": 41,
+    "right": 46,
+    "top": 304,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 199.48345555555557,
+    "center_mean": 156.76343866666667,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-1",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-1/extra/12_extra.webp",
+    "left": 102,
+    "right": 91,
+    "top": 212,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 206.32593333333332,
+    "center_mean": 143.660974,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-1",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy/extra/08_extra.webp",
+    "left": 118,
+    "right": 95,
+    "top": 302,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 215.01278888888888,
+    "center_mean": 200.37679233333333,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy/extra/09_extra.webp",
+    "left": 85,
+    "right": 68,
+    "top": 429,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 241.6905111111111,
+    "center_mean": 226.914204,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/08_extra.webp",
+    "left": 102,
+    "right": 90,
+    "top": 204,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 200.1113,
+    "center_mean": 106.2271,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch-copy",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/06_extra.webp",
+    "left": 109,
+    "right": 94,
+    "top": 218,
+    "bot": 6,
+    "top_edge": 255.0,
+    "bot_edge": 211.68996666666666,
+    "center_mean": 173.518532,
+    "size": [
+      2000,
+      2000
+    ],
+    "product": "premium-magnetic-leather-loop-straps-for-apple-watch",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/luxury-quilted-crossbody-wallet-phone-case-copy-1/black/01_packshot.webp",
+    "left": 334,
+    "right": 340,
+    "top": 14,
+    "bot": 16,
+    "top_edge": 252.84739583333334,
+    "bot_edge": 254.9923611111111,
+    "center_mean": 128.9388796488444,
+    "size": [
+      1024,
+      1024
+    ],
+    "product": "luxury-quilted-crossbody-wallet-phone-case-copy-1",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/pearl-charm-bow-airpods-cases--copy/pink/02_lifestyle.webp",
+    "left": 256,
+    "right": 256,
+    "top": 0,
+    "bot": 0,
+    "top_edge": 173.21021412037038,
+    "bot_edge": 157.19399594907406,
+    "center_mean": 148.0025872124566,
+    "size": [
+      1536,
+      1536
+    ],
+    "product": "pearl-charm-bow-airpods-cases--copy",
+    "context": "images"
+  },
+  {
+    "type": "PILLARBOX",
+    "path": "assets/products/pearl-charm-bow-airpods-cases--copy/blue/02_lifestyle.webp",
+    "left": 256,
+    "right": 256,
+    "top": 0,
+    "bot": 0,
+    "top_edge": 166.3462818287037,
+    "bot_edge": 152.1101128472222,
+    "center_mean": 140.05687854908132,
+    "size": [
+      1536,
+      1536
+    ],
+    "product": "pearl-charm-bow-airpods-cases--copy",
+    "context": "images"
+  },
+  {
+    "type": "LETTERBOX",
+    "path": "assets/products/magsafe-wallet-with-kickstand/violet/02_lifestyle.webp",
+    "left": 0,
+    "right": 0,
+    "top": 256,
+    "bot": 256,
+    "size": [
+      1536,
+      1536
+    ],
+    "product": "magsafe-wallet-with-kickstand",
+    "context": "images"
+  }
+]
