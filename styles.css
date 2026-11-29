@@ -58434,3 +58434,10 @@ body.mobile-nav-open {
   max-height: none !important;
   -webkit-line-clamp: 1 !important;
 }
+
+/* Mobile-only: hide Frameless bottom 3 feature cards (keep intact on desktop/PC) */
+@media (max-width: 768px) {
+  .frameless-bottom-cards {
+    display: none !important;
+  }
+}
