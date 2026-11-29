@@ -4935,3 +4935,92 @@ html body #siteHeader,
     max-width: 100% !important;
   }
 }
+
+/* Clean PDP Overrides (Safe End-of-File Additions) */
+.pdp-urgency-row,
+#pdpSocialProof {
+  display: none !important;
+}
+
+#colorGroup,
+.pdp-option-group {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.pdp-color-swatches-grid {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  flex-wrap: wrap !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 4px 2px !important;
+}
+
+.pdp-color-swatch {
+  width: 24px !important;
+  height: 24px !important;
+  min-width: 24px !important;
+}
+
+.pdp-bundle-card,
+.pdp-bundle-card-footer,
+.bundle-card-title-label {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+.bundle-prod-title,
+.pdp-card-title,
+.card-product-title,
+.pdp-related-title {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  -webkit-line-clamp: 1 !important;
+}
+
+.bundle-card-add-btn {
+  margin-top: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: none;
+  background: #0A0A0C;
+  color: #FFFFFF;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.bundle-card-add-btn:hover {
+  opacity: 0.9;
+}
+
+@media (min-width: 769px) {
+  .pdp-main-stage {
+    width: min(100%, 440px, calc(100vh - 260px)) !important;
+    max-width: 440px !important;
+    max-height: none !important;
+    aspect-ratio: 1 / 1 !important;
+    height: auto !important;
+    margin: 0 auto !important;
+  }
+
+  .pdp-thumbnails-rail {
+    width: min(100%, 440px, calc(100vh - 260px)) !important;
+    max-width: 440px !important;
+    margin: 0 auto !important;
+  }
+}

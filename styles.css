@@ -21431,7 +21431,7 @@ a.footer-contact-main:hover {
   font-size: 0.68rem;
   font-weight: 800;
   letter-spacing: 0.08em;
-  color: #0A0A0C;
+  color: #D6D3CD;
   text-transform: uppercase;
 }
 
@@ -21484,7 +21484,7 @@ a.footer-contact-main:hover {
   font-family: var(--font-heading);
   font-size: 2.3rem;
   font-weight: 900;
-  color: #0A0A0C;
+  color: #FFFFFF;
   line-height: 1;
   letter-spacing: -0.02em;
 }
@@ -55782,7 +55782,7 @@ body.home-page .hero-content {
 }
 
 .faq-item.active .faq-question-text {
-  color: #0A0A0C !important;
+  color: #FFFFFF !important;
 }
 
 .faq-chevron {
@@ -55793,7 +55793,7 @@ body.home-page .hero-content {
 
 .faq-item.active .faq-chevron {
   transform: rotate(180deg) !important;
-  color: #0A0A0C !important;
+  color: #FFFFFF !important;
 }
 
 .faq-answer-panel {
@@ -58291,4 +58291,144 @@ body.mobile-nav-open {
 /* Defensive guard: keep removed legacy bento-case-fan hidden if cached HTML ever references it */
 .bento-case-fan {
   display: none !important;
+}
+
+/* Everyday Essentials: Single-Row Layout with 1s Slideshow Card on Right */
+.bento-collections-section .bento-grid {
+  display: grid !important;
+  grid-template-columns: 4fr 8fr !important;
+  align-items: center !important;
+  gap: 24px !important;
+}
+
+.bento-collections-section .bento-intro-card {
+  grid-column: 1 / 2 !important;
+  grid-row: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  padding: 12px 8px 12px 0 !important;
+}
+
+.bento-collections-section .bento-reel-header,
+.bento-collections-section .bento-reel-wrap {
+  display: none !important;
+}
+
+.bento-slideshow-stage {
+  grid-column: 2 / 3 !important;
+  grid-row: 1 !important;
+  position: relative !important;
+  width: 100% !important;
+  height: 360px !important;
+  border-radius: 26px !important;
+  overflow: hidden !important;
+}
+
+.bento-slideshow-stage .bento-card {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 100% !important;
+  max-height: 100% !important;
+  margin: 0 !important;
+  grid-column: auto !important;
+  grid-row: auto !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.35s ease !important;
+}
+
+.bento-slideshow-stage .bento-card.is-active {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  z-index: 2 !important;
+}
+
+@media (max-width: 768px) {
+  .bento-collections-section .bento-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .bento-collections-section .bento-intro-card {
+    grid-column: 1 / -1 !important;
+    grid-row: 1 !important;
+    padding: 0 !important;
+  }
+
+  .bento-slideshow-stage {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    height: 290px !important;
+    border-radius: 22px !important;
+  }
+}
+
+/* ==========================================================================
+   TRUST BADGE ICON REDESIGN (CRISP CIRCULAR RING + FINE-LINE BLACK/ORANGE SVG)
+   ========================================================================== */
+.trust-banner-section .trust-icon,
+.covertok-live-trust-badges .covertok-trust-icon {
+  background: #FFFFFF !important;
+  border: 1px solid #D1D5DB !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+}
+
+.trust-banner-section .trust-icon svg,
+.covertok-live-trust-badges .covertok-trust-icon svg {
+  stroke: #0A0A0C !important;
+  stroke-width: 1.75 !important;
+}
+
+.trust-banner-section .trust-icon svg polyline,
+.trust-banner-section .trust-icon svg circle,
+.covertok-live-trust-badges .covertok-trust-icon svg polyline,
+.covertok-live-trust-badges .covertok-trust-icon svg circle {
+  stroke: #E77242 !important;
+}
+
+/* ==========================================================================
+   SINGLE-LINE PRODUCT CARD TITLES WITH ELLIPSIS ACROSS ALL PAGES
+   ========================================================================== */
+.pdp-bundle-card,
+.pdp-bundle-card-footer,
+.bundle-card-title-label,
+.drop-card,
+.drop-info,
+.product-card,
+.card-body-wrap,
+.col-prod-card {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+}
+
+.drop-title,
+.drop-title a,
+.card-product-title,
+.pdp-card-title,
+.bundle-prod-title,
+.product-title,
+.product-card-title,
+.drop-card-title,
+.pop-slider-title,
+.hardware-card-title,
+.col-prod-title,
+.pdp-related-title,
+.search-card-title,
+.combo-card-title,
+.card-title {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  -webkit-line-clamp: 1 !important;
 }

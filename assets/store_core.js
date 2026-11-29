@@ -166,31 +166,72 @@
     addToCart: function(item) {
       const cart = getCart();
       const existingIdx = cart.findIndex(i => 
-        i.id === item.id && 
-        i.color === item.color && 
-        i.model === item.model
+        String(i.id) === String(item.id) && 
+        (i.color || '') === (item.color || '') && 
+        (i.model || '') === (item.model || '')
       );
 
-      if (existingIdx > -1) {
-        cart[existingIdx].qty += (item.qty || 1);
-      } else {
-        cart.push({
-          id: item.id || String(Date.now()),
-          title: item.title,
-          price: Number(item.price),
-          qty: item.qty || 1,
-          img: item.img,
-          color: item.color || '',
-          model: item.model || '',
-          addons: item.addons || [],
-          is_combo: Boolean(item.is_combo),
-          bundle_items: item.bundle_items || [],
-          original_price: Number(item.original_price || 0)
-        });
+      const commitAdd = (forceIncrement) => {
+        const latest = getCart();
+        const idx = latest.findIndex(i =>
+          String(i.id) === String(item.id) &&
+          (i.color || '') === (item.color || '') &&
+          (i.model || '') === (item.model || '')
+        );
+        if (idx > -1) {
+          if (forceIncrement) latest[idx].qty += (item.qty || 1);
+        } else {
+          latest.push({
+            id: item.id || String(Date.now()),
+            title: item.title,
+            price: Number(item.price),
+            qty: item.qty || 1,
+            img: item.img,
+            color: item.color || '',
+            model: item.model || '',
+            addons: item.addons || [],
+            is_combo: Boolean(item.is_combo),
+            bundle_items: item.bundle_items || [],
+            original_price: Number(item.original_price || 0)
+          });
+        }
+        saveCart(latest);
+        window.dispatchEvent(new CustomEvent('covertok:cart-updated'));
+        window.showToast(`Added "${item.title}" to cart!`, 'bag');
+        openCartDrawer();
+      };
+
+      if (existingIdx > -1 && !item._skipAlreadyPrompt) {
+        let modal = document.getElementById('covertokAlreadyAddedModal');
+        if (!modal) {
+          modal = document.createElement('div');
+          modal.id = 'covertokAlreadyAddedModal';
+          modal.style.cssText = 'position:fixed;inset:0;z-index:10050;background:rgba(10,10,12,0.48);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:16px;';
+          document.body.appendChild(modal);
+        }
+        const curQty = cart[existingIdx].qty || 1;
+        modal.innerHTML = `
+          <div role="dialog" aria-modal="true" style="width:100%;max-width:380px;background:#FFFFFF;border-radius:20px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,0.18);border:1px solid #E5E7EB;text-align:center;font-family:var(--font-body,'Inter',sans-serif);">
+            <div style="width:44px;height:44px;border-radius:50%;background:rgba(231,114,66,0.14);color:#EA580C;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3 style="margin:0 0 6px;font-family:var(--font-heading,'Manrope',sans-serif);font-size:1.05rem;font-weight:800;color:#0A0A0C;">Already in Your Cart</h3>
+            <p style="margin:0 0 18px;font-size:0.86rem;line-height:1.45;color:#64748B;">"${String(item.title || 'This item').replace(/</g, '&lt;')}" is already in your cart (Qty: ${curQty}). Want to add it again?</p>
+            <div style="display:flex;gap:10px;">
+              <button type="button" id="cartRepeatViewBtn" style="flex:1;padding:11px 14px;border-radius:999px;border:1px solid #D1D5DB;background:#FFFFFF;color:#0A0A0C;font-size:0.82rem;font-weight:700;cursor:pointer;">View Cart</button>
+              <button type="button" id="cartRepeatAddBtn" style="flex:1;padding:11px 14px;border-radius:999px;border:none;background:#0A0A0C;color:#FFFFFF;font-size:0.82rem;font-weight:700;cursor:pointer;">Add Again (+${item.qty || 1})</button>
+            </div>
+          </div>
+        `;
+        modal.style.display = 'flex';
+        const closeModal = () => { modal.style.display = 'none'; };
+        modal.onclick = (ev) => { if (ev.target === modal) closeModal(); };
+        modal.querySelector('#cartRepeatViewBtn').onclick = () => { closeModal(); openCartDrawer(); };
+        modal.querySelector('#cartRepeatAddBtn').onclick = () => { closeModal(); commitAdd(true); };
+        return;
       }
-      saveCart(cart);
-      window.showToast(`Added "${item.title}" to cart!`, 'bag');
-      openCartDrawer();
+
+      commitAdd(true);
     },
 
     removeFromCart: function(index) {

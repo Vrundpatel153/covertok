@@ -15,9 +15,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800;900&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800;900&family=Syne:wght@700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800;900&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800;900&family=Syne:wght@700;800;900&display=swap" rel="stylesheet"></noscript>
   
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="styles.css?v=20261127_v45">
-  <link rel="stylesheet" href="catalog.css?v=20261127_v44" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="catalog.css?v=20261127_v44"></noscript>
-  <link rel="stylesheet" href="pdp.css?v=20261127_v42_single_swatch_fix">
+  <link rel="stylesheet" href="styles.css?v=20261129_v46">
+  <link rel="stylesheet" href="catalog.css?v=20261129_v46" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="catalog.css?v=20261129_v46"></noscript>
+  <link rel="stylesheet" href="pdp.css?v=20261129_v46">
   <link rel="stylesheet" href="microinteractions.css?v=20261127_v43" />
 
   <!-- Products Catalog Script -->
@@ -552,16 +552,13 @@
                   <span class="pdp-save-badge" id="pdpDiscountTag" style="display: none;"></span>
                 </div>
                 <p class="pdp-price-note">Inclusive of all taxes. Free express delivery on prepaid orders.</p>
-                <!-- Integrated Urgency & Social Proof (Balanced 2-Box Luxury Strip) -->
-                <div class="pdp-urgency-row" id="pdpSocialProof">
-                  <div class="pdp-urgency-item pdp-urgency-fire">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#0A0A0C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
-                    <span><strong id="pdpSoldNumber">842</strong> sold in <span id="pdpSoldHours">6</span>h</span>
+                <!-- Simple 3-Piece Combo Offer Card (Shown only for combo-eligible products) -->
+                <div class="pdp-combo-offer-card" id="pdpComboOfferCard" style="display: none; margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: #FAF9F6; border: 1px solid #E5E7EB; align-items: center; justify-content: space-between; gap: 12px;">
+                  <div style="display: flex; flex-direction: column; gap: 2px;">
+                    <span style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em; color: #EA580C; text-transform: uppercase;">3-Piece Combo Eligible</span>
+                    <span style="font-size: 0.86rem; font-weight: 700; color: #0A0A0C;">Any 3 Accessories for ₹1,199</span>
                   </div>
-                  <div class="pdp-urgency-item pdp-urgency-stock">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#EA580C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                    <span>Only <strong id="pdpStockNumber">12</strong> in stock!</span>
-                  </div>
+                  <a href="combo.html" style="flex-shrink: 0; padding: 8px 14px; border-radius: 999px; background: #0A0A0C; color: #FFFFFF; font-size: 0.78rem; font-weight: 700; text-decoration: none; white-space: nowrap;">Build Combo →</a>
                 </div>
               </div>
             </div>
@@ -665,8 +662,8 @@
                   <svg class="trust-badge-icon-svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A0A0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
                 </div>
                 <div class="covertok-trust-meta">
-                  <strong id="pdpBadge4Title">100% Secure &amp; COD</strong>
-                  <span id="pdpBadge4Desc">UPI, Cards &amp; Cash on Delivery</span>
+                  <strong id="pdpBadge4Title">6-Month Warranty</strong>
+                  <span id="pdpBadge4Desc">Covered against defects</span>
                 </div>
               </div>
             </div>
@@ -1438,10 +1435,10 @@
   <!-- Pre-isolated in snippets/store_drawers.html & mounted via store_modals.js?v=20261117_v25"storeSharedModalsMount"></div>
 
   <!-- Scripts -->
-  <script src="assets/store_core.js?v=20261117_v25" defer></script>
+  <script src="assets/store_core.js?v=20261129_v46" defer></script>
   <script src="assets/store_modals.js?v=20261117_v25" defer></script>
   <script src="assets/store_flows.js?v=20261127_v43" defer></script>
-  <script src="assets/pdp_controller.js?v=20261127_v42_single_swatch_fix" defer></script>
+  <script src="assets/pdp_controller.js?v=20261129_v46" defer></script>
   <script src="assets/community_reviews_controller.js" defer></script>
 
   <script>

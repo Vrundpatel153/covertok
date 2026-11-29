@@ -5761,3 +5761,29 @@
     font-size: 0.72rem !important;
   }
 }
+
+/* Single-line product titles with ellipsis across catalog & search cards */
+.product-card,
+.card-body-wrap,
+.col-prod-card {
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+
+.card-product-title,
+.product-title,
+.product-card-title,
+.col-prod-title,
+.search-card-title,
+.card-title {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  -webkit-line-clamp: 1 !important;
+}

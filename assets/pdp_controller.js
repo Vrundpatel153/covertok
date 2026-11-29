@@ -715,7 +715,11 @@
 
     const optionHeader = modelGroup ? modelGroup.querySelector('.pdp-option-header span:first-child') : null;
     if (optionHeader) {
-      optionHeader.textContent = product.model_label || 'Select Model:';
+      let labelText = product.model_label || 'Select Model:';
+      if (product.category === 'watchbands' && !(product.title || '').toLowerCase().includes('case')) {
+        labelText = 'Select Watch Band Size:';
+      }
+      optionHeader.textContent = labelText;
     }
 
     const models = product.models;
@@ -1124,7 +1128,106 @@
       });
     });
 
-    // 2. Bundle Checkboxes ("Complete Your Setup" Frequently Bought Together)
+    // 2. Dynamic "Complete Your Setup" (4 Real Complementary Products, excluding current product)
+    const bundleGrid = document.querySelector('#bundleSection .pdp-bundle-grid');
+    const allCatalog = Array.isArray(window.CovertokProducts) ? window.CovertokProducts : [];
+    const curId = currentProduct ? String(currentProduct.id) : '';
+    const curCat = currentProduct ? (currentProduct.category || '') : '';
+
+    if (bundleGrid && allCatalog.length > 0) {
+      const candidates = allCatalog.filter(p => String(p.id) !== curId && p.primary_image);
+      const preferredCats = ['iphone-cases', 'watchbands', 'airpod-covers', 'charger-covers', 'other-accessories']
+        .filter(c => c !== curCat);
+      const picked = [];
+      const usedIds = new Set();
+
+      preferredCats.forEach(cat => {
+        if (picked.length >= 4) return;
+        const match = candidates.find(p => p.category === cat && !usedIds.has(String(p.id)));
+        if (match) {
+          picked.push(match);
+          usedIds.add(String(match.id));
+        }
+      });
+
+      for (const p of candidates) {
+        if (picked.length >= 4) break;
+        if (!usedIds.has(String(p.id))) {
+          picked.push(p);
+          usedIds.add(String(p.id));
+        }
+      }
+
+      if (picked.length > 0) {
+        bundleGrid.innerHTML = picked.map((p, idx) => {
+          const price = Number(p.price) || 499;
+          const orig = Number(p.original_price) || 0;
+          const safeTitle = String(p.title || 'Covertok Accessory').replace(/"/g, '&quot;');
+          const imgSrc = bustUrl(p.primary_image || '');
+          const defColor = (p.colors && p.colors[0] && p.colors[0].name) ? String(p.colors[0].name).replace(/"/g, '&quot;') : '';
+          return `
+            <article class="pdp-bundle-card" data-bundle-id="${p.id}" data-bundle-price="${price}">
+              <label class="pdp-bundle-checkbox-label">
+                <input type="checkbox" class="bundle-check" data-id="${p.id}" data-name="${safeTitle}" data-price="${price}" data-img="${imgSrc}" data-color="${defColor}" id="bundleCheckDyn${idx + 1}">
+                <span class="bundle-checkbox-custom"></span>
+              </label>
+              <a href="product.html?id=${encodeURIComponent(p.id)}" class="pdp-bundle-card-img-wrap" style="display:block;cursor:pointer;text-decoration:none;">
+                <img src="${imgSrc}" alt="${safeTitle}" loading="eager" decoding="async">
+              </a>
+              <div class="pdp-bundle-card-footer">
+                <label for="bundleCheckDyn${idx + 1}" class="bundle-card-title-label" title="${safeTitle}">
+                  <span class="bundle-mini-check"></span>
+                  <span class="bundle-prod-title">${p.title}</span>
+                </label>
+                <div class="bundle-price-row">
+                  <span class="bundle-current-price">₹${Math.round(price).toLocaleString('en-IN')}</span>
+                  ${orig > price ? `<span class="bundle-compare-price">₹${Math.round(orig).toLocaleString('en-IN')}</span>` : ''}
+                </div>
+                <button type="button" class="bundle-card-add-btn" data-id="${p.id}" data-name="${safeTitle}" data-price="${price}" data-img="${imgSrc}" data-color="${defColor}">Add to Cart</button>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+    }
+
+    const syncBundleCartButtons = () => {
+      let cart = [];
+      try { cart = JSON.parse(localStorage.getItem('covertok_cart_items_v2') || '[]'); } catch (e) {}
+      document.querySelectorAll('.bundle-card-add-btn').forEach(btn => {
+        const bId = String(btn.getAttribute('data-id') || '');
+        const inCart = cart.some(i => String(i.id) === bId);
+        btn.textContent = inCart ? 'In Cart · Add Again?' : 'Add to Cart';
+      });
+    };
+
+    document.querySelectorAll('.bundle-card-add-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const bId = btn.getAttribute('data-id');
+        const bName = btn.getAttribute('data-name') || 'Accessory';
+        const bPrice = Number(btn.getAttribute('data-price')) || 299;
+        const bImg = btn.getAttribute('data-img') || '';
+        const bColor = btn.getAttribute('data-color') || '';
+        if (window.CovertokStore && typeof window.CovertokStore.addToCart === 'function') {
+          window.CovertokStore.addToCart({
+            id: String(bId),
+            title: bName,
+            price: bPrice,
+            qty: 1,
+            img: bImg,
+            color: bColor,
+            model: ''
+          });
+        }
+        syncBundleCartButtons();
+      });
+    });
+    syncBundleCartButtons();
+    window.addEventListener('covertok:cart-updated', syncBundleCartButtons);
+    window.addEventListener('storage', syncBundleCartButtons);
+
     document.querySelectorAll('.bundle-check').forEach(cb => {
       cb.addEventListener('change', () => {
         selectedBundleItems = [];
@@ -1132,9 +1235,12 @@
         document.querySelectorAll('.bundle-check:checked').forEach(checked => {
           const card = checked.closest('.pdp-bundle-card');
           if (card) card.classList.add('selected');
+          const id = checked.getAttribute('data-id');
           const name = checked.getAttribute('data-name');
           const price = Number(checked.getAttribute('data-price')) || 0;
-          selectedBundleItems.push({ name, price });
+          const img = checked.getAttribute('data-img') || card?.querySelector('img')?.getAttribute('src') || '';
+          const color = checked.getAttribute('data-color') || '';
+          selectedBundleItems.push({ id, name, price, img, color });
           bundlePriceSum += price;
         });
         document.querySelectorAll('.bundle-check:not(:checked)').forEach(unchecked => {
@@ -1145,11 +1251,12 @@
         const countEl = document.getElementById('bundleSelectedCount');
         if (countEl) {
           if (selectedBundleItems.length === 0) {
-            countEl.textContent = '0 selected (+ Rs. 0.00)';
+            countEl.textContent = '0 selected (+ ₹0)';
           } else {
-            countEl.textContent = `${selectedBundleItems.length} selected (+ Rs. ${bundlePriceSum.toLocaleString('en-IN')}.00)`;
+            countEl.textContent = `${selectedBundleItems.length} selected (+ ₹${bundlePriceSum.toLocaleString('en-IN')})`;
           }
         }
+        recalculatePrice();
       });
     });
 
@@ -1460,7 +1567,8 @@
 
     const stickyPriceEl = document.getElementById('stickyPrice');
     if (stickyPriceEl) {
-      stickyPriceEl.textContent = formattedTotal;
+      const bundleSum = (selectedBundleItems || []).reduce((sum, item) => sum + (Number(item.price) || 0), 0);
+      stickyPriceEl.textContent = `₹${Math.round(totalCurrent + bundleSum).toLocaleString('en-IN')}`;
     }
 
     // Summary Box
@@ -1510,26 +1618,7 @@
       if (stockEl) stockEl.textContent = product.social_proof.stock_left || 12;
     }
 
-    // 5. Frequently Bought Together Bundle: Update Card 1 to Current Product
-    const bundleCard1 = document.getElementById('bundleCard1');
-    const bundleImg1 = document.getElementById('bundleCardImg1');
-    const bundleTitle1 = document.getElementById('bundleProdTitle1');
-    const bundlePriceDisplay1 = document.getElementById('bundlePriceDisplay1');
-    const bundleCheck1 = document.getElementById('bundleCheck1');
-
-    if (bundleTitle1) bundleTitle1.textContent = product.title;
-    if (bundlePriceDisplay1) bundlePriceDisplay1.textContent = product.price_formatted || `Rs. ${product.price}.00`;
-    if (bundleImg1) {
-      bundleImg1.src = product.primary_image;
-      bundleImg1.alt = product.title;
-    }
-    if (bundleCheck1) {
-      bundleCheck1.setAttribute('data-name', product.title);
-      bundleCheck1.setAttribute('data-price', product.price);
-    }
-    if (bundleCard1) {
-      bundleCard1.setAttribute('data-bundle-price', product.price);
-    }
+    // Keep Card 1 in Complete Your Setup as a distinct complementary item (not the open product)
   }
 
   // 8B. Render Visual Showcase (5-Part Editorial Craftsmanship Gallery)
@@ -1581,7 +1670,8 @@
 
   // Setup Add To Cart & Sticky Actions
   function setupCartActions() {
-    function performAdd() {
+    function performAdd(skipPrompt) {
+      const skip = skipPrompt === true;
       const prod = currentProduct || (window.CovertokProducts ? window.CovertokProducts[0] : null);
       if (!prod) return;
 
@@ -1597,7 +1687,8 @@
         img: chosenImg,
         color: selectedColor ? selectedColor.name : 'Black',
         model: selectedCapacity || selectedModel || '5000 mAh',
-        addons: selectedAddons || []
+        addons: selectedAddons || [],
+        _skipAlreadyPrompt: skip
       };
 
       if (window.CovertokStore && window.CovertokStore.addToCart) {
@@ -1620,15 +1711,14 @@
       // Add any selected bundle items
       if (selectedBundleItems && selectedBundleItems.length > 0) {
         selectedBundleItems.forEach(bundle => {
-          const bImg = bundle.name.includes('Case') ? 'assets/bundle_clear_case.webp' : (bundle.name.includes('Cable') ? 'assets/bundle_usbc_cable.webp' : 'assets/bundle_lens_protector.webp');
           if (window.CovertokStore && window.CovertokStore.addToCart) {
             window.CovertokStore.addToCart({
-              id: 'bundle-' + bundle.name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+              id: bundle.id ? String(bundle.id) : ('bundle-' + bundle.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')),
               title: bundle.name,
               price: Number(bundle.price) || 299,
               qty: 1,
-              img: bImg,
-              color: '',
+              img: bundle.img || '',
+              color: bundle.color || '',
               model: ''
             });
           }
@@ -1642,10 +1732,10 @@
       }
     }
 
-    document.getElementById('pdpAddToCartBtn')?.addEventListener('click', performAdd);
-    document.getElementById('stickyAddBtn')?.addEventListener('click', performAdd);
+    document.getElementById('pdpAddToCartBtn')?.addEventListener('click', () => performAdd(false));
+    document.getElementById('stickyAddBtn')?.addEventListener('click', () => performAdd(false));
     document.getElementById('pdpBuyNowBtn')?.addEventListener('click', () => {
-      performAdd();
+      performAdd(true);
       setTimeout(() => {
         if (window.CovertokFlows && window.CovertokFlows.openCheckout) {
           window.CovertokFlows.openCheckout();
@@ -1655,7 +1745,7 @@
       }, 300);
     });
     document.getElementById('stickyBuyBtn')?.addEventListener('click', () => {
-      performAdd();
+      performAdd(true);
       setTimeout(() => {
         if (window.CovertokFlows && window.CovertokFlows.openCheckout) {
           window.CovertokFlows.openCheckout();
@@ -1930,6 +2020,10 @@
 
     const actionAddBtn = document.getElementById('pdpActionAddToComboBtn');
     const topAddBtn = document.getElementById('pdpTopAddToComboBtn');
+    const comboOfferCard = document.getElementById('pdpComboOfferCard');
+    if (comboOfferCard) {
+      comboOfferCard.style.display = isEligible ? 'flex' : 'none';
+    }
 
     function updateComboPdpUI() {
       const slots = getSlots();

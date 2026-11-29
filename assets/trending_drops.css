@@ -826,6 +826,27 @@
     white-space: nowrap !important;
   }
 }
+
+/* Single-line product titles with ellipsis across all trending/curated cards */
+.drop-card,
+.drop-info {
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+
+.drop-title,
+.drop-title a {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  -webkit-line-clamp: 1 !important;
+}
 /* ==========================================================================
    ENLARGED PRODUCT CARDS, COLOR PALETTE & QUICK ADD SYSTEM
    ========================================================================== */
@@ -1421,4 +1442,25 @@
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08) !important;
     white-space: nowrap !important;
   }
+}
+
+/* Single-line product titles with ellipsis across all trending/curated cards */
+.drop-card,
+.drop-info {
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+
+.drop-title,
+.drop-title a {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  -webkit-line-clamp: 1 !important;
 }
