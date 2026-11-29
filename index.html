@@ -18,16 +18,16 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Manrope:wght@500;600;700;800;900&amp;family=Outfit:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&amp;family=Syne:wght@700;800;900&amp;display=swap"
     rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Manrope:wght@500;600;700;800;900&amp;family=Outfit:wght@300;400;500;600;700;800;900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&amp;family=Syne:wght@700;800;900&amp;display=swap" rel="stylesheet" /></noscript>
-  <link href="styles.css?v=20261129_v55_v55" rel="stylesheet" />
-  <link href="catalog.css?v=20261129_v55_v55" rel="stylesheet" media="print" onload="this.media='all'" />
-  <link rel="stylesheet" href="microinteractions.css?v=20261129_v55_v55" />
-  <link href="combo.css?v=20261129_v55_v55" rel="stylesheet" media="print" onload="this.media='all'" />
-  <link href="assets/trending_drops.css?v=20261129_v55_v55" rel="stylesheet" media="print" onload="this.media='all'" />
+  <link href="styles.css?v=20261129_v55" rel="stylesheet" />
+  <link href="catalog.css?v=20261129_v55" rel="stylesheet" media="print" onload="this.media='all'" />
+  <link rel="stylesheet" href="microinteractions.css?v=20261129_v55" />
+  <link href="combo.css?v=20261129_v55" rel="stylesheet" media="print" onload="this.media='all'" />
+  <link href="assets/trending_drops.css?v=20261129_v55" rel="stylesheet" media="print" onload="this.media='all'" />
   <noscript>
-    <link href="catalog.css?v=20261129_v55_v55" rel="stylesheet" />
-    <link rel="stylesheet" href="microinteractions.css?v=20261129_v55_v55" />
-    <link href="combo.css?v=20261129_v55_v55" rel="stylesheet" />
-    <link href="assets/trending_drops.css?v=20261129_v55_v55" rel="stylesheet" />
+    <link href="catalog.css?v=20261129_v55" rel="stylesheet" />
+    <link rel="stylesheet" href="microinteractions.css?v=20261129_v55" />
+    <link href="combo.css?v=20261129_v55" rel="stylesheet" />
+    <link href="assets/trending_drops.css?v=20261129_v55" rel="stylesheet" />
   </noscript>
   <!-- Preload Primary Hero Visuals for Instant LCP -->
   <link as="image" href="assets/hero_bg_case_1_pc.webp" media="(min-width: 769px)" rel="preload" type="image/webp" fetchpriority="high" />
@@ -1410,19 +1410,221 @@
         if (!grid) return;
         var cards = Array.prototype.slice.call(grid.querySelectorAll('.bento-card'));
         if (!cards.length) return;
+
         var stage = document.createElement('div');
         stage.className = 'bento-slideshow-stage';
-        cards.forEach(function (card, idx) {
-          if (idx === 0) card.classList.add('is-active');
-          stage.appendChild(card);
+
+        var track = document.createElement('div');
+        track.className = 'bento-slideshow-track';
+
+        cards.forEach(function (card) {
+          var imgs = card.querySelectorAll('img');
+          for (var j = 0; j < imgs.length; j++) {
+            imgs[j].setAttribute('loading', 'eager');
+            imgs[j].loading = 'eager';
+          }
+          track.appendChild(card);
         });
+
+        // Clone first card at the end for seamless forward infinite slide loop
+        var firstClone = cards[0].cloneNode(true);
+        firstClone.setAttribute('aria-hidden', 'true');
+        firstClone.setAttribute('tabindex', '-1');
+        track.appendChild(firstClone);
+
+        stage.appendChild(track);
+
+        // Hero-style pill pagination dots at bottom center
+        var pill = document.createElement('div');
+        pill.className = 'bento-pagination-pill';
+        pill.setAttribute('aria-label', 'Everyday Essentials slider pagination');
+
+        var dotsWrap = document.createElement('div');
+        dotsWrap.className = 'bento-nav-dots';
+
+        var dots = [];
+        cards.forEach(function (card, idx) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'bento-dot' + (idx === 0 ? ' active' : '');
+          btn.setAttribute('data-index', String(idx));
+          var label = card.getAttribute('aria-label') || ('Slide ' + (idx + 1));
+          btn.setAttribute('aria-label', label);
+          btn.title = label;
+          dotsWrap.appendChild(btn);
+          dots.push(btn);
+        });
+
+        pill.appendChild(dotsWrap);
+        stage.appendChild(pill);
         grid.appendChild(stage);
+
+        var total = cards.length;
+        var pos = 0; // 0..total (where total is clone of 0)
         var current = 0;
-        setInterval(function () {
-          cards[current].classList.remove('is-active');
-          current = (current + 1) % cards.length;
-          cards[current].classList.add('is-active');
-        }, 2800);
+        var isAnimating = false;
+        var timer = null;
+        var snapTimeout = null;
+
+        function updateDots(idx) {
+          current = ((idx % total) + total) % total;
+          for (var i = 0; i < dots.length; i++) {
+            if (i === current) {
+              dots[i].classList.add('active');
+              dots[i].setAttribute('aria-current', 'true');
+            } else {
+              dots[i].classList.remove('active');
+              dots[i].removeAttribute('aria-current');
+            }
+          }
+        }
+
+        function setTrackTransform(percent, instant) {
+          if (instant) {
+            track.classList.add('is-snapping');
+          } else {
+            track.classList.remove('is-snapping');
+          }
+          track.style.transform = 'translate3d(' + percent + '%, 0, 0)';
+          if (instant) {
+            void track.offsetHeight;
+            track.classList.remove('is-snapping');
+          }
+        }
+
+        function goToPos(nextPos) {
+          if (snapTimeout) {
+            clearTimeout(snapTimeout);
+            snapTimeout = null;
+          }
+          // If currently sitting silently on clone, reset first
+          if (pos >= total) {
+            pos = 0;
+            setTrackTransform(0, true);
+          }
+          pos = nextPos;
+          isAnimating = true;
+          updateDots(pos);
+          setTrackTransform(-pos * 100, false);
+
+          if (pos === total) {
+            snapTimeout = setTimeout(function () {
+              pos = 0;
+              setTrackTransform(0, true);
+              isAnimating = false;
+              snapTimeout = null;
+            }, 740);
+          } else {
+            snapTimeout = setTimeout(function () {
+              isAnimating = false;
+              snapTimeout = null;
+            }, 740);
+          }
+        }
+
+        function startTimer() {
+          stopTimer();
+          timer = setInterval(function () {
+            if (document.hidden) return;
+            goToPos(pos + 1);
+          }, 3200);
+        }
+
+        function stopTimer() {
+          if (timer) {
+            clearInterval(timer);
+            timer = null;
+          }
+        }
+
+        // Prevent dot clicks from bubbling into card links
+        pill.addEventListener('click', function (e) {
+          e.stopPropagation();
+        });
+
+        dots.forEach(function (btn, idx) {
+          btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            e.stopPropagation();
+            if (idx === current && pos < total) {
+              startTimer();
+              return;
+            }
+            goToPos(idx);
+            startTimer();
+          });
+        });
+
+        // Pause on hover (desktop)
+        stage.addEventListener('mouseenter', stopTimer);
+        stage.addEventListener('mouseleave', startTimer);
+
+        // Smooth touch swipe on mobile with drag feedback
+        var touchStartX = 0;
+        var touchStartY = 0;
+        var touchDeltaX = 0;
+        var isSwiping = false;
+        var lockDirection = null;
+
+        stage.addEventListener('touchstart', function (e) {
+          if (e.touches.length !== 1) return;
+          if (e.target && e.target.closest && e.target.closest('.bento-pagination-pill')) return;
+          stopTimer();
+          if (pos >= total) {
+            pos = 0;
+            setTrackTransform(0, true);
+          }
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+          touchDeltaX = 0;
+          isSwiping = true;
+          lockDirection = null;
+          track.classList.add('is-snapping');
+        }, { passive: true });
+
+        stage.addEventListener('touchmove', function (e) {
+          if (!isSwiping || e.touches.length !== 1) return;
+          var dx = e.touches[0].clientX - touchStartX;
+          var dy = e.touches[0].clientY - touchStartY;
+          if (!lockDirection) {
+            if (Math.abs(dx) > 8 || Math.abs(dy) > 8) {
+              lockDirection = Math.abs(dx) >= Math.abs(dy) ? 'h' : 'v';
+            }
+          }
+          if (lockDirection === 'h') {
+            if (e.cancelable) e.preventDefault();
+            touchDeltaX = dx;
+            var w = stage.offsetWidth || 320;
+            var dragPct = (dx / w) * 100;
+            // Resist at left edge on slide 0
+            if (pos === 0 && dragPct > 0) dragPct *= 0.35;
+            track.style.transform = 'translate3d(' + (-pos * 100 + dragPct) + '%, 0, 0)';
+          }
+        }, { passive: false });
+
+        function endSwipe() {
+          if (!isSwiping) return;
+          isSwiping = false;
+          track.classList.remove('is-snapping');
+          if (lockDirection === 'h') {
+            var threshold = Math.min(48, (stage.offsetWidth || 320) * 0.14);
+            if (touchDeltaX < -threshold) {
+              goToPos(pos + 1);
+            } else if (touchDeltaX > threshold) {
+              goToPos(pos > 0 ? pos - 1 : total - 1);
+            } else {
+              goToPos(pos);
+            }
+          }
+          startTimer();
+        }
+
+        stage.addEventListener('touchend', endSwipe, { passive: true });
+        stage.addEventListener('touchcancel', endSwipe, { passive: true });
+
+        updateDots(0);
+        setTrackTransform(0, true);
+        startTimer();
       })();
     </script>
     <!-- SECTION: POPULAR CHOICES BENTO (Shopify: sections/popular-choices.liquid) -->
