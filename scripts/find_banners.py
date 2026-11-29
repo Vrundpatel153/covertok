@@ -1,13 +1,8 @@
-import glob, re
+with open('index.html', 'r', encoding='utf-8') as f:
+    lines = f.readlines()
 
-for f in ['index.html', 'collections.html', 'styles.css', 'assets/home_products.js', 'assets/catalog.js']:
-    with open(f, 'r', encoding='utf-8', errors='ignore') as fp:
-        c = fp.read()
-    for phrase in ['Comfort meets style', 'Made for your style', 'STARTING FROM ₹799', 'STARTING FROM ₹399', 'BANDS', 'COVERS']:
-        if phrase in c:
-            for m in re.finditer(re.escape(phrase), c):
-                idx = m.start()
-                print(f"{f}: found '{phrase}' at {idx}")
-                print(c[max(0, idx-200):min(len(c), idx+400)])
-                print('='*50)
-                break
+for i, line in enumerate(lines):
+    if 'Comfort meets style' in line or 'Ultra-thin. Protective' in line:
+        print(f'Line {i+1}:')
+        for j in range(max(0, i-5), min(len(lines), i+15)):
+            print(f'  {j+1}: {lines[j].strip()[:100]}')

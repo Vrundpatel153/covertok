@@ -1,28 +1,25 @@
 import os
-import json
+import glob
+from PIL import Image
 
-targets = [
-    'multi-color-silicone-suction-grips-phone-holder-with-kickstand',
-    'premium-silicone-watch-bands-available-in-18-colors-copy-1',
-    'pastel-heart-print-soft-silicone-phone-case',
-    'luxury-quilted-crossbody-wallet-phone-case-copy-1',
-    'heart-iphone-charger-case-set-with-matching-cable-',
-    'silicone-airpods-cases-with-rope-strap-copy',
-    'title-butterfly-charm-airpods-case--copy',
-    'pearl-charm-bow-airpods-cases--copy',
-    'ultra-thin-frosted-phone-cases-copy',
-    'trendy-graphic-phone-cases-copy',
-    'cute-bear-phone-case-with-plush-keychain-copy-1',
-    'untitled-27jul_18-46',
-    'bumper-case'
+dirs = [
+    'assets/products/transparent-magnetic-wireless-charging-case',
+    'assets/products/pearl-charm-bow-airpods-cases',
+    'assets/products/glow-sand-airpods-cases-playful-luminous',
+    'assets/products/crystal-beaded-phone-charm',
+    'assets/products/crystal-butterfly-beaded-phone-charm'
 ]
 
-for t in targets:
-    p = os.path.join('assets', 'products', t)
-    if os.path.exists(p):
-        print(f"\n=== {t} ===")
-        for root, dirs, files in os.walk(p):
-            rel = os.path.relpath(root, p)
-            if files:
-                print(f"  [{rel}] {len(files)} files: {files[:4]}")
-
+for d in dirs:
+    print(f"\n=== DIRECTORY: {d} ===")
+    if not os.path.exists(d):
+        print("  DOES NOT EXIST!")
+        continue
+    files = glob.glob(f"{d}/**/*.*", recursive=True)
+    for f in sorted(files):
+        if any(f.lower().endswith(ext) for ext in ['.webp', '.png', '.jpg', '.jpeg']):
+            try:
+                im = Image.open(f)
+                print(f"  {f} | {im.size} | {im.mode}")
+            except Exception as e:
+                print(f"  {f} | ERROR: {e}")

@@ -1,25 +1,33 @@
-import os
+import re
 
-old_cb = "20261129_v47_full_1_1_bleed_no_space"
-new_cb = "20261129_v48_full_bleed_live"
+new_v = '20261129_v49_glow_sand_pearl_bow_minimal_banners'
 
-updated_files = []
+# 1. assets/catalog.js
+with open('assets/catalog.js', 'r', encoding='utf-8') as f:
+    cat = f.read()
+cat = re.sub(r'const v = [\'"][^\'"]+[\'"];', f"const v = '{new_v}';", cat)
+with open('assets/catalog.js', 'w', encoding='utf-8') as f:
+    f.write(cat)
 
-for root, dirs, files in os.walk('.'):
-    if any(x in root for x in ['.git', '.gemini', 'node_modules', 'scripts/test_out']):
-        continue
-    for f in files:
-        if f.endswith(('.html', '.js', '.css')):
-            p = os.path.join(root, f)
-            try:
-                with open(p, 'r', encoding='utf-8') as file:
-                    content = file.read()
-                if old_cb in content:
-                    new_content = content.replace(old_cb, new_cb)
-                    with open(p, 'w', encoding='utf-8') as file:
-                        file.write(new_content)
-                    updated_files.append(p)
-            except Exception as e:
-                pass
+# 2. assets/pdp_controller.js
+with open('assets/pdp_controller.js', 'r', encoding='utf-8') as f:
+    pdp = f.read()
+pdp = re.sub(r'const v = [\'"]2026[^\'"]+[\'"];', f"const v = '{new_v}';", pdp)
+with open('assets/pdp_controller.js', 'w', encoding='utf-8') as f:
+    f.write(pdp)
 
-print(f"Updated cache buster in {len(updated_files)} files to {new_cb}.")
+# 3. HTML files
+html_files = [
+    'index.html', 'collections.html', 'product.html', 'about.html',
+    'contact.html', 'privacy-policy.html', 'refund-policy.html',
+    'shipping-policy.html', 'terms-of-service.html', 'combo.html'
+]
+
+for hf in html_files:
+    with open(hf, 'r', encoding='utf-8') as f:
+        content = f.read()
+    content = re.sub(r'v=202611\d+_[a-zA-Z0-9_]+', f'v={new_v}', content)
+    with open(hf, 'w', encoding='utf-8') as f:
+        f.write(content)
+
+print('Cache busters successfully bumped to:', new_v)
