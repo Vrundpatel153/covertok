@@ -3031,102 +3031,106 @@ html, body {
 
 /* Elevate WhatsApp FAB when sticky bar is active on desktop so it floats cleanly above it */
 .pdp-floating-whatsapp.elevated,
-body.sticky-bar-visible .pdp-floating-whatsapp {
-  bottom: 88px;
+body.sticky-bar-visible .pdp-floating-whatsapp,
+body.sticky-bar-visible .floating-whatsapp-btn {
+  bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
 }
 
-/* 12. DYNAMIC ISLAND FLOATING MIDDLE PILL (STREAMLINED & OPTIMIZED) */
+/* 12. FULL RECTANGLE STICKY BOTTOM BAR (EDGE-TO-EDGE) */
 .pdp-sticky-bar {
   position: fixed !important;
-  bottom: 24px !important;
-  left: 50% !important;
-  right: auto !important;
-  width: auto !important;
-  max-width: min(94vw, 440px) !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
   z-index: 9980 !important;
-  background: rgba(12, 13, 16, 0.94) !important;
+  background: rgba(12, 13, 16, 0.96) !important;
   backdrop-filter: blur(28px) saturate(190%) !important;
   -webkit-backdrop-filter: blur(28px) saturate(190%) !important;
-  border: 1px solid rgba(255, 255, 255, 0.16) !important;
-  border-radius: 999px !important;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55), 0 4px 14px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.2) !important;
-  padding: 6px 7px 6px 18px !important;
+  border: none !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 0 !important;
+  box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.45) !important;
+  padding: 12px 24px calc(12px + env(safe-area-inset-bottom, 0px)) !important;
   display: flex !important;
   align-items: center !important;
-  transform: translateX(-50%) translateY(140%) scale(0.95) !important;
+  transform: translateY(100%) !important;
   opacity: 0 !important;
   pointer-events: none !important;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.24s ease !important;
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.24s ease !important;
   box-sizing: border-box !important;
 }
 
 .pdp-sticky-bar.visible {
-  transform: translateX(-50%) translateY(0) scale(1) !important;
+  transform: translateY(0) !important;
   opacity: 1 !important;
   pointer-events: auto !important;
 }
 
 .pdp-sticky-container {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  box-sizing: border-box;
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+  box-sizing: border-box !important;
 }
 
 .pdp-sticky-price-wrap {
-  display: flex;
-  align-items: center;
-  flex-shrink: 0;
+  display: flex !important;
+  align-items: center !important;
+  flex-shrink: 0 !important;
 }
 
 .pdp-sticky-price {
-  font-family: var(--pdp-font-head, -apple-system, sans-serif);
-  font-size: 1.15rem;
-  font-weight: 800;
+  font-family: var(--pdp-font-head, -apple-system, sans-serif) !important;
+  font-size: 1.25rem !important;
+  font-weight: 800 !important;
   color: #FFFFFF !important;
-  letter-spacing: -0.02em;
-  white-space: nowrap;
+  letter-spacing: -0.02em !important;
+  white-space: nowrap !important;
 }
 
 .pdp-sticky-actions {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  flex-shrink: 0;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  flex-shrink: 0 !important;
 }
 
 .pdp-sticky-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  font-family: var(--pdp-font-head, -apple-system, sans-serif);
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  height: 38px;
-  padding: 0 16px;
-  border-radius: 999px;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-  box-sizing: border-box;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  font-family: var(--pdp-font-head, -apple-system, sans-serif) !important;
+  font-size: 0.82rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  height: 42px !important;
+  padding: 0 24px !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  white-space: nowrap !important;
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  box-sizing: border-box !important;
 }
 
 .pdp-sticky-btn-cart {
   background: rgba(255, 255, 255, 0.12) !important;
   color: #FFFFFF !important;
-  border: 1.5px solid rgba(255, 255, 255, 0.22) !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.24) !important;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
 }
 
 .pdp-sticky-btn-cart:hover {
   background: rgba(255, 255, 255, 0.22) !important;
-  border-color: rgba(255, 255, 255, 0.38) !important;
-  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  transform: translateY(-1px) !important;
   color: #FFFFFF !important;
 }
 
@@ -3139,14 +3143,8 @@ body.sticky-bar-visible .pdp-floating-whatsapp {
 
 .pdp-sticky-btn-buy:hover {
   background: #F4F4F5 !important;
-  transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(255, 255, 255, 0.32) !important;
-}
-
-.pdp-sticky-btn-buy:hover {
-  background: #F4F4F5 !important;
   color: #000000 !important;
-  transform: translateY(-1px) scale(1.02);
+  transform: translateY(-1px) scale(1.02) !important;
   box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4) !important;
 }
 
@@ -3859,20 +3857,23 @@ body.sticky-bar-visible .pdp-floating-whatsapp {
     left: auto !important;
   }
 
-  /* 10. STICKY FLOATING POPUP PILL (MOBILE OPTIMIZED) */
+  /* 10. STICKY FULL RECTANGLE BOTTOM BAR (MOBILE FULL-WIDTH EDGE-TO-EDGE) */
   .pdp-sticky-bar {
-    bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
-    left: 50% !important;
-    right: auto !important;
-    transform: translateX(-50%) translateY(140%) scale(0.95) !important;
-    width: auto !important;
-    max-width: 95vw !important;
-    padding: 5px 6px 5px 14px !important;
-    border-radius: 999px !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    transform: translateY(100%) !important;
+    border-radius: 0 !important;
+    border: none !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.14) !important;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)) !important;
+    box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.45) !important;
   }
 
   .pdp-sticky-bar.visible {
-    transform: translateX(-50%) translateY(0) scale(1) !important;
+    transform: translateY(0) !important;
   }
 
   .pdp-sticky-container {
@@ -3886,25 +3887,27 @@ body.sticky-bar-visible .pdp-floating-whatsapp {
   }
 
   .pdp-sticky-price {
-    font-size: 1.05rem !important;
+    font-size: 1.15rem !important;
     color: #FFFFFF !important;
     font-weight: 800 !important;
   }
 
   .pdp-sticky-actions {
-    display: inline-flex !important;
+    display: flex !important;
     align-items: center !important;
-    gap: 6px !important;
-    flex-shrink: 0 !important;
+    flex: 1 !important;
+    justify-content: flex-end !important;
+    gap: 8px !important;
   }
 
   .pdp-sticky-btn {
-    height: 36px !important;
-    padding: 0 11px !important;
-    font-size: 0.72rem !important;
+    height: 40px !important;
+    padding: 0 16px !important;
+    font-size: 0.74rem !important;
     font-weight: 800 !important;
     letter-spacing: 0.03em !important;
     white-space: nowrap !important;
+    border-radius: 8px !important;
   }
 
   .pdp-sticky-btn svg {
@@ -3920,9 +3923,11 @@ body.sticky-bar-visible .pdp-floating-whatsapp {
     max-width: 30% !important;
   }
   .pdp-sticky-btn {
-    padding: 10px 6px !important;
-    font-size: 0.71rem !important;
-    letter-spacing: 0.01em !important;
+    padding: 0 10px !important;
+    font-size: 0.70rem !important;
+    letter-spacing: 0.02em !important;
+    border-radius: 8px !important;
+    height: 40px !important;
   }
 }
 
