@@ -1788,7 +1788,6 @@
   // Appears ONLY when scrolling down from the product description section
   function setupStickyBar() {
     const bar = document.getElementById('pdpStickyBar');
-    const wa = document.getElementById('floatingWhatsappBtn') || document.getElementById('floatingWhatsAppBtn') || document.querySelector('.floating-whatsapp-btn');
     if (!bar) return;
 
     // Checks if the user has scrolled down past the description section
@@ -1818,7 +1817,6 @@
         isScrollingToTop = true;
         bar.classList.remove('visible');
         document.body.classList.remove('sticky-bar-visible');
-        if (wa) wa.classList.remove('elevated');
       });
     });
 
@@ -1832,7 +1830,6 @@
         } else {
           bar.classList.remove('visible');
           document.body.classList.remove('sticky-bar-visible');
-          if (wa) wa.classList.remove('elevated');
           ticking = false;
           return;
         }
@@ -1852,11 +1849,9 @@
       if (isPastDesc && !isAtFooter) {
         bar.classList.add('visible');
         document.body.classList.add('sticky-bar-visible');
-        if (wa) wa.classList.add('elevated');
       } else {
         bar.classList.remove('visible');
         document.body.classList.remove('sticky-bar-visible');
-        if (wa) wa.classList.remove('elevated');
       }
       ticking = false;
     };

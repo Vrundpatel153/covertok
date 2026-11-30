@@ -5133,3 +5133,20 @@ html body #siteHeader,
     margin: 0 auto !important;
   }
 }
+
+/* ==========================================================================
+   PERMANENT COMPLETE REMOVAL OF WHATSAPP FROM PDP
+   ========================================================================== */
+.floating-whatsapp-btn,
+#floatingWhatsappBtn,
+#floatingWhatsAppBtn,
+.pdp-floating-whatsapp,
+[href*="wa.me"],
+[href*="api.whatsapp.com"].floating-whatsapp-btn {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+}

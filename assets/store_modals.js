@@ -295,7 +295,7 @@
               </div>
               <div>
                 <div class="checkout-option-title">VIP Same-Day Dispatch (Within 2 Hours)</div>
-                <div class="checkout-option-sub">Guaranteed instant dispatch with live WhatsApp flight tracking</div>
+                <div class="checkout-option-sub">Guaranteed instant dispatch with live priority tracking</div>
               </div>
             </div>
             <span class="checkout-option-price">+Rs. 99.00</span>
@@ -374,7 +374,7 @@
                 <circle cx="18.5" cy="18.5" r="2.5"></circle>
               </svg>
               Estimated Delivery: <strong>Tomorrow, by 6:00 PM</strong><br>
-              Live tracking link will be sent to your WhatsApp number.
+              Live tracking link will be sent via SMS / email.
             </p>
 
             <div style="display: flex; gap: 12px; justify-content: center;">
@@ -477,7 +477,7 @@
             </div>
             <div style="font-size: 0.825rem; font-weight: 700; color: #171513; margin-bottom: 2px;">Leather Wallet Card Holder With Kickstand</div>
             <div style="font-size: 0.775rem; color: #64748B; margin-bottom: 12px;">Delivered on Oct 28, 2025 &bull; Rs. 1,099.00</div>
-            <a href="https://api.whatsapp.com/send?phone=919838688544" target="_blank" rel="noopener noreferrer" class="btn btn-pill-outline" style="padding: 6px 14px; font-size: 0.775rem; border-radius: 999px; text-decoration: none;">
+            <a href="mailto:support@covertok.com" class="btn btn-pill-outline" style="padding: 6px 14px; font-size: 0.775rem; border-radius: 999px; text-decoration: none;">
               Request Invoice
             </a>
           </div>
@@ -600,8 +600,8 @@
       </div>
 
       <div class="app-sheet-footer">
-        <a href="https://api.whatsapp.com/send?phone=919838688544" target="_blank" rel="noopener noreferrer" class="btn btn-pill-outline full-width" style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; border-radius: 999px; text-decoration: none; padding: 10px;">
-          <span>Need help? Chat with Courier Support on WhatsApp</span>
+        <a href="contact.html" class="btn btn-pill-outline full-width" style="display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; border-radius: 999px; text-decoration: none; padding: 10px;">
+          <span>Need help? Contact Courier Support</span>
         </a>
       </div>
     </div>

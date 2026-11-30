@@ -58209,3 +58209,26 @@ body.mobile-nav-open {
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   PERMANENT COMPLETE REMOVAL OF WHATSAPP FROM EVERYWHERE
+   ========================================================================== */
+.floating-whatsapp-btn,
+#floatingWhatsappBtn,
+#floatingWhatsAppBtn,
+.pdp-floating-whatsapp,
+[href*="wa.me"],
+[href*="api.whatsapp.com"].floating-whatsapp-btn,
+.footer-social-btn[aria-label="WhatsApp"],
+.sidebar-help-btn.btn-whatsapp,
+.channel-icon-wrap.whatsapp-green,
+.whatsapp-green {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
