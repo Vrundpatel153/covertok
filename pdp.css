@@ -524,7 +524,7 @@ html, body {
 .pdp-main-img {
   width: 100%;
   height: 100%;
-  object-fit: cover !important;
+  object-fit: contain !important;
   object-position: center;
   user-select: none;
   -webkit-user-drag: none;
@@ -3283,10 +3283,11 @@ body.sticky-bar-visible .floating-whatsapp-btn {
   }
 
   .pdp-main-stage {
-    width: 100% !important;
-    max-width: min(440px, 94vw) !important;
+    width: min(100%, 440px, 94vw, 58vh) !important;
+    max-width: 440px !important;
     aspect-ratio: 1 / 1 !important;
-    max-height: min(440px, 58vh) !important;
+    height: auto !important;
+    max-height: none !important;
     background: #FFFFFF !important;
     border-radius: 20px !important;
     border: 1.5px solid #141416 !important;
@@ -3304,7 +3305,7 @@ body.sticky-bar-visible .floating-whatsapp-btn {
     width: 100% !important;
     height: 100% !important;
     max-height: 100% !important;
-    object-fit: cover !important;
+    object-fit: contain !important;
     object-position: center !important;
     border-radius: 20px !important;
     background: #FFFFFF !important;
