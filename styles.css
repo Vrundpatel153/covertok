@@ -22655,7 +22655,7 @@ a.footer-contact-main:hover {
 
 
 
-  color: #C59B27;
+  color: #0E0F12;
 
 
 
@@ -22663,7 +22663,7 @@ a.footer-contact-main:hover {
 
 
 
-  -webkit-text-fill-color: #C59B27;
+  -webkit-text-fill-color: #0E0F12;
 
 
 
@@ -22851,7 +22851,7 @@ a.footer-contact-main:hover {
 
 
 
-  background: rgba(20, 18, 15, 0.76) !important;
+  background: rgba(18, 18, 22, 0.82) !important;
 
 
 
@@ -22863,7 +22863,7 @@ a.footer-contact-main:hover {
 
 
 
-  border: 1.2px solid rgba(220, 185, 135, 0.45) !important;
+  border: 1.2px solid rgba(255, 255, 255, 0.18) !important;
 
 
 
@@ -22871,7 +22871,7 @@ a.footer-contact-main:hover {
 
 
 
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.15) !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.12) !important;
 
 
 
@@ -22919,11 +22919,11 @@ a.footer-contact-main:hover {
 
 
 
-  background: rgba(34, 28, 22, 0.90) !important;
+  background: rgba(26, 26, 32, 0.94) !important;
 
 
 
-  border-color: rgba(234, 202, 166, 0.92) !important;
+  border-color: rgba(255, 255, 255, 0.38) !important;
 
 
 
@@ -22931,7 +22931,7 @@ a.footer-contact-main:hover {
 
 
 
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), 0 0 20px rgba(220, 185, 135, 0.25) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 20px rgba(255, 255, 255, 0.1) !important;
 
 
 
@@ -22983,7 +22983,7 @@ a.footer-contact-main:hover {
 
 
 
-  color: #E2B980;
+  color: #FFFFFF;
 
 
 
@@ -22991,7 +22991,7 @@ a.footer-contact-main:hover {
 
 
 
-  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, color 0.3s ease;
 
 
 
@@ -23011,7 +23011,7 @@ a.footer-contact-main:hover {
 
 
 
-  color: #ECC895;
+  color: #FFFFFF;
 
 
 
@@ -23191,11 +23191,11 @@ a.footer-contact-main:hover {
 
 
 
-  border: 1.5px solid rgba(220, 185, 135, 0.45);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
 
 
 
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
 
 
 
@@ -23568,7 +23568,7 @@ a.footer-contact-main:hover {
 
 
 
-  border-top: 1px solid rgba(234, 202, 166, 0.4);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
 
 
 
@@ -23924,11 +23924,11 @@ a.footer-contact-main:hover {
 
 
 
-  border-color: #EACAA6;
+  border-color: #FFFFFF;
 
 
 
-  background: rgba(234, 202, 166, 0.08);
+  background: rgba(255, 255, 255, 0.08);
 
 
 
@@ -23996,7 +23996,7 @@ a.footer-contact-main:hover {
 
 
 
-  background: #EACAA6;
+  background: #FFFFFF;
 
 
 
@@ -24252,7 +24252,7 @@ a.footer-contact-main:hover {
 
 
 
-  border-color: rgba(234, 202, 166, 0.5);
+  border-color: rgba(255, 255, 255, 0.4);
 
 
 
@@ -24272,7 +24272,7 @@ a.footer-contact-main:hover {
 
 
 
-  border-color: #EACAA6;
+  border-color: #FFFFFF;
 
 
 
@@ -24280,7 +24280,7 @@ a.footer-contact-main:hover {
 
 
 
-  box-shadow: 0 0 20px rgba(234, 202, 166, 0.25);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
 
 
 
@@ -24584,7 +24584,7 @@ a.footer-contact-main:hover {
 
 
 
-  background: #EACAA6;
+  background: #FFFFFF;
 
 
 
@@ -24592,7 +24592,7 @@ a.footer-contact-main:hover {
 
 
 
-  border-color: #EACAA6;
+  border-color: #FFFFFF;
 
 
 
@@ -25173,8 +25173,8 @@ a.footer-contact-main:hover {
   }
 
   .combo-title-gold {
-    color: #D4AF37 !important;
-    -webkit-text-fill-color: #D4AF37 !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
   }
 
   .combo-subtitle {
