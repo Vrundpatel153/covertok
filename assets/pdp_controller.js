@@ -1203,7 +1203,13 @@
       document.querySelectorAll('.bundle-card-add-btn').forEach(btn => {
         const bId = String(btn.getAttribute('data-id') || '');
         const inCart = cart.some(i => String(i.id) === bId);
-        btn.textContent = inCart ? 'In Cart · Add Again?' : 'Add to Cart';
+        if (inCart) {
+          btn.classList.add('in-cart');
+          btn.innerHTML = '<span class="bundle-btn-pc">In Cart · Add Again</span><span class="bundle-btn-mob">Add Again +</span>';
+        } else {
+          btn.classList.remove('in-cart');
+          btn.textContent = 'Add to Cart';
+        }
       });
     };
 
@@ -1224,7 +1230,8 @@
             qty: 1,
             img: bImg,
             color: bColor,
-            model: ''
+            model: '',
+            _skipAlreadyPrompt: true
           });
         }
         syncBundleCartButtons();
