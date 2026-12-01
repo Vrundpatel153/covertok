@@ -3398,6 +3398,9 @@ body.sticky-bar-visible .floating-whatsapp-btn {
     margin-bottom: 6px !important;
     word-break: break-word !important;
     overflow-wrap: break-word !important;
+    text-wrap: wrap !important;
+    width: 100% !important;
+    max-width: 100% !important;
   }
 
   .pdp-product-subtitle {
