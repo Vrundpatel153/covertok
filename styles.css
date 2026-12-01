@@ -58240,7 +58240,9 @@ body.mobile-nav-open {
   .drops-subtitle,
   .fl-subtext,
   .bento-subtitle,
-  .bento-intro-card .bento-subtitle {
+  .bento-intro-card .bento-subtitle,
+  .popular-subtitle,
+  .hardware-subtitle {
     display: none !important;
   }
 }
