@@ -58232,3 +58232,15 @@ body.mobile-nav-open {
   margin: 0 !important;
   padding: 0 !important;
 }
+
+/* ==========================================================================
+   MOBILE ONLY: HIDE SECTION SUB-LINES FOR CLEANER MOBILE LAYOUT
+   ========================================================================== */
+@media (max-width: 768px) {
+  .drops-subtitle,
+  .fl-subtext,
+  .bento-subtitle,
+  .bento-intro-card .bento-subtitle {
+    display: none !important;
+  }
+}
