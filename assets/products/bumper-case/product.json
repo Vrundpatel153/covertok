@@ -26,35 +26,48 @@
   "primary_image": "assets/products/bumper-case/black/01_packshot.webp",
   "images": [
     "assets/products/bumper-case/black/01_packshot.webp",
-    "assets/products/bumper-case/black/02_lifestyle.png",
     "assets/products/bumper-case/dark-blue/01_packshot.webp",
-    "assets/products/bumper-case/dark-blue/02_lifestyle.png",
     "assets/products/bumper-case/natural-titanium/01_packshot.webp",
-    "assets/products/bumper-case/natural-titanium/02_lifestyle.png",
     "assets/products/bumper-case/desert-titanium/01_packshot.webp",
-    "assets/products/bumper-case/desert-titanium/02_lifestyle.png",
     "assets/products/bumper-case/dark-red/01_packshot.webp",
-    "assets/products/bumper-case/dark-red/02_lifestyle.png",
     "assets/products/bumper-case/sierra-blue/01_packshot.webp",
-    "assets/products/bumper-case/sierra-blue/02_lifestyle.png",
     "assets/products/bumper-case/cosmic-orange/01_packshot.webp",
-    "assets/products/bumper-case/cosmic-orange/02_lifestyle.png",
-    "assets/products/bumper-case/extra/01_extra.webp",
-    "assets/products/bumper-case/extra/02_extra.webp",
-    "assets/products/bumper-case/extra/03_extra.webp",
-    "assets/products/bumper-case/extra/04_extra.webp",
-    "assets/products/bumper-case/extra/05_extra.webp",
-    "assets/products/bumper-case/extra/06_extra.webp",
-    "assets/products/bumper-case/extra/07_extra.webp",
-    "assets/products/bumper-case/extra/08_extra.webp",
-    "assets/products/bumper-case/extra/09_extra.webp",
-    "assets/products/bumper-case/extra/10_extra.webp",
-    "assets/products/bumper-case/extra/11_extra.webp",
-    "assets/products/bumper-case/extra/12_extra.webp",
-    "assets/products/bumper-case/extra/13_extra.webp",
-    "assets/products/bumper-case/extra/14_extra.webp",
-    "assets/products/bumper-case/extra/15_extra.webp",
-    "assets/products/bumper-case/extra/16_extra.webp"
+    "assets/products/bumper-case/black/01_model.webp",
+    "assets/products/bumper-case/black/02_angle.webp",
+    "assets/products/bumper-case/black/03_quality.webp",
+    "assets/products/bumper-case/black/04_feature.webp",
+    "assets/products/bumper-case/black/05_marketing.webp",
+    "assets/products/bumper-case/dark-blue/02_lifestyle.webp",
+    "assets/products/bumper-case/dark-blue/01_model.webp",
+    "assets/products/bumper-case/dark-blue/02_angle.webp",
+    "assets/products/bumper-case/dark-blue/03_quality.webp",
+    "assets/products/bumper-case/dark-blue/04_feature.webp",
+    "assets/products/bumper-case/dark-blue/05_marketing.webp",
+    "assets/products/bumper-case/natural-titanium/01_model.webp",
+    "assets/products/bumper-case/natural-titanium/02_angle.webp",
+    "assets/products/bumper-case/natural-titanium/03_quality.webp",
+    "assets/products/bumper-case/natural-titanium/04_feature.webp",
+    "assets/products/bumper-case/natural-titanium/05_marketing.webp",
+    "assets/products/bumper-case/desert-titanium/01_model.webp",
+    "assets/products/bumper-case/desert-titanium/02_angle.webp",
+    "assets/products/bumper-case/desert-titanium/03_quality.webp",
+    "assets/products/bumper-case/desert-titanium/04_feature.webp",
+    "assets/products/bumper-case/desert-titanium/05_marketing.webp",
+    "assets/products/bumper-case/dark-red/01_model.webp",
+    "assets/products/bumper-case/dark-red/02_angle.webp",
+    "assets/products/bumper-case/dark-red/03_quality.webp",
+    "assets/products/bumper-case/dark-red/04_feature.webp",
+    "assets/products/bumper-case/dark-red/05_marketing.webp",
+    "assets/products/bumper-case/sierra-blue/01_model.webp",
+    "assets/products/bumper-case/sierra-blue/02_angle.webp",
+    "assets/products/bumper-case/sierra-blue/03_quality.webp",
+    "assets/products/bumper-case/sierra-blue/04_feature.webp",
+    "assets/products/bumper-case/sierra-blue/05_marketing.webp",
+    "assets/products/bumper-case/cosmic-orange/01_model.webp",
+    "assets/products/bumper-case/cosmic-orange/02_angle.webp",
+    "assets/products/bumper-case/cosmic-orange/03_quality.webp",
+    "assets/products/bumper-case/cosmic-orange/04_feature.webp",
+    "assets/products/bumper-case/cosmic-orange/05_marketing.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -65,9 +78,20 @@
       "image": "assets/products/bumper-case/black/01_packshot.webp",
       "images": [
         "assets/products/bumper-case/black/01_packshot.webp",
-        "assets/products/bumper-case/black/02_lifestyle.png"
+        "assets/products/bumper-case/black/01_model.webp",
+        "assets/products/bumper-case/black/02_angle.webp",
+        "assets/products/bumper-case/black/03_quality.webp",
+        "assets/products/bumper-case/black/04_feature.webp",
+        "assets/products/bumper-case/black/05_marketing.webp"
       ],
-      "value": "#18181B"
+      "value": "#18181B",
+      "showcase": [
+        "assets/products/bumper-case/black/01_model.webp",
+        "assets/products/bumper-case/black/02_angle.webp",
+        "assets/products/bumper-case/black/03_quality.webp",
+        "assets/products/bumper-case/black/04_feature.webp",
+        "assets/products/bumper-case/black/05_marketing.webp"
+      ]
     },
     {
       "name": "Dark Blue",
@@ -76,9 +100,21 @@
       "image": "assets/products/bumper-case/dark-blue/01_packshot.webp",
       "images": [
         "assets/products/bumper-case/dark-blue/01_packshot.webp",
-        "assets/products/bumper-case/dark-blue/02_lifestyle.png"
+        "assets/products/bumper-case/dark-blue/02_lifestyle.webp",
+        "assets/products/bumper-case/dark-blue/01_model.webp",
+        "assets/products/bumper-case/dark-blue/02_angle.webp",
+        "assets/products/bumper-case/dark-blue/03_quality.webp",
+        "assets/products/bumper-case/dark-blue/04_feature.webp",
+        "assets/products/bumper-case/dark-blue/05_marketing.webp"
       ],
-      "value": "#1E3A8A"
+      "value": "#1E3A8A",
+      "showcase": [
+        "assets/products/bumper-case/dark-blue/01_model.webp",
+        "assets/products/bumper-case/dark-blue/02_angle.webp",
+        "assets/products/bumper-case/dark-blue/03_quality.webp",
+        "assets/products/bumper-case/dark-blue/04_feature.webp",
+        "assets/products/bumper-case/dark-blue/05_marketing.webp"
+      ]
     },
     {
       "name": "Natural Titanium",
@@ -87,9 +123,20 @@
       "image": "assets/products/bumper-case/natural-titanium/01_packshot.webp",
       "images": [
         "assets/products/bumper-case/natural-titanium/01_packshot.webp",
-        "assets/products/bumper-case/natural-titanium/02_lifestyle.png"
+        "assets/products/bumper-case/natural-titanium/01_model.webp",
+        "assets/products/bumper-case/natural-titanium/02_angle.webp",
+        "assets/products/bumper-case/natural-titanium/03_quality.webp",
+        "assets/products/bumper-case/natural-titanium/04_feature.webp",
+        "assets/products/bumper-case/natural-titanium/05_marketing.webp"
       ],
-      "value": "#CBD5E1"
+      "value": "#CBD5E1",
+      "showcase": [
+        "assets/products/bumper-case/natural-titanium/01_model.webp",
+        "assets/products/bumper-case/natural-titanium/02_angle.webp",
+        "assets/products/bumper-case/natural-titanium/03_quality.webp",
+        "assets/products/bumper-case/natural-titanium/04_feature.webp",
+        "assets/products/bumper-case/natural-titanium/05_marketing.webp"
+      ]
     },
     {
       "name": "Desert titanium",
@@ -98,9 +145,20 @@
       "image": "assets/products/bumper-case/desert-titanium/01_packshot.webp",
       "images": [
         "assets/products/bumper-case/desert-titanium/01_packshot.webp",
-        "assets/products/bumper-case/desert-titanium/02_lifestyle.png"
+        "assets/products/bumper-case/desert-titanium/01_model.webp",
+        "assets/products/bumper-case/desert-titanium/02_angle.webp",
+        "assets/products/bumper-case/desert-titanium/03_quality.webp",
+        "assets/products/bumper-case/desert-titanium/04_feature.webp",
+        "assets/products/bumper-case/desert-titanium/05_marketing.webp"
       ],
-      "value": "#D4A373"
+      "value": "#D4A373",
+      "showcase": [
+        "assets/products/bumper-case/desert-titanium/01_model.webp",
+        "assets/products/bumper-case/desert-titanium/02_angle.webp",
+        "assets/products/bumper-case/desert-titanium/03_quality.webp",
+        "assets/products/bumper-case/desert-titanium/04_feature.webp",
+        "assets/products/bumper-case/desert-titanium/05_marketing.webp"
+      ]
     },
     {
       "name": "Dark red",
@@ -109,9 +167,20 @@
       "image": "assets/products/bumper-case/dark-red/01_packshot.webp",
       "images": [
         "assets/products/bumper-case/dark-red/01_packshot.webp",
-        "assets/products/bumper-case/dark-red/02_lifestyle.png"
+        "assets/products/bumper-case/dark-red/01_model.webp",
+        "assets/products/bumper-case/dark-red/02_angle.webp",
+        "assets/products/bumper-case/dark-red/03_quality.webp",
+        "assets/products/bumper-case/dark-red/04_feature.webp",
+        "assets/products/bumper-case/dark-red/05_marketing.webp"
       ],
-      "value": "#991B1B"
+      "value": "#991B1B",
+      "showcase": [
+        "assets/products/bumper-case/dark-red/01_model.webp",
+        "assets/products/bumper-case/dark-red/02_angle.webp",
+        "assets/products/bumper-case/dark-red/03_quality.webp",
+        "assets/products/bumper-case/dark-red/04_feature.webp",
+        "assets/products/bumper-case/dark-red/05_marketing.webp"
+      ]
     },
     {
       "name": "Sierra blue",
@@ -120,9 +189,20 @@
       "image": "assets/products/bumper-case/sierra-blue/01_packshot.webp",
       "images": [
         "assets/products/bumper-case/sierra-blue/01_packshot.webp",
-        "assets/products/bumper-case/sierra-blue/02_lifestyle.png"
+        "assets/products/bumper-case/sierra-blue/01_model.webp",
+        "assets/products/bumper-case/sierra-blue/02_angle.webp",
+        "assets/products/bumper-case/sierra-blue/03_quality.webp",
+        "assets/products/bumper-case/sierra-blue/04_feature.webp",
+        "assets/products/bumper-case/sierra-blue/05_marketing.webp"
       ],
-      "value": "#93C5FD"
+      "value": "#93C5FD",
+      "showcase": [
+        "assets/products/bumper-case/sierra-blue/01_model.webp",
+        "assets/products/bumper-case/sierra-blue/02_angle.webp",
+        "assets/products/bumper-case/sierra-blue/03_quality.webp",
+        "assets/products/bumper-case/sierra-blue/04_feature.webp",
+        "assets/products/bumper-case/sierra-blue/05_marketing.webp"
+      ]
     },
     {
       "name": "Cosmic orange",
@@ -131,9 +211,20 @@
       "image": "assets/products/bumper-case/cosmic-orange/01_packshot.webp",
       "images": [
         "assets/products/bumper-case/cosmic-orange/01_packshot.webp",
-        "assets/products/bumper-case/cosmic-orange/02_lifestyle.png"
+        "assets/products/bumper-case/cosmic-orange/01_model.webp",
+        "assets/products/bumper-case/cosmic-orange/02_angle.webp",
+        "assets/products/bumper-case/cosmic-orange/03_quality.webp",
+        "assets/products/bumper-case/cosmic-orange/04_feature.webp",
+        "assets/products/bumper-case/cosmic-orange/05_marketing.webp"
       ],
-      "value": "#FF6A3D"
+      "value": "#FF6A3D",
+      "showcase": [
+        "assets/products/bumper-case/cosmic-orange/01_model.webp",
+        "assets/products/bumper-case/cosmic-orange/02_angle.webp",
+        "assets/products/bumper-case/cosmic-orange/03_quality.webp",
+        "assets/products/bumper-case/cosmic-orange/04_feature.webp",
+        "assets/products/bumper-case/cosmic-orange/05_marketing.webp"
+      ]
     }
   ],
   "models": [
@@ -7325,5 +7416,12 @@
         "iPhone 17 Pro max"
       ]
     }
+  ],
+  "showcase": [
+    "assets/products/bumper-case/black/01_model.webp",
+    "assets/products/bumper-case/black/02_angle.webp",
+    "assets/products/bumper-case/black/03_quality.webp",
+    "assets/products/bumper-case/black/04_feature.webp",
+    "assets/products/bumper-case/black/05_marketing.webp"
   ]
 }
