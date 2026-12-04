@@ -31041,7 +31041,7 @@ a.footer-contact-main:hover {
 
 
 
-    color: #0A0A0A !important;
+    color: rgba(255, 255, 255, 0.88) !important;
 
 
 
@@ -52073,8 +52073,8 @@ a.footer-contact-main:hover {
 
   .hero-slide .hero-kicker-highlight,
   .hero-slide .hero-kicker-gold {
-    color: #0A0A0C !important;
-    -webkit-text-fill-color: #0A0A0C !important;
+    color: rgba(255, 255, 255, 0.88) !important;
+    -webkit-text-fill-color: rgba(255, 255, 255, 0.88) !important;
     font-size: 0.70rem !important;
     font-weight: 800 !important;
     letter-spacing: 0.16em !important;
@@ -52109,8 +52109,8 @@ a.footer-contact-main:hover {
   }
 
   .hero-slide .hero-text-signature {
-    color: #0A0A0C !important;
-    -webkit-text-fill-color: #0A0A0C !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
     text-shadow: none !important;
     filter: none !important;
     font-weight: 800 !important;
