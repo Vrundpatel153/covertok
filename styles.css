@@ -58278,3 +58278,29 @@ body.mobile-nav-open {
   color: rgba(255, 255, 255, 0.92) !important;
   -webkit-text-fill-color: rgba(255, 255, 255, 0.92) !important;
 }
+
+/* ==========================================================================
+   HEADER ICON BUTTON HOVER: PREVENT SOLID BLACK BLOB
+   ========================================================================== */
+#siteHeader .icon-btn:hover,
+#siteHeader .header-icon-btn:hover,
+#siteHeader .nav-icon-btn:hover,
+#siteHeader .cart-btn:hover,
+#siteHeader .mobile-toggle-btn:hover,
+#siteHeader .header-actions button:hover,
+#siteHeader .header-actions a:hover {
+  background: #F4F4F5 !important;
+  color: #0A0A0C !important;
+  border-color: #D4D4D8 !important;
+}
+
+#siteHeader .icon-btn:hover svg,
+#siteHeader .header-icon-btn:hover svg,
+#siteHeader .nav-icon-btn:hover svg,
+#siteHeader .cart-btn:hover svg,
+#siteHeader .mobile-toggle-btn:hover svg,
+#siteHeader .header-actions button:hover svg,
+#siteHeader .header-actions a:hover svg {
+  stroke: #0A0A0C !important;
+  color: #0A0A0C !important;
+}
