@@ -465,6 +465,21 @@ html, body {
   height: 0 !important;
 }
 
+/* ==========================================================================
+   SINGLE-LINE TRUST BADGES ON PDP
+   ========================================================================== */
+.covertok-trust-meta span {
+  display: none !important;
+}
+
+.covertok-trust-item {
+  align-items: center !important;
+}
+
+.covertok-trust-meta strong {
+  white-space: nowrap !important;
+}
+
 .pdp-vthumb {
   width: 56px;
   height: 56px;
@@ -5153,4 +5168,19 @@ html body #siteHeader,
   opacity: 0 !important;
   width: 0 !important;
   height: 0 !important;
+}
+
+/* ==========================================================================
+   SINGLE-LINE TRUST BADGES ON PDP
+   ========================================================================== */
+.covertok-trust-meta span {
+  display: none !important;
+}
+
+.covertok-trust-item {
+  align-items: center !important;
+}
+
+.covertok-trust-meta strong {
+  white-space: nowrap !important;
 }
