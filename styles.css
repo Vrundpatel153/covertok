@@ -58268,3 +58268,13 @@ body.mobile-nav-open {
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   HERO SLIDE TEXT LEGIBILITY ON DARK BACKGROUNDS (DESKTOP & MOBILE)
+   ========================================================================== */
+.hero-slide:not([data-theme="lipcase"]) .hero-kicker-highlight,
+.hero-slide:not([data-theme="lipcase"]) .hero-kicker-gold,
+.hero-slide:not([data-theme="lipcase"]) .hero-text-signature {
+  color: rgba(255, 255, 255, 0.92) !important;
+  -webkit-text-fill-color: rgba(255, 255, 255, 0.92) !important;
+}
