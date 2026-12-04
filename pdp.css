@@ -5088,23 +5088,52 @@ html body #siteHeader,
   min-width: 0 !important;
   max-width: 100% !important;
   box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  margin-bottom: 16px !important;
 }
 
+.pdp-color-swatches,
+#colorSwatchesGrid,
 .pdp-color-swatches-grid {
   display: flex !important;
   align-items: center !important;
-  gap: 6px !important;
+  gap: 10px !important;
   flex-wrap: wrap !important;
   width: 100% !important;
   max-width: 100% !important;
   box-sizing: border-box !important;
-  padding: 4px 2px !important;
+  padding: 6px 4px !important;
+  overflow: visible !important;
 }
 
 .pdp-color-swatch {
-  width: 24px !important;
-  height: 24px !important;
-  min-width: 24px !important;
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 26px !important;
+  flex-shrink: 0 !important;
+}
+
+.pdp-actions-row {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  margin-top: 16px !important;
+  margin-bottom: 18px !important;
+}
+
+.btn-pdp-combo-add {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  min-height: 46px !important;
+  padding: 11px 16px !important;
+  font-size: 0.85rem !important;
+  line-height: 1.25 !important;
+  white-space: nowrap !important;
+  margin-top: 0 !important;
 }
 
 .pdp-bundle-card,
