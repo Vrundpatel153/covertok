@@ -58191,7 +58191,7 @@ body.mobile-nav-open {
     justify-content: space-between !important;
     gap: 4px !important;
     width: 100% !important;
-    overflow: hidden !important;
+    overflow: visible !important;
   }
 
   .pop-slider-price,
@@ -58205,10 +58205,12 @@ body.mobile-nav-open {
     display: flex !important;
     align-items: center !important;
     justify-content: flex-end !important;
-    gap: 4px !important;
+    gap: 5px !important;
     flex-shrink: 1 !important;
     min-width: 0 !important;
     margin: 0 !important;
+    padding: 4px !important;
+    overflow: visible !important;
   }
 
   .product-color-palette .color-dot {

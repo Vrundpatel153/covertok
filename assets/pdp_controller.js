@@ -1923,7 +1923,7 @@
                   ${cImg ? `data-color-img="${cImg}"` : ''}></span>
           `;
         }).join('');
-        const morePill = remaining > 0 ? `<span class="color-more-pill">+${remaining}</span>` : '';
+        const morePill = remaining > 0 ? `<a href="product.html?handle=${p.handle}" class="color-more-pill" onclick="event.stopPropagation();" style="text-decoration:none;">+${remaining}</a>` : '';
         paletteHtml = `
           <div class="product-color-palette" aria-label="Available Colors">
             ${dots}

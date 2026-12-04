@@ -828,7 +828,7 @@
                 ${cImg ? `data-color-img="${bustUrl(cImg)}"` : ''}></span>
         `;
       }).join('');
-      const morePill = remaining > 0 ? `<span class="color-more-pill"><span class="more-pc">+${remaining} more</span><span class="more-mob">+${remaining}</span></span>` : '';
+      const morePill = remaining > 0 ? `<a href="product.html?handle=${product.handle}" class="color-more-pill" onclick="event.stopPropagation();" style="text-decoration:none;"><span class="more-pc">+${remaining} more</span><span class="more-mob">+${remaining}</span></a>` : '';
       paletteHtml = `
         <div class="product-color-palette" aria-label="Available Colors">
           ${dots}
