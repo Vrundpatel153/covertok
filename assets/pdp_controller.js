@@ -331,6 +331,83 @@
       } else {
         overviewText.innerHTML = '<p class="pdp-desc-lead">Engineered with precision for everyday drop defense, authentic tactile grip, and minimalist design. Crafted to seamlessly fit your lifestyle.</p>';
       }
+
+      // Enhance raw HTML / AI-style dashes into structured editorial typography & pill tags
+      try {
+        const blocks = Array.from(overviewText.querySelectorAll('p, ul, ol, h3, h4, strong'));
+        // Normalize raw dash-separated lines inside <p> or <ul>
+        overviewText.querySelectorAll('ul, ol').forEach(list => {
+          list.classList.add('pdp-desc-features-list');
+          list.querySelectorAll('li').forEach(li => {
+            li.innerHTML = li.innerHTML.replace(/^[\s—–\-•*]+/, '').trim();
+          });
+        });
+
+        // Convert <p> blocks containing "Key Features" or dash-prefixed lines
+        const pNodes = Array.from(overviewText.querySelectorAll('p'));
+        pNodes.forEach(p => {
+          const txt = p.textContent.trim();
+          if (/^(key\s+features|features|highlights|specifications)\s*:?$/i.test(txt)) {
+            const lbl = document.createElement('div');
+            lbl.className = 'pdp-desc-section-label';
+            lbl.textContent = txt.replace(/:$/, '');
+            p.replaceWith(lbl);
+            return;
+          }
+          if (/^[\s—–\-•*]*(ideal\s+for|perfect\s+for)\s*:?$/i.test(txt)) {
+            const lbl = document.createElement('div');
+            lbl.className = 'pdp-desc-section-label';
+            lbl.textContent = txt.replace(/^[\s—–\-•*]+/, '').replace(/:$/, '');
+            p.replaceWith(lbl);
+            return;
+          }
+          // Check if paragraph has bullet/dash lines separated by <br>
+          const rawLines = p.innerHTML.split(/<br\s*\/?>/i).map(s => s.trim()).filter(Boolean);
+          const hasDashes = rawLines.some(l => /^(&mdash;|&ndash;|—|–|-|\*)\s+/.test(l.replace(/<[^>]+>/g, '').trim()));
+          if (hasDashes && rawLines.length >= 2) {
+            const frag = document.createDocumentFragment();
+            let ul = null;
+            rawLines.forEach(lineHtml => {
+              const plain = lineHtml.replace(/<[^>]+>/g, '').trim();
+              if (/^(&mdash;|&ndash;|—|–|-|\*)?\s*(ideal\s+for|perfect\s+for)\s*:?$/i.test(plain)) {
+                if (ul) { frag.appendChild(ul); ul = null; }
+                const lbl = document.createElement('div');
+                lbl.className = 'pdp-desc-section-label';
+                lbl.textContent = plain.replace(/^[\s—–\-•*]+/, '').replace(/:$/, '');
+                frag.appendChild(lbl);
+              } else if (/^(&mdash;|&ndash;|—|–|-|\*)\s+/.test(plain)) {
+                if (!ul) {
+                  ul = document.createElement('ul');
+                  ul.className = 'pdp-desc-features-list';
+                }
+                const li = document.createElement('li');
+                li.innerHTML = lineHtml.replace(/^(\s*(&mdash;|&ndash;|—|–|-|\*)\s*)+/i, '').trim();
+                ul.appendChild(li);
+              } else {
+                if (ul) { frag.appendChild(ul); ul = null; }
+                const subP = document.createElement('p');
+                subP.innerHTML = lineHtml;
+                frag.appendChild(subP);
+              }
+            });
+            if (ul) frag.appendChild(ul);
+            p.replaceWith(frag);
+            return;
+          }
+          // Convert "A • B • C" tag lines into sleek pill badges
+          if (txt.includes('•') && txt.split('•').length >= 3 && txt.length < 180) {
+            const tagsWrap = document.createElement('div');
+            tagsWrap.className = 'pdp-desc-tags';
+            txt.split('•').map(t => t.trim()).filter(Boolean).forEach(tagText => {
+              const span = document.createElement('span');
+              span.className = 'pdp-desc-tag';
+              span.textContent = tagText;
+              tagsWrap.appendChild(span);
+            });
+            p.replaceWith(tagsWrap);
+          }
+        });
+      } catch (e) { /* keep fallback html */ }
       
       // Reset collapsed state on product load
       if (overviewWrap) {
