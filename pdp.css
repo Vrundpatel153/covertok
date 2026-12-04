@@ -480,6 +480,13 @@ html, body {
   white-space: nowrap !important;
 }
 
+/* ==========================================================================
+   REMOVE REVIEWS / RATING ROW FROM ALL PRODUCT PAGES
+   ========================================================================== */
+.pdp-rating-row {
+  display: none !important;
+}
+
 .pdp-vthumb {
   width: 56px;
   height: 56px;
@@ -5183,4 +5190,11 @@ html body #siteHeader,
 
 .covertok-trust-meta strong {
   white-space: nowrap !important;
+}
+
+/* ==========================================================================
+   REMOVE REVIEWS / RATING ROW FROM ALL PRODUCT PAGES
+   ========================================================================== */
+.pdp-rating-row {
+  display: none !important;
 }
