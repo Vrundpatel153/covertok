@@ -524,7 +524,7 @@
 
   const bustUrl = (u) => {
     if (!u) return '';
-    const v = '20261205_v61';
+    const v = '20261205_v62';
     return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
   };
 
