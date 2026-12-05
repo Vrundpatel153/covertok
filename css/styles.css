@@ -22479,7 +22479,7 @@ a.footer-contact-main:hover {
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    padding: 28px 0 98px !important;
+    padding: 8px 0 72px !important;
     box-sizing: border-box !important;
   }
 
@@ -22492,12 +22492,19 @@ a.footer-contact-main:hover {
   }
 
   .combo-stage-img {
-    width: min(44%, 520px) !important;
-    max-width: 520px !important;
+    width: clamp(460px, 54vw, 780px) !important;
+    max-width: 58% !important;
     height: 100% !important;
     object-fit: contain !important;
     object-position: center !important;
     margin: 0 auto !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1180px) {
+  .combo-stage-img {
+    width: clamp(400px, 48vw, 560px) !important;
+    max-width: 50% !important;
   }
 }
 
