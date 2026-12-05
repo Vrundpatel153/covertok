@@ -294,14 +294,14 @@
         if (warrantyDesc) warrantyDesc.textContent = 'Military-grade defense';
         if (warrantyIcon) {
           warrantyIcon.className = 'covertok-trust-icon';
-          warrantyIcon.innerHTML = `<svg class="trust-badge-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>`;
+          warrantyIcon.innerHTML = `<img src="assets/icons/trust_drop.png" alt="" width="24" height="24" class="trust-badge-icon-img" style="width:24px;height:24px;object-fit:contain;display:block;" />`;
         }
       } else {
         warrantyTitle.textContent = 'Precision Fit';
         if (warrantyDesc) warrantyDesc.textContent = '100% device match';
         if (warrantyIcon) {
           warrantyIcon.className = 'covertok-trust-icon';
-          warrantyIcon.innerHTML = `<svg class="trust-badge-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0A0A0C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><polyline points="9 11 11 13 15 9"/></svg>`;
+          warrantyIcon.innerHTML = `<img src="assets/icons/trust_fit.png" alt="" width="24" height="24" class="trust-badge-icon-img" style="width:24px;height:24px;object-fit:contain;display:block;" />`;
         }
       }
     }

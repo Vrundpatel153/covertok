@@ -58350,3 +58350,41 @@ body.mobile-nav-open {
     height: 12px !important;
   }
 }
+
+/* ==========================================================================
+   PC ONLY: COMBO CARD POSITIONING & BENTO STACKED HEADING
+   ========================================================================== */
+@media (min-width: 769px) {
+  .combo-cards-left {
+    left: 4% !important;
+    top: 34% !important;
+    gap: 14px !important;
+  }
+
+  .combo-cards-right {
+    right: 4% !important;
+    top: 28% !important;
+    gap: 14px !important;
+  }
+
+  .combo-feature-card {
+    width: clamp(275px, 21.5vw, 336px) !important;
+    padding: 15px 18px !important;
+    gap: 14px !important;
+  }
+
+  .combo-card-caption {
+    white-space: nowrap !important;
+    font-size: 0.82rem !important;
+  }
+
+  .bento-intro-card .bento-main-heading {
+    font-size: clamp(2.8rem, 4.1vw, 4.35rem) !important;
+    line-height: 1.02 !important;
+    margin-bottom: 16px !important;
+  }
+
+  .bento-intro-card .bento-heading-accent {
+    display: block !important;
+  }
+}
