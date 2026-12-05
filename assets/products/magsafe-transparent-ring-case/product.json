@@ -24,20 +24,20 @@
   "is_mens": true,
   "is_womens": false,
   "tags": [],
-  "primary_image": "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/black/01_packshot.webp",
+  "primary_image": "assets/products/magsafe-transparent-ring-case/black/01_packshot.webp",
   "images": [
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/black/01_packshot.webp",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/black/02_lifestyle.png",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/white/01_packshot.webp",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/white/02_lifestyle.png",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-pink/01_packshot.webp",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-pink/02_lifestyle.png",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-orange/01_packshot.webp",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-orange/02_lifestyle.jpg",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/brown/01_packshot.webp",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/brown/02_lifestyle.png",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/extra/01_extra.webp",
-    "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/extra/02_extra.webp"
+    "assets/products/magsafe-transparent-ring-case/black/01_packshot.webp",
+    "assets/products/magsafe-transparent-ring-case/black/02_lifestyle.png",
+    "assets/products/magsafe-transparent-ring-case/white/01_packshot.webp",
+    "assets/products/magsafe-transparent-ring-case/white/02_lifestyle.png",
+    "assets/products/magsafe-transparent-ring-case/neon-pink/01_packshot.webp",
+    "assets/products/magsafe-transparent-ring-case/neon-pink/02_lifestyle.png",
+    "assets/products/magsafe-transparent-ring-case/neon-orange/01_packshot.webp",
+    "assets/products/magsafe-transparent-ring-case/neon-orange/02_lifestyle.jpg",
+    "assets/products/magsafe-transparent-ring-case/brown/01_packshot.webp",
+    "assets/products/magsafe-transparent-ring-case/brown/02_lifestyle.png",
+    "assets/products/magsafe-transparent-ring-case/extra/01_extra.webp",
+    "assets/products/magsafe-transparent-ring-case/extra/02_extra.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -45,10 +45,10 @@
       "name": "Black",
       "hex": "#18181B",
       "price": 699.0,
-      "image": "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/black/01_packshot.webp",
+      "image": "assets/products/magsafe-transparent-ring-case/black/01_packshot.webp",
       "images": [
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/black/01_packshot.webp",
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/black/02_lifestyle.png"
+        "assets/products/magsafe-transparent-ring-case/black/01_packshot.webp",
+        "assets/products/magsafe-transparent-ring-case/black/02_lifestyle.png"
       ],
       "value": "#18181B"
     },
@@ -56,10 +56,10 @@
       "name": "White",
       "hex": "#FFFFFF",
       "price": 699.0,
-      "image": "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/white/01_packshot.webp",
+      "image": "assets/products/magsafe-transparent-ring-case/white/01_packshot.webp",
       "images": [
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/white/01_packshot.webp",
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/white/02_lifestyle.png"
+        "assets/products/magsafe-transparent-ring-case/white/01_packshot.webp",
+        "assets/products/magsafe-transparent-ring-case/white/02_lifestyle.png"
       ],
       "value": "#FFFFFF"
     },
@@ -67,10 +67,10 @@
       "name": "Neon Pink",
       "hex": "#F43F5E",
       "price": 699.0,
-      "image": "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-pink/01_packshot.webp",
+      "image": "assets/products/magsafe-transparent-ring-case/neon-pink/01_packshot.webp",
       "images": [
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-pink/01_packshot.webp",
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-pink/02_lifestyle.png"
+        "assets/products/magsafe-transparent-ring-case/neon-pink/01_packshot.webp",
+        "assets/products/magsafe-transparent-ring-case/neon-pink/02_lifestyle.png"
       ],
       "value": "#F43F5E"
     },
@@ -78,10 +78,10 @@
       "name": "Neon Orange",
       "hex": "#F97316",
       "price": 699.0,
-      "image": "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-orange/01_packshot.webp",
+      "image": "assets/products/magsafe-transparent-ring-case/neon-orange/01_packshot.webp",
       "images": [
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-orange/01_packshot.webp",
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/neon-orange/02_lifestyle.jpg"
+        "assets/products/magsafe-transparent-ring-case/neon-orange/01_packshot.webp",
+        "assets/products/magsafe-transparent-ring-case/neon-orange/02_lifestyle.jpg"
       ],
       "value": "#F97316"
     },
@@ -89,10 +89,10 @@
       "name": "Brown",
       "hex": "#854D0E",
       "price": 699.0,
-      "image": "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/brown/01_packshot.webp",
+      "image": "assets/products/magsafe-transparent-ring-case/brown/01_packshot.webp",
       "images": [
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/brown/01_packshot.webp",
-        "assets/products/magsafe-compatible-transparent-iphone-case-ultra-clear-shockproof-back-cover-with-magnetic-ring/brown/02_lifestyle.png"
+        "assets/products/magsafe-transparent-ring-case/brown/01_packshot.webp",
+        "assets/products/magsafe-transparent-ring-case/brown/02_lifestyle.png"
       ],
       "value": "#854D0E"
     }

@@ -21,19 +21,19 @@
   "is_mens": false,
   "is_womens": false,
   "tags": [],
-  "primary_image": "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/black/01_packshot.webp",
+  "primary_image": "assets/products/premium-magsafe-metal-ring-case/black/01_packshot.webp",
   "images": [
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/black/01_packshot.webp",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/black/02_lifestyle.png",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/natural-titanium/01_packshot.webp",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/natural-titanium/02_lifestyle.png",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/blue/01_packshot.webp",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/blue/02_lifestyle.png",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/desert-titanium/01_packshot.webp",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/desert-titanium/02_lifestyle.png",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/extra/01_extra.webp",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/extra/02_extra.webp",
-    "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/extra/03_extra.webp"
+    "assets/products/premium-magsafe-metal-ring-case/black/01_packshot.webp",
+    "assets/products/premium-magsafe-metal-ring-case/black/02_lifestyle.png",
+    "assets/products/premium-magsafe-metal-ring-case/natural-titanium/01_packshot.webp",
+    "assets/products/premium-magsafe-metal-ring-case/natural-titanium/02_lifestyle.png",
+    "assets/products/premium-magsafe-metal-ring-case/blue/01_packshot.webp",
+    "assets/products/premium-magsafe-metal-ring-case/blue/02_lifestyle.png",
+    "assets/products/premium-magsafe-metal-ring-case/desert-titanium/01_packshot.webp",
+    "assets/products/premium-magsafe-metal-ring-case/desert-titanium/02_lifestyle.png",
+    "assets/products/premium-magsafe-metal-ring-case/extra/01_extra.webp",
+    "assets/products/premium-magsafe-metal-ring-case/extra/02_extra.webp",
+    "assets/products/premium-magsafe-metal-ring-case/extra/03_extra.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -41,10 +41,10 @@
       "name": "Black",
       "hex": "#18181B",
       "price": 599.0,
-      "image": "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/black/01_packshot.webp",
+      "image": "assets/products/premium-magsafe-metal-ring-case/black/01_packshot.webp",
       "images": [
-        "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/black/01_packshot.webp",
-        "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/black/02_lifestyle.png"
+        "assets/products/premium-magsafe-metal-ring-case/black/01_packshot.webp",
+        "assets/products/premium-magsafe-metal-ring-case/black/02_lifestyle.png"
       ],
       "value": "#18181B"
     },
@@ -52,10 +52,10 @@
       "name": "Natural Titanium",
       "hex": "#CBD5E1",
       "price": 599.0,
-      "image": "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/natural-titanium/01_packshot.webp",
+      "image": "assets/products/premium-magsafe-metal-ring-case/natural-titanium/01_packshot.webp",
       "images": [
-        "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/natural-titanium/01_packshot.webp",
-        "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/natural-titanium/02_lifestyle.png"
+        "assets/products/premium-magsafe-metal-ring-case/natural-titanium/01_packshot.webp",
+        "assets/products/premium-magsafe-metal-ring-case/natural-titanium/02_lifestyle.png"
       ],
       "value": "#CBD5E1"
     },
@@ -63,10 +63,10 @@
       "name": "Blue",
       "hex": "#2563EB",
       "price": 599.0,
-      "image": "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/blue/01_packshot.webp",
+      "image": "assets/products/premium-magsafe-metal-ring-case/blue/01_packshot.webp",
       "images": [
-        "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/blue/01_packshot.webp",
-        "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/blue/02_lifestyle.png"
+        "assets/products/premium-magsafe-metal-ring-case/blue/01_packshot.webp",
+        "assets/products/premium-magsafe-metal-ring-case/blue/02_lifestyle.png"
       ],
       "value": "#2563EB"
     },
@@ -74,10 +74,10 @@
       "name": "Desert Titanium",
       "hex": "#D4A373",
       "price": 599.0,
-      "image": "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/desert-titanium/01_packshot.webp",
+      "image": "assets/products/premium-magsafe-metal-ring-case/desert-titanium/01_packshot.webp",
       "images": [
-        "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/desert-titanium/01_packshot.webp",
-        "assets/products/premium-magsafe-case-cover-with-metal-camera-ring-shockproof-stylish-with-magnetic-charging-support/desert-titanium/02_lifestyle.png"
+        "assets/products/premium-magsafe-metal-ring-case/desert-titanium/01_packshot.webp",
+        "assets/products/premium-magsafe-metal-ring-case/desert-titanium/02_lifestyle.png"
       ],
       "value": "#D4A373"
     }

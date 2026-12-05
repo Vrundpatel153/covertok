@@ -23,23 +23,23 @@
   "is_mens": true,
   "is_womens": false,
   "tags": [],
-  "primary_image": "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-blue/01_packshot.webp",
+  "primary_image": "assets/products/glow-edge-clear-bumper-case/neon-blue/01_packshot.webp",
   "images": [
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-blue/01_packshot.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-blue/02_lifestyle.png",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-green/01_packshot.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-green/02_lifestyle.png",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-pink/01_packshot.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-pink/02_lifestyle.png",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-orange/01_packshot.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-orange/02_lifestyle.png",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-lime/01_packshot.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-lime/02_lifestyle.png",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/extra/01_extra.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/extra/02_extra.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/extra/03_extra.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/extra/04_extra.webp",
-    "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-blue/03_glow_daylight.webp"
+    "assets/products/glow-edge-clear-bumper-case/neon-blue/01_packshot.webp",
+    "assets/products/glow-edge-clear-bumper-case/neon-blue/02_lifestyle.png",
+    "assets/products/glow-edge-clear-bumper-case/neon-green/01_packshot.webp",
+    "assets/products/glow-edge-clear-bumper-case/neon-green/02_lifestyle.png",
+    "assets/products/glow-edge-clear-bumper-case/neon-pink/01_packshot.webp",
+    "assets/products/glow-edge-clear-bumper-case/neon-pink/02_lifestyle.png",
+    "assets/products/glow-edge-clear-bumper-case/neon-orange/01_packshot.webp",
+    "assets/products/glow-edge-clear-bumper-case/neon-orange/02_lifestyle.png",
+    "assets/products/glow-edge-clear-bumper-case/neon-lime/01_packshot.webp",
+    "assets/products/glow-edge-clear-bumper-case/neon-lime/02_lifestyle.png",
+    "assets/products/glow-edge-clear-bumper-case/extra/01_extra.webp",
+    "assets/products/glow-edge-clear-bumper-case/extra/02_extra.webp",
+    "assets/products/glow-edge-clear-bumper-case/extra/03_extra.webp",
+    "assets/products/glow-edge-clear-bumper-case/extra/04_extra.webp",
+    "assets/products/glow-edge-clear-bumper-case/neon-blue/03_glow_daylight.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -47,11 +47,11 @@
       "name": "Neon Blue",
       "hex": "#2563EB",
       "price": 799.0,
-      "image": "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-blue/01_packshot.webp",
+      "image": "assets/products/glow-edge-clear-bumper-case/neon-blue/01_packshot.webp",
       "images": [
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-blue/01_packshot.webp",
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-blue/02_lifestyle.png",
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-blue/03_glow_daylight.webp"
+        "assets/products/glow-edge-clear-bumper-case/neon-blue/01_packshot.webp",
+        "assets/products/glow-edge-clear-bumper-case/neon-blue/02_lifestyle.png",
+        "assets/products/glow-edge-clear-bumper-case/neon-blue/03_glow_daylight.webp"
       ],
       "value": "#2563EB"
     },
@@ -59,10 +59,10 @@
       "name": "Neon Green",
       "hex": "#22C55E",
       "price": 799.0,
-      "image": "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-green/01_packshot.webp",
+      "image": "assets/products/glow-edge-clear-bumper-case/neon-green/01_packshot.webp",
       "images": [
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-green/01_packshot.webp",
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-green/02_lifestyle.png"
+        "assets/products/glow-edge-clear-bumper-case/neon-green/01_packshot.webp",
+        "assets/products/glow-edge-clear-bumper-case/neon-green/02_lifestyle.png"
       ],
       "value": "#22C55E"
     },
@@ -70,10 +70,10 @@
       "name": "Neon Pink",
       "hex": "#F43F5E",
       "price": 799.0,
-      "image": "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-pink/01_packshot.webp",
+      "image": "assets/products/glow-edge-clear-bumper-case/neon-pink/01_packshot.webp",
       "images": [
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-pink/01_packshot.webp",
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-pink/02_lifestyle.png"
+        "assets/products/glow-edge-clear-bumper-case/neon-pink/01_packshot.webp",
+        "assets/products/glow-edge-clear-bumper-case/neon-pink/02_lifestyle.png"
       ],
       "value": "#F43F5E"
     },
@@ -81,10 +81,10 @@
       "name": "Neon Orange",
       "hex": "#F97316",
       "price": 799.0,
-      "image": "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-orange/01_packshot.webp",
+      "image": "assets/products/glow-edge-clear-bumper-case/neon-orange/01_packshot.webp",
       "images": [
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-orange/01_packshot.webp",
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-orange/02_lifestyle.png"
+        "assets/products/glow-edge-clear-bumper-case/neon-orange/01_packshot.webp",
+        "assets/products/glow-edge-clear-bumper-case/neon-orange/02_lifestyle.png"
       ],
       "value": "#F97316"
     },
@@ -92,10 +92,10 @@
       "name": "Neon Lime",
       "hex": "#A3E635",
       "price": 799.0,
-      "image": "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-lime/01_packshot.webp",
+      "image": "assets/products/glow-edge-clear-bumper-case/neon-lime/01_packshot.webp",
       "images": [
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-lime/01_packshot.webp",
-        "assets/products/glow-edge-glow-in-dark-transparent-shockproof-clear-cover-with-bumper-camera-protection-for-iphone/neon-lime/02_lifestyle.png"
+        "assets/products/glow-edge-clear-bumper-case/neon-lime/01_packshot.webp",
+        "assets/products/glow-edge-clear-bumper-case/neon-lime/02_lifestyle.png"
       ],
       "value": "#A3E635"
     }

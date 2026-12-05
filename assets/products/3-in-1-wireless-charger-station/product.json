@@ -22,19 +22,19 @@
   "is_mens": false,
   "is_womens": false,
   "tags": [],
-  "primary_image": "assets/products/3-in-1-wireless-charger-magsafe-compatible-fast-charging-station-for-iphone-16-16-plus-16-pro-16-pro-max-15-15-plus-15-pro-15-pro-max-14-13-12-series-airpods-3rd-2nd-gen-apple-watch-series-9-8-7-6-5-4-se-black/matte-black/01_packshot.webp",
+  "primary_image": "assets/products/3-in-1-wireless-charger-station/matte-black/01_packshot.webp",
   "images": [
-    "assets/products/3-in-1-wireless-charger-magsafe-compatible-fast-charging-station-for-iphone-16-16-plus-16-pro-16-pro-max-15-15-plus-15-pro-15-pro-max-14-13-12-series-airpods-3rd-2nd-gen-apple-watch-series-9-8-7-6-5-4-se-black/matte-black/01_packshot.webp",
-    "assets/products/3-in-1-wireless-charger-magsafe-compatible-fast-charging-station-for-iphone-16-16-plus-16-pro-16-pro-max-15-15-plus-15-pro-15-pro-max-14-13-12-series-airpods-3rd-2nd-gen-apple-watch-series-9-8-7-6-5-4-se-black/extra/01_extra.webp"
+    "assets/products/3-in-1-wireless-charger-station/matte-black/01_packshot.webp",
+    "assets/products/3-in-1-wireless-charger-station/extra/01_extra.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Matte Black",
       "hex": "#1F2937",
-      "image": "assets/products/3-in-1-wireless-charger-magsafe-compatible-fast-charging-station-for-iphone-16-16-plus-16-pro-16-pro-max-15-15-plus-15-pro-15-pro-max-14-13-12-series-airpods-3rd-2nd-gen-apple-watch-series-9-8-7-6-5-4-se-black/matte-black/01_packshot.webp",
+      "image": "assets/products/3-in-1-wireless-charger-station/matte-black/01_packshot.webp",
       "images": [
-        "assets/products/3-in-1-wireless-charger-magsafe-compatible-fast-charging-station-for-iphone-16-16-plus-16-pro-16-pro-max-15-15-plus-15-pro-15-pro-max-14-13-12-series-airpods-3rd-2nd-gen-apple-watch-series-9-8-7-6-5-4-se-black/matte-black/01_packshot.webp"
+        "assets/products/3-in-1-wireless-charger-station/matte-black/01_packshot.webp"
       ],
       "value": "#1F2937"
     }

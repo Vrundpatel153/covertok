@@ -24,22 +24,22 @@
   "is_mens": true,
   "is_womens": false,
   "tags": [],
-  "primary_image": "assets/products/magsafe-clear-case-for-iphone-13-to-16-series-supports-all-plus-pro-amp-pro-max-models-transparent-shockproof-cover/clear-armor/01_packshot.webp",
+  "primary_image": "assets/products/magsafe-clear-shockproof-case/clear-armor/01_packshot.webp",
   "images": [
-    "assets/products/magsafe-clear-case-for-iphone-13-to-16-series-supports-all-plus-pro-amp-pro-max-models-transparent-shockproof-cover/clear-armor/01_packshot.webp",
-    "assets/products/magsafe-clear-case-for-iphone-13-to-16-series-supports-all-plus-pro-amp-pro-max-models-transparent-shockproof-cover/extra/01_extra.webp",
-    "assets/products/magsafe-clear-case-for-iphone-13-to-16-series-supports-all-plus-pro-amp-pro-max-models-transparent-shockproof-cover/extra/02_extra.webp",
-    "assets/products/magsafe-clear-case-for-iphone-13-to-16-series-supports-all-plus-pro-amp-pro-max-models-transparent-shockproof-cover/extra/03_extra.webp",
-    "assets/products/magsafe-clear-case-for-iphone-13-to-16-series-supports-all-plus-pro-amp-pro-max-models-transparent-shockproof-cover/extra/04_extra.webp"
+    "assets/products/magsafe-clear-shockproof-case/clear-armor/01_packshot.webp",
+    "assets/products/magsafe-clear-shockproof-case/extra/01_extra.webp",
+    "assets/products/magsafe-clear-shockproof-case/extra/02_extra.webp",
+    "assets/products/magsafe-clear-shockproof-case/extra/03_extra.webp",
+    "assets/products/magsafe-clear-shockproof-case/extra/04_extra.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Clear Armor",
       "hex": "#E2E8F0",
-      "image": "assets/products/magsafe-clear-case-for-iphone-13-to-16-series-supports-all-plus-pro-amp-pro-max-models-transparent-shockproof-cover/clear-armor/01_packshot.webp",
+      "image": "assets/products/magsafe-clear-shockproof-case/clear-armor/01_packshot.webp",
       "images": [
-        "assets/products/magsafe-clear-case-for-iphone-13-to-16-series-supports-all-plus-pro-amp-pro-max-models-transparent-shockproof-cover/clear-armor/01_packshot.webp"
+        "assets/products/magsafe-clear-shockproof-case/clear-armor/01_packshot.webp"
       ],
       "value": "#E2E8F0"
     }

@@ -23,19 +23,19 @@
   "is_mens": false,
   "is_womens": false,
   "tags": [],
-  "primary_image": "assets/products/100w-fast-charging-mini-alloy-car-charger-hidden-dual-port-car-adapter-with-pull-ring-design-for-cigarette-lighter-compact-portable-easy-to-carry-charge/titanium-black/01_packshot.webp",
+  "primary_image": "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp",
   "images": [
-    "assets/products/100w-fast-charging-mini-alloy-car-charger-hidden-dual-port-car-adapter-with-pull-ring-design-for-cigarette-lighter-compact-portable-easy-to-carry-charge/titanium-black/01_packshot.webp",
-    "assets/products/100w-fast-charging-mini-alloy-car-charger-hidden-dual-port-car-adapter-with-pull-ring-design-for-cigarette-lighter-compact-portable-easy-to-carry-charge/extra/01_extra.webp"
+    "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp",
+    "assets/products/100w-mini-alloy-car-charger/extra/01_extra.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Titanium Black",
       "hex": "#111827",
-      "image": "assets/products/100w-fast-charging-mini-alloy-car-charger-hidden-dual-port-car-adapter-with-pull-ring-design-for-cigarette-lighter-compact-portable-easy-to-carry-charge/titanium-black/01_packshot.webp",
+      "image": "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp",
       "images": [
-        "assets/products/100w-fast-charging-mini-alloy-car-charger-hidden-dual-port-car-adapter-with-pull-ring-design-for-cigarette-lighter-compact-portable-easy-to-carry-charge/titanium-black/01_packshot.webp"
+        "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp"
       ],
       "value": "#111827"
     }

@@ -22,24 +22,24 @@
   "is_mens": false,
   "is_womens": false,
   "tags": [],
-  "primary_image": "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/metallic-silver/01_packshot.webp",
+  "primary_image": "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp",
   "images": [
-    "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/metallic-silver/01_packshot.webp",
-    "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/extra/01_extra.webp",
-    "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/extra/02_extra.webp",
-    "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/extra/03_extra.webp",
-    "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/extra/04_extra.webp",
-    "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/extra/05_extra.webp",
-    "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/extra/06_extra.webp"
+    "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp",
+    "assets/products/foldable-magnetic-vacuum-holder/extra/01_extra.webp",
+    "assets/products/foldable-magnetic-vacuum-holder/extra/02_extra.webp",
+    "assets/products/foldable-magnetic-vacuum-holder/extra/03_extra.webp",
+    "assets/products/foldable-magnetic-vacuum-holder/extra/04_extra.webp",
+    "assets/products/foldable-magnetic-vacuum-holder/extra/05_extra.webp",
+    "assets/products/foldable-magnetic-vacuum-holder/extra/06_extra.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Metallic Silver",
       "hex": "#CBD5E1",
-      "image": "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/metallic-silver/01_packshot.webp",
+      "image": "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp",
       "images": [
-        "assets/products/foldable-magnetic-phone-holder-strong-magnet-suction-mount-for-desk-wall-car-dashboard-windshield-360-adjustable-rotation-vacuum-adsorption-stand/metallic-silver/01_packshot.webp"
+        "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp"
       ],
       "value": "#CBD5E1"
     }
