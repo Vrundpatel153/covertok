@@ -1341,3 +1341,28 @@
     padding: 18px 12px;
   }
 }
+
+/* ==========================================================================
+   UNIFIED MOBILE PAGE SPACING (ABOUT, CONTACT, SEARCH & ALL POLICY PAGES)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .page-hero-container {
+    margin-top: 20px !important;
+  }
+
+  .page-main-layout {
+    margin-top: 16px !important;
+    margin-bottom: 28px !important;
+    padding-bottom: 12px !important;
+  }
+
+  .legal-section {
+    padding-bottom: 22px !important;
+    margin-bottom: 22px !important;
+  }
+
+  .legal-section:last-child {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+  }
+}
