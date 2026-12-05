@@ -58501,3 +58501,45 @@ body.mobile-nav-open {
     padding: 18px 0 16px !important;
   }
 }
+
+/* ==========================================================================
+   UNIFIED GLOBAL SECTION SPACING SYSTEM (DESKTOP & MOBILE)
+   Ensures identical, rhythmic vertical spacing across every homepage section.
+   ========================================================================== */
+@media (min-width: 769px) {
+  html body #trending-drops,
+  html body #frameless,
+  html body #collections,
+  html body #popular-choices,
+  html body #story,
+  html body #combo-deals,
+  html body #hardware,
+  html body #shop-dual,
+  html body #faq,
+  html body #communityVideosSection,
+  html body #customerReviewsSection {
+    padding-top: 40px !important;
+    padding-bottom: 40px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  html body #trending-drops,
+  html body #frameless,
+  html body #collections,
+  html body #popular-choices,
+  html body #story,
+  html body #combo-deals,
+  html body #hardware,
+  html body #shop-dual,
+  html body #faq,
+  html body #communityVideosSection,
+  html body #customerReviewsSection {
+    padding-top: 22px !important;
+    padding-bottom: 22px !important;
+  }
+
+  html body .hardware-banner-wrap {
+    margin-bottom: 16px !important;
+  }
+}
