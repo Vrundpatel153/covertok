@@ -58424,3 +58424,30 @@ body.mobile-nav-open {
     display: block !important;
   }
 }
+
+/* ==========================================================================
+   MOBILE ONLY: TIGHTEN VERTICAL SECTION GAPS BETWEEN CARDS
+   ========================================================================== */
+@media (max-width: 768px) {
+  .popular-choices-section {
+    padding: 16px 0 12px !important;
+  }
+
+  .story-section {
+    padding: 8px 0 8px !important;
+  }
+
+  .story-section .story-container {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+
+  .combo-section {
+    padding-top: 12px !important;
+    padding-bottom: 24px !important;
+  }
+
+  .bento-collections-section {
+    padding: 18px 0 16px !important;
+  }
+}
