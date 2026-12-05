@@ -4929,3 +4929,127 @@ body.mobile-nav-open {
     height: 18px !important;
   }
 }
+
+/* ==========================================================================
+   LUXURY BUTTON HOVER ANIMATIONS & TACTILE MICROINTERACTIONS (GLOBAL)
+   ========================================================================== */
+.add-to-cart-btn,
+.card-add-btn,
+.drop-add-btn,
+.pop-add-btn,
+.hardware-add-btn,
+.btn-pdp-cart {
+  position: relative !important;
+  overflow: hidden !important;
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease, box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.add-to-cart-btn::after,
+.card-add-btn::after,
+.drop-add-btn::after,
+.pop-add-btn::after,
+.hardware-add-btn::after,
+.btn-pdp-cart::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: -120% !important;
+  width: 65% !important;
+  height: 100% !important;
+  background: linear-gradient(105deg, transparent 20%, rgba(255, 255, 255, 0.16) 50%, transparent 80%) !important;
+  transition: left 0.55s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  pointer-events: none !important;
+}
+
+.add-to-cart-btn:hover,
+.card-add-btn:hover,
+.drop-add-btn:hover,
+.pop-add-btn:hover,
+.hardware-add-btn:hover,
+.btn-pdp-cart:hover {
+  background-color: #18181B !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 22px rgba(10, 10, 12, 0.22) !important;
+}
+
+.add-to-cart-btn:hover::after,
+.card-add-btn:hover::after,
+.drop-add-btn:hover::after,
+.pop-add-btn:hover::after,
+.hardware-add-btn:hover::after,
+.btn-pdp-cart:hover::after {
+  left: 140% !important;
+}
+
+.add-to-cart-btn:active,
+.card-add-btn:active,
+.drop-add-btn:active,
+.pop-add-btn:active,
+.hardware-add-btn:active,
+.btn-pdp-cart:active {
+  transform: translateY(0) scale(0.97) !important;
+  box-shadow: 0 3px 10px rgba(10, 10, 12, 0.16) !important;
+}
+
+/* Outlined CTA Pills (Buy It Now & Add to 3-Piece Combo) */
+.btn-pdp-buynow,
+.btn-pdp-combo-add {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.btn-pdp-buynow:hover,
+.btn-pdp-combo-add:hover {
+  background-color: #0A0A0C !important;
+  color: #FFFFFF !important;
+  border-color: #0A0A0C !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 22px rgba(10, 10, 12, 0.18) !important;
+}
+
+.btn-pdp-buynow:hover span,
+.btn-pdp-combo-add:hover span,
+.btn-pdp-combo-add:hover svg {
+  color: #FFFFFF !important;
+  stroke: currentColor !important;
+}
+
+.btn-pdp-buynow:active,
+.btn-pdp-combo-add:active {
+  transform: translateY(0) scale(0.98) !important;
+  box-shadow: 0 3px 8px rgba(10, 10, 12, 0.12) !important;
+}
+
+/* Color Swatches, Qty Stepper & Policy Pill Microinteractions */
+.color-dot,
+.pdp-color-swatch {
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.22s ease !important;
+}
+
+.color-dot:hover,
+.pdp-color-swatch:hover {
+  transform: scale(1.16) !important;
+}
+
+.pdp-qty-btn {
+  transition: background-color 0.2s ease, transform 0.18s ease !important;
+}
+
+.pdp-qty-btn:hover {
+  background-color: #F4F4F5 !important;
+}
+
+.pdp-qty-btn:active {
+  transform: scale(0.9) !important;
+}
+
+.pdp-policy-btn,
+.covertok-trust-item {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.pdp-policy-btn:hover,
+.covertok-trust-item:hover {
+  transform: translateY(-2px) !important;
+  border-color: #D4D4D8 !important;
+  box-shadow: 0 6px 16px rgba(10, 10, 12, 0.06) !important;
+}
