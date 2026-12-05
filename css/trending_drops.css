@@ -571,12 +571,14 @@
     grid-column: 1 / 2 !important;
     grid-row: 2 / 3 !important;
     font-family: var(--font-heading, 'Manrope', sans-serif) !important;
-    font-size: 1.55rem !important;
+    font-size: clamp(1.16rem, 4.8vw, 1.42rem) !important;
     font-weight: 800 !important;
     line-height: 1.15 !important;
     letter-spacing: -0.025em !important;
     color: #0A0A0A !important;
     margin: 0 !important;
+    white-space: nowrap !important;
+    text-wrap: wrap !important;
   }
 
   .drops-header-right {
@@ -592,9 +594,9 @@
     display: inline-flex !important;
     align-items: center !important;
     gap: 6px !important;
-    padding: 7px 14px !important;
+    padding: 7px 11px !important;
     font-family: var(--font-heading, 'Manrope', sans-serif) !important;
-    font-size: 10.5px !important;
+    font-size: 10px !important;
     font-weight: 800 !important;
     letter-spacing: 0.08em !important;
     text-transform: uppercase !important;
@@ -1188,12 +1190,14 @@
     grid-column: 1 / 2 !important;
     grid-row: 2 / 3 !important;
     font-family: var(--font-heading, 'Manrope', sans-serif) !important;
-    font-size: 1.55rem !important;
+    font-size: clamp(1.16rem, 4.8vw, 1.42rem) !important;
     font-weight: 800 !important;
     line-height: 1.15 !important;
     letter-spacing: -0.025em !important;
     color: #0A0A0A !important;
     margin: 0 !important;
+    white-space: nowrap !important;
+    text-wrap: wrap !important;
   }
 
   .drops-header-right {
@@ -1209,9 +1213,9 @@
     display: inline-flex !important;
     align-items: center !important;
     gap: 6px !important;
-    padding: 7px 14px !important;
+    padding: 7px 11px !important;
     font-family: var(--font-heading, 'Manrope', sans-serif) !important;
-    font-size: 10.5px !important;
+    font-size: 10px !important;
     font-weight: 800 !important;
     letter-spacing: 0.08em !important;
     text-transform: uppercase !important;
