@@ -58359,27 +58359,55 @@ body.mobile-nav-open {
    PC ONLY: COMBO CARD POSITIONING & BENTO STACKED HEADING
    ========================================================================== */
 @media (min-width: 769px) {
+  .combo-container {
+    min-height: 600px !important;
+  }
+
   .combo-cards-left {
-    left: 4% !important;
-    top: 34% !important;
-    gap: 14px !important;
+    left: 3.2% !important;
+    top: 35% !important;
+    gap: 12px !important;
   }
 
   .combo-cards-right {
-    right: 4% !important;
-    top: 28% !important;
-    gap: 14px !important;
+    right: 3.2% !important;
+    top: 26% !important;
+    gap: 12px !important;
   }
 
   .combo-feature-card {
-    width: clamp(275px, 21.5vw, 336px) !important;
-    padding: 15px 18px !important;
-    gap: 14px !important;
+    width: clamp(255px, 19.5vw, 315px) !important;
+    padding: 14px 16px !important;
+    gap: 12px !important;
+  }
+
+  .combo-card-icon {
+    width: 34px !important;
+    height: 34px !important;
+  }
+
+  .combo-card-heading {
+    font-size: 1rem !important;
+    line-height: 1.15 !important;
   }
 
   .combo-card-caption {
     white-space: nowrap !important;
-    font-size: 0.82rem !important;
+    font-size: 0.78rem !important;
+  }
+
+  .combo-bottom-bar-wrap {
+    bottom: 4% !important;
+  }
+
+  .combo-bottom-pill-bar {
+    padding: 10px 12px 10px 22px !important;
+    gap: 18px !important;
+  }
+
+  .combo-pill-cta-btn {
+    padding: 12px 24px !important;
+    font-size: 0.86rem !important;
   }
 
   .bento-intro-card .bento-main-heading {
