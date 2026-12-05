@@ -803,7 +803,7 @@
     // Cache buster to ensure clients and CDNs immediately receive freshly updated packshots
     const bustUrl = (u) => {
       if (!u) return '';
-      const v = '20261205_v63';
+      const v = '20261205_v64';
       return u.includes('?') ? `${u}&v=${v}` : `${u}?v=${v}`;
     };
 
