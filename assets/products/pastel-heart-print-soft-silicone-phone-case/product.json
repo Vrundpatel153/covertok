@@ -36,7 +36,7 @@
   "has_colors": true,
   "colors": [
     {
-      "name": "Ivory hearts",
+      "name": "Ivory Hearts",
       "hex": "#F5F2EB",
       "price": 449.0,
       "image": "assets/products/pastel-heart-print-soft-silicone-phone-case/ivory-hearts/01_packshot.webp",
@@ -47,7 +47,7 @@
       "value": "#F5F2EB"
     },
     {
-      "name": "Blush pink",
+      "name": "Blush Pink",
       "hex": "#F472B6",
       "price": 449.0,
       "image": "assets/products/pastel-heart-print-soft-silicone-phone-case/blush-pink/01_packshot.webp",
@@ -58,7 +58,7 @@
       "value": "#F472B6"
     },
     {
-      "name": "Mint breeze",
+      "name": "Mint Breeze",
       "hex": "#86EFAC",
       "price": 449.0,
       "image": "assets/products/pastel-heart-print-soft-silicone-phone-case/mint-breeze/01_packshot.webp",
