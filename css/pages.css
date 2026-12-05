@@ -1365,4 +1365,28 @@
     padding-bottom: 0 !important;
     margin-bottom: 0 !important;
   }
+
+  .about-pillars-grid {
+    margin: 16px 0 0 0 !important;
+    gap: 14px !important;
+  }
+
+  .about-stats-row {
+    margin: 16px 0 22px 0 !important;
+    gap: 12px !important;
+  }
+
+  .about-quote-banner {
+    margin-top: 0 !important;
+    margin-bottom: 22px !important;
+    padding: 28px 18px !important;
+  }
+
+  .contact-channels-grid {
+    margin-bottom: 22px !important;
+  }
+
+  .contact-form-section {
+    margin-bottom: 24px !important;
+  }
 }
