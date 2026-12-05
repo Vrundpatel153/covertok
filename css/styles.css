@@ -53762,10 +53762,40 @@ body.home-page .hero-content {
   }
 
   .hardware-header {
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    gap: 16px !important;
-    margin-bottom: 24px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    margin-bottom: 14px !important;
+  }
+
+  .hardware-header-left {
+    flex: 1 !important;
+    min-width: 0 !important;
+  }
+
+  .hardware-main-title {
+    font-size: 1.28rem !important;
+    line-height: 1.15 !important;
+    margin: 0 !important;
+    text-wrap: wrap !important;
+  }
+
+  .hardware-header-right {
+    flex-shrink: 0 !important;
+  }
+
+  .hardware-view-all-btn {
+    padding: 7px 10px !important;
+    gap: 5px !important;
+    font-size: 0.64rem !important;
+    white-space: nowrap !important;
+  }
+
+  .hardware-arrow-circle {
+    width: 18px !important;
+    height: 18px !important;
   }
 
   .hardware-grid {
@@ -54418,8 +54448,8 @@ body.home-page .hero-content {
 
   .hardware-banner-badge {
     background: rgba(10, 10, 12, 0.92) !important;
-    color: #0A0A0C !important;
-    border: 1px solid rgba(10, 10, 12, 0.12) !important;
+    color: #FFFFFF !important;
+    border: 1px solid rgba(255, 255, 255, 0.22) !important;
     font-size: 0.62rem !important;
     font-weight: 800 !important;
     letter-spacing: 0.1em !important;
