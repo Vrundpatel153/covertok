@@ -20,19 +20,35 @@ covertok/
 ├── shipping-policy.html         # Express Dispatch & Shipping Policy
 ├── terms-of-service.html        # Terms of Service
 ├── 404.html / 500.html / offline.html  # Error & Offline fallback pages
-│
-├── styles.css                   # Global Design System, Header, Footer, Homepage Sections & Responsive Rules
-├── catalog.css                  # Collection Grid, Filter Chips, Product Cards & Badges
-├── pdp.css                      # Product Page Gallery Stage, Swatches, Selectors, Bundle & Sticky Bar
-├── combo.css                    # 3-Piece Combo Builder Dock & Slot Grid
-├── pages.css                    # Search, Policy, About & Contact Pages
-├── microinteractions.css        # Hover, Modal, Drawer & Toast Micro-animations
-│
-├── app.js                       # Homepage UI Initialization, Hero Slider, Modals & Global Helpers
-├── webgl_stage_ad.js            # 3D Interactive Frameless Case WebGL Stage (Three.js Turntable & Exploded View)
-├── dev_server.js                # Optional Local Node Static Dev Server
+├── dev_server.js                # Zero-Dependency Local Node Static Dev Server
 ├── vercel.json                  # Clean URL Rewrites & Static Asset Cache Headers
 ├── package.json                 # Local Dev Scripts (`npm start`)
+│
+├── css/                         # Clean Stylesheet Folder
+│   ├── styles.css               # Global Design System, Header, Footer, Homepage Sections & Responsive Rules
+│   ├── catalog.css              # Collection Grid, Filter Chips, Product Cards & Badges
+│   ├── pdp.css                  # Product Page Gallery Stage, Swatches, Selectors, Bundle & Sticky Bar
+│   ├── combo.css                # 3-Piece Combo Builder Dock & Slot Grid
+│   ├── pages.css                # Search, Policy, About & Contact Pages
+│   ├── microinteractions.css    # Hover, Modal, Drawer & Toast Micro-animations
+│   └── trending_drops.css       # Curated Releases Carousel Styles
+│
+├── js/                          # All Runtime JavaScript & Three.js WebGL Modules
+│   ├── app.js                   # Homepage UI Initialization, Hero Slider, Modals & Global Helpers
+│   ├── three.min.js             # Three.js WebGL Runtime (powers `webgl_stage_ad.js`)
+│   ├── webgl_stage_ad.js        # 3D Interactive Frameless Case WebGL Stage (Turntable & Exploded View)
+│   ├── products_data.js         # Master Catalog JSON assigned to `window.CovertokProducts` (75 Products)
+│   ├── store_core.js            # Cart State (`covertok_cart_items_v2`), 3-for-₹1,199 Offer Engine, Wishlist & Toasts
+│   ├── store_modals.js          # Cart Drawer, Search, Account Auth, Track Order & Checkout UI Controllers
+│   ├── store_flows.js           # Add-to-Cart, Quick Buy & Modal Event Wiring
+│   ├── catalog.js               # Product Card Renderer, Swatch Switching & Filter Engine
+│   ├── pdp_controller.js        # Dynamic PDP Loader (Gallery, Swatches, Model/Size Picker, Editorial Description, Combo Sync)
+│   ├── combo_controller.js      # Homepage Combo Card Routing
+│   ├── combo_page_controller.js # `combo.html` 3-Slot Bundle Builder Controller
+│   ├── bestseller_controller.js / popular_choices_controller.js / trending_drops_controller.js
+│   ├── story_controller.js / instagram_controller.js / community_reviews_controller.js
+│   ├── hero_hand_slideshow.js / hero_window_fitter.js / home_products.js
+│   └── infinite_row_controller.js / instant_navigation.js
 │
 ├── snippets/                    # Reusable HTML Partials (Direct 1:1 map to Shopify `snippets/*.liquid`)
 │   ├── announcement-bar.html    # Top Marquee Announcement Bar
@@ -41,20 +57,11 @@ covertok/
 │   ├── footer.html              # Global Footer & Newsletter
 │   └── store_drawers.html       # Cart Drawer, Search Modal, Account Modal, Track Order & Checkout Modals
 │
-└── assets/
-    ├── products_data.js         # Master Catalog JSON assigned to `window.CovertokProducts` (75 Products)
-    ├── products_data.json       # Raw JSON mirror of the catalog (for API/import scripts)
-    ├── store_core.js            # Cart State (`covertok_cart_items_v2`), 3-for-₹1,199 Offer Engine, Wishlist & Toasts
-    ├── store_modals.js          # Cart Drawer, Account Auth, Track Order & Checkout UI Controllers
-    ├── store_flows.js           # Add-to-Cart, Quick Buy & Modal Event Wiring
-    ├── catalog.js               # Product Card Renderer, Swatch Switching & Filter Engine
-    ├── pdp_controller.js        # Dynamic PDP Loader (Gallery, Color Swatches, Model/Size Picker, Description Formatter, Combo Sync)
-    ├── combo_controller.js      # Homepage Combo Card Routing
-    ├── combo_page_controller.js # `combo.html` 3-Slot Bundle Builder Controller
-    ├── three.min.js             # Three.js WebGL Runtime (powers `webgl_stage_ad.js`)
+└── assets/                      # Clean Connected Media, 3D Textures & Product Folders
     ├── black_phone_body.webp / black_protector_cover.webp   # 3D Stage Textures (Space Black)
     ├── blue_phone_body.webp  / blue_protector_cover.webp    # 3D Stage Textures (Sierra Blue)
     ├── purple_phone_body.webp / purple_protector_cover.webp # 3D Stage Textures (Deep Purple)
+    ├── products_data.json       # Raw JSON mirror of the catalog (for API/import scripts)
     └── products/                # Organized Per-Product Asset Folders (74 folders keyed by handle)
         └── <product-handle>/
             ├── product.json             # Product Metadata Snapshot
