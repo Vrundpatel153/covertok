@@ -480,6 +480,15 @@ html, body {
   white-space: nowrap !important;
 }
 
+@media (max-width: 768px) {
+  .covertok-trust-meta strong {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    font-size: 0.7rem !important;
+  }
+}
+
 /* ==========================================================================
    REMOVE REVIEWS / RATING ROW FROM ALL PRODUCT PAGES
    ========================================================================== */
@@ -5295,6 +5304,15 @@ html body #siteHeader,
 
 .covertok-trust-meta strong {
   white-space: nowrap !important;
+}
+
+@media (max-width: 768px) {
+  .covertok-trust-meta strong {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    font-size: 0.7rem !important;
+  }
 }
 
 /* ==========================================================================
