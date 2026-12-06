@@ -11,9 +11,9 @@
   let selectedFinishPrice = 0;
   let selectedAddons = [];
   let currentQty = 1;
-  let selectedCapacity = '5000 mAh';
-  let selectedCapacityPrice = 2099;
-  let selectedCapacityOrig = 3249;
+  let selectedCapacity = '';
+  let selectedCapacityPrice = 0;
+  let selectedCapacityOrig = 0;
   let selectedBundleItems = [];
 
   function initPDP() {
@@ -194,6 +194,7 @@
           document.title = `${targetProd.title} | Covertok`;
 
           loadProductData(targetProd);
+          setupComboSync(targetProd);
           renderRelatedProducts();
         }
       });
@@ -217,8 +218,11 @@
     if (breadcrumbTitle) breadcrumbTitle.textContent = product.title;
     if (String(product.id) === '9888955924778') {
       if (pdpTitle) pdpTitle.textContent = 'Magnetic Wireless Power Bank';
-      if (pdpSubtitle) pdpSubtitle.textContent = 'Ultra Sleek 5000mAh/10000 mAh';
-      if (brandTag) brandTag.textContent = 'COVERTOK ORIGINAL';
+      if (pdpSubtitle) {
+        pdpSubtitle.textContent = 'Ultra Sleek 5000mAh/10000 mAh';
+        pdpSubtitle.style.display = 'block';
+      }
+      if (brandTag) brandTag.textContent = 'TECH ESSENTIALS • COVERTOK ORIGINAL';
       if (heroDesc) {
         heroDesc.textContent = 'Stay charged in style with Covertok. This ultra-slim 5000mAh/10000 mAh power bank is designed for modern lifestyles – lightweight, sleek, and powerful. With its digital LED display, you always know your battery level.';
       }
@@ -232,10 +236,6 @@
           pdpSubtitle.textContent = '';
           pdpSubtitle.style.display = 'none';
         }
-      } else {
-          pdpSubtitle.textContent = '';
-          pdpSubtitle.style.display = 'none';
-        }
       }
       if (brandTag) {
         const cat = (product.category_name || '').toUpperCase();
@@ -244,15 +244,19 @@
           : (cat || 'COVERTOK');
         brandTag.textContent = `${displayTag} • COVERTOK ORIGINAL`;
       }
+    }
     if (stickyTitle) stickyTitle.textContent = product.title;
 
     // Toggle Capacity Group (Power Bank only)
     const capGroup = document.getElementById('capacityGroup');
     if (String(product.id) === '9888955924778') {
-      selectedCapacityPrice = 2099;
-      selectedCapacityOrig = 3249;
-      if (capGroup) capGroup.style.display = 'block';
+      const activeCapPill = document.querySelector('.pdp-capacity-pill.active') || document.querySelector('.pdp-capacity-pill');
+      selectedCapacity = activeCapPill ? (activeCapPill.getAttribute('data-capacity') || '5000 mAh') : '5000 mAh';
+      selectedCapacityPrice = activeCapPill ? (Number(activeCapPill.getAttribute('data-price')) || 2099) : 2099;
+      selectedCapacityOrig = activeCapPill ? (Number(activeCapPill.getAttribute('data-orig')) || 3249) : 3249;
+      if (capGroup) capGroup.style.display = 'flex';
     } else {
+      selectedCapacity = '';
       selectedCapacityPrice = 0;
       selectedCapacityOrig = 0;
       if (capGroup) capGroup.style.display = 'none';
@@ -787,14 +791,14 @@
     const deviceLabel = document.getElementById('selectedDeviceLabel');
     const modelGroup = document.getElementById('modelGroup') || (select ? select.closest('.pdp-option-group') : null);
 
-    // If product has no models, hide the selector group
-    if (!product.models || product.models.length === 0) {
+    // If product has no models (or uses dedicated capacityGroup for Power Bank), hide the selector group
+    if (String(product.id) === '9888955924778' || !product.models || product.models.length === 0) {
       if (modelGroup) modelGroup.style.display = 'none';
       selectedModel = '';
       return;
     }
 
-    if (modelGroup) modelGroup.style.display = 'block';
+    if (modelGroup) modelGroup.style.display = 'flex';
 
     const optionHeader = modelGroup ? modelGroup.querySelector('.pdp-option-header span:first-child') : null;
     if (optionHeader) {
@@ -1765,18 +1769,22 @@
       const prod = currentProduct || (window.CovertokProducts ? window.CovertokProducts[0] : null);
       if (!prod) return;
 
-      const basePrice = selectedCapacityPrice || ((selectedColor && selectedColor.price) ? selectedColor.price : prod.price);
+      const isPowerBank = String(prod.id) === '9888955924778';
+      const capLabel = isPowerBank ? (selectedCapacity || '5000 mAh') : '';
+      const basePrice = (isPowerBank && selectedCapacityPrice)
+        ? selectedCapacityPrice
+        : ((selectedColor && selectedColor.price) ? selectedColor.price : prod.price);
       const addonsSum = (selectedAddons || []).reduce((s, a) => s + a.price, 0);
       const chosenImg = document.getElementById('pdpMainImg')?.getAttribute('src') || (selectedColor ? selectedColor.image : prod.primary_image);
 
       const cartItem = {
         id: String(prod.id),
-        title: `${prod.title}${selectedCapacity ? ' (' + selectedCapacity + ')' : ''}`,
+        title: `${prod.title}${capLabel ? ' (' + capLabel + ')' : ''}`,
         price: Number(basePrice + addonsSum) || 2099,
         qty: Number(currentQty) || 1,
         img: chosenImg,
-        color: selectedColor ? selectedColor.name : 'Black',
-        model: selectedCapacity || selectedModel || '5000 mAh',
+        color: selectedColor ? selectedColor.name : '',
+        model: (isPowerBank ? capLabel : selectedModel) || '',
         addons: selectedAddons || [],
         _skipAlreadyPrompt: skip
       };
@@ -2086,29 +2094,35 @@
       } catch(e) {}
     }
 
-    // Determine if product is eligible for 3-piece combo (5 allowed categories)
+    // Determine if product is eligible for 3-piece combo (strictly items <= ₹799 across eligible categories)
+    const prodPrice = Number(prod.price || 0);
     const cat = prod.category || '';
     const title = (prod.title || '').toLowerCase();
     let isEligible = false;
     let comboCatLabel = 'Accessory';
     let comboIcon = '';
 
-    if (cat === 'iphone-cases') {
-      isEligible = true;
-      comboCatLabel = 'Mobile Cover';
-    } else if (cat === 'watchbands') {
-      isEligible = true;
-      if (title.includes('case') || title.includes('armor') || title.includes('protective')) {
-        comboCatLabel = 'Watch Armor';
-      } else {
-        comboCatLabel = 'Watch Band';
+    if (prodPrice > 0 && prodPrice <= 799) {
+      if (cat === 'iphone-cases' || cat === 'mens-cover' || cat === 'womens-cover') {
+        isEligible = true;
+        comboCatLabel = 'Mobile Cover';
+      } else if (cat === 'watchbands') {
+        isEligible = true;
+        if (title.includes('case') || title.includes('armor') || title.includes('protective')) {
+          comboCatLabel = 'Watch Armor';
+        } else {
+          comboCatLabel = 'Watch Band';
+        }
+      } else if (cat === 'charger-covers') {
+        isEligible = true;
+        comboCatLabel = 'Charger Case';
+      } else if (cat === 'airpod-covers') {
+        isEligible = true;
+        comboCatLabel = 'AirPod Case';
+      } else if (cat === 'cover-charms' || cat === 'other-accessories') {
+        isEligible = true;
+        comboCatLabel = 'Accessory';
       }
-    } else if (cat === 'charger-covers') {
-      isEligible = true;
-      comboCatLabel = 'Charger Case';
-    } else if (cat === 'airpod-covers') {
-      isEligible = true;
-      comboCatLabel = 'AirPod Case';
     }
 
     const actionAddBtn = document.getElementById('pdpActionAddToComboBtn');
@@ -2123,7 +2137,7 @@
       const inSlotKey = Object.keys(slots).find(k => slots[k] && String(slots[k].id) === String(prod.id));
 
       if (isEligible && actionAddBtn) {
-        actionAddBtn.style.display = 'block';
+        actionAddBtn.style.display = 'inline-flex';
 
         if (inSlotKey) {
           actionAddBtn.innerHTML = `<span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0A0A0C" stroke-width="2.5" style="vertical-align:-1px; margin-right:4px;"><polyline points="20 6 9 17 4 12"/></svg>In Your Combo (Slot ${inSlotKey}) • Tap to Remove</span>`;
@@ -2136,6 +2150,8 @@
           actionAddBtn.style.color = '#0A0A0A';
           actionAddBtn.style.borderColor = '#0A0A0C';
         }
+      } else if (actionAddBtn) {
+        actionAddBtn.style.display = 'none';
       }
     }
 
@@ -2183,8 +2199,8 @@
       }
     }
 
-    if (actionAddBtn) actionAddBtn.addEventListener('click', toggleComboSelection);
-    if (topAddBtn) topAddBtn.addEventListener('click', toggleComboSelection);
+    if (actionAddBtn) actionAddBtn.onclick = toggleComboSelection;
+    if (topAddBtn) topAddBtn.onclick = toggleComboSelection;
 
     updateComboPdpUI();
   }

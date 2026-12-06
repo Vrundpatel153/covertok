@@ -17,11 +17,7 @@
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/styles.css?v=20261206_v85">
   <link rel="stylesheet" href="css/catalog.css?v=20261205_v63" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="css/catalog.css?v=20261205_v63"></noscript>
-  <link rel="stylesheet" href="css/pdp.css?v=20261205_v77">
-  <link rel="stylesheet" href="css/microinteractions.css?v=20261205_v76" />
-  <link rel="stylesheet" href="css/styles.css?v=20261206_v85">
-  <link rel="stylesheet" href="css/catalog.css?v=20261205_v63" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="css/catalog.css?v=20261205_v63"></noscript>
-  <link rel="stylesheet" href="css/pdp.css?v=20261205_v77">
+  <link rel="stylesheet" href="css/pdp.css?v=20261206_v86">
   <link rel="stylesheet" href="css/microinteractions.css?v=20261205_v76" />
 
   <!-- Products Catalog Script -->
@@ -763,13 +759,13 @@
               }
             }
             var cap = document.getElementById('capacityGroup'); if (cap) {
-              cap.style.display = String(p.id) === '9888955924778' ? 'block' : 'none';
+              cap.style.display = String(p.id) === '9888955924778' ? 'flex' : 'none';
             }
             var mod = document.getElementById('modelGroup'); if (mod) {
-              mod.style.display = (p.category === 'cases' || p.category === 'watch-bands' || (p.models && p.models.length)) ? 'block' : 'none';
+              mod.style.display = (String(p.id) !== '9888955924778' && p.models && p.models.length) ? 'flex' : 'none';
             }
             var col = document.getElementById('colorGroup'); if (col) {
-              col.style.display = (p.colors && p.colors.length > 0) ? 'block' : 'none';
+              col.style.display = (p.colors && p.colors.length > 0) ? 'flex' : 'none';
             }
             // Dynamic Warranty vs Drop Protection trust badge (Human-designed clean icons)
             var wt = document.getElementById('pdpWarrantyTitle');
@@ -1442,46 +1438,16 @@
 
   <!-- ========================================================================= -->
   <!-- GLOBAL SHARED MODALS & DRAWERS (Shopify: snippets/store-drawers.liquid)  -->
-  <!-- Pre-isolated in snippets/store_drawers.html & mounted via store_modals.js?v=20261205_v63"storeSharedModalsMount"></div>
+  <!-- Pre-isolated in snippets/store_drawers.html & mounted via store_modals.js -->
+  <!-- ========================================================================= -->
+  <div id="storeSharedModalsMount"></div>
 
   <!-- Scripts -->
   <script src="js/store_core.js?v=20261205_v63" defer></script>
   <script src="js/store_modals.js?v=20261205_v63" defer></script>
   <script src="js/store_flows.js?v=20261205_v63" defer></script>
-  <script src="js/pdp_controller.js?v=20261205_v75" defer></script>
+  <script src="js/pdp_controller.js?v=20261206_v86" defer></script>
   <script src="js/community_reviews_controller.js" defer></script>
-
-  <script>
-    // Accordion Toggle Logic
-    document.querySelectorAll('.pdp-accordion-trigger').forEach(trigger => {
-      trigger.addEventListener('click', () => {
-        const item = trigger.closest('.pdp-accordion-card') || trigger.closest('.pdp-accordion-item');
-        if (!item) return;
-        const isOpen = item.classList.contains('open');
-        item.classList.toggle('open', !isOpen);
-        trigger.setAttribute('aria-expanded', !isOpen);
-      });
-    });
-
-    // Pincode Delivery Estimator
-    const pinBtn = document.getElementById('checkPinBtn');
-    const pinInput = document.getElementById('pinInput');
-    const pinResult = document.getElementById('pinResult');
-    if (pinBtn && pinInput && pinResult) {
-      pinBtn.addEventListener('click', () => {
-        const val = pinInput.value.trim();
-        if (val.length === 6 && /^\d+$/.test(val)) {
-          pinResult.style.display = 'block';
-          pinResult.style.color = '#10B981';
-          pinResult.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="vertical-align:-2px; margin-right:4px;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Express Delivery by <strong>Tomorrow, 6 PM</strong> (COD Available)';
-        } else {
-          pinResult.style.display = 'block';
-          pinResult.style.color = '#EF4444';
-          pinResult.textContent = 'Please enter a valid 6-digit Indian PIN code.';
-        }
-      });
-    }
-  </script>
 
   <script src="js/instant_navigation.js?v=20261205_v63" defer></script>
 </body>

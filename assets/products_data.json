@@ -2500,7 +2500,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "Aerospace-Grade Aluminum Alloy & Soft-Touch Matte PC"
       },
       {
         "label": "Compatibility",
@@ -7465,7 +7465,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "Shock-Absorbent Soft Silicone & Reinforced TPU"
       },
       {
         "label": "Compatibility",
@@ -7649,7 +7649,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "Shock-Absorbent Soft Silicone & Reinforced TPU"
       },
       {
         "label": "Compatibility",
@@ -7783,7 +7783,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "Shock-Absorbent Soft Silicone & Reinforced TPU"
       },
       {
         "label": "Compatibility",
@@ -7915,7 +7915,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "Shock-Absorbent Soft Silicone & Reinforced TPU"
       },
       {
         "label": "Compatibility",
@@ -8044,7 +8044,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "Shock-Absorbent Soft Silicone & Reinforced TPU"
       },
       {
         "label": "Compatibility",
@@ -8108,7 +8108,7 @@
   {
     "id": "9870500364586",
     "handle": "labubu-airpods-case",
-    "title": "Labubu AirPods Case –",
+    "title": "Labubu AirPods Case",
     "price": 599,
     "price_formatted": "Rs. 599.00",
     "original_price": 749,
@@ -8194,7 +8194,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Handcrafted Faceted Crystal Beads + High-Tensile Tether"
+        "value": "Ultra-Soft Liquid Silicone + Impact Bumper"
       },
       {
         "label": "Compatibility",
@@ -8210,7 +8210,7 @@
       },
       {
         "label": "In The Box",
-        "value": "1 × Covertok Labubu AirPods Case –"
+        "value": "1 × Covertok Labubu AirPods Case"
       },
       {
         "label": "Warranty",
@@ -8273,7 +8273,7 @@
   {
     "id": "9870484341034",
     "handle": "silicone-airpods-cases-with-rope-strap",
-    "title": "Silicone AirPods Cases with Rope Strap –",
+    "title": "Silicone AirPods Cases with Rope Strap",
     "price": 599,
     "price_formatted": "Rs. 599.00",
     "original_price": 799,
@@ -8308,8 +8308,8 @@
     "has_colors": true,
     "colors": [
       {
-        "name": "Lavender Purple",
-        "hex": "#A78BFA",
+        "name": "Mocha Brown",
+        "hex": "#78350F",
         "price": 599,
         "image": "assets/products/silicone-airpods-cases-with-rope-strap/mocha-brown/01_packshot.webp",
         "images": [
@@ -8361,52 +8361,54 @@
       }
     ],
     "models": [
-      "38mm / 40mm / 41mm",
-      "42mm / 44mm / 45mm",
-      "49mm (Apple Watch Ultra 1 & 2)"
+      "Airpods 1/2",
+      "Airpods Pro",
+      "Airpods 3",
+      "Airpods Pro 2",
+      "Airpods 4"
     ],
-    "model_label": "Select Case Size:",
+    "model_label": "Select Model",
     "description": "<p>Description:Colorful &amp; Durable 🎧✨<br>Keep your AirPods safe and stylish with our Silicone AirPods Cases featuring rope straps. Made from premium silicone, these cases offer excellent protection against scratches, drops, and everyday wear while staying lightweight and flexible. Each case comes with a sturdy rope-style strap for easy carrying and a sporty look, making it perfect for daily use, travel, or workouts. Available in vibrant colors like brown, yellow, turquoise, pink, and hot pink, these cases combine fun style with practical functionality.</p>",
     "bullets": [],
     "raw_html": "<p>Description:Colorful &amp; Durable <br>Keep your AirPods safe and stylish with our Silicone AirPods Cases featuring rope straps. Made from premium silicone, these cases offer excellent protection against scratches, drops, and everyday wear while staying lightweight and flexible. Each case comes with a sturdy rope-style strap for easy carrying and a sporty look, making it perfect for daily use, travel, or workouts. Available in vibrant colors like brown, yellow, turquoise, pink, and hot pink, these cases combine fun style with practical functionality.</p>",
     "in_stock": true,
     "features": [
       {
-        "title": "Precision Magnetic Clasp",
-        "subtitle": "Locks securely around your wrist for all-day comfort.",
-        "icon": "magnet"
+        "title": "360° Shockproof Protection",
+        "subtitle": "Guards against scratches, drops, and pocket scuffs.",
+        "icon": "shield"
       },
       {
-        "title": "Breathable 316L Stainless Mesh",
-        "subtitle": "Prevents sweat buildup and stays cool against the skin.",
+        "title": "Visible LED Status Hole",
+        "subtitle": "Easily check charging status without removing case.",
         "icon": "sparkles"
       },
       {
-        "title": "Quick-Fit Apple Watch Lugs",
-        "subtitle": "Effortless slide-and-lock installation into watch slots.",
-        "icon": "refresh"
+        "title": "Wireless Charging Supported",
+        "subtitle": "Charges seamlessly through the case on all Qi pads.",
+        "icon": "battery"
       }
     ],
     "specs": [
       {
         "label": "Material",
-        "value": "Ultra-Soft Liquid Silicone + Velvet Microfiber Lining"
+        "value": "Ultra-Soft Liquid Silicone + Woven Lanyard Strap"
       },
       {
         "label": "Compatibility",
-        "value": "Airpods 1/2, Airpods Pro and 3 other models"
+        "value": "AirPods 1/2, AirPods 3, AirPods Pro, AirPods Pro 2 & AirPods 4"
       },
       {
-        "label": "Clasp Mechanism",
-        "value": "Neodymium Magnetic Infinite Loop Lock"
+        "label": "Form Factor",
+        "value": "Slim Ergonomic Grip Profile"
       },
       {
-        "label": "Water Resistance",
-        "value": "Sweat & Splash Resistant (IPX5)"
+        "label": "Drop Rating",
+        "value": "10ft Military Impact Protection Tested"
       },
       {
         "label": "In The Box",
-        "value": "1 × Covertok Silicone AirPods Cases with Rope Strap –"
+        "value": "1 × Covertok Silicone AirPods Case with Rope Strap"
       },
       {
         "label": "Warranty",
@@ -11439,7 +11441,7 @@
       },
       {
         "label": "Compatibility",
-        "value": "Apple 18W/20W/30W Chargers & MagSafe"
+        "value": "All MagSafe iPhones (iPhone 12 – 16 Series & MagSafe Cases)"
       },
       {
         "label": "Magnetic Alignment",
@@ -11613,7 +11615,7 @@
       },
       {
         "label": "Compatibility",
-        "value": "Apple 18W/20W/30W Chargers & MagSafe"
+        "value": "All MagSafe iPhones (iPhone 12 – 16 Series & MagSafe Cases)"
       },
       {
         "label": "Magnetic Alignment",
@@ -11750,7 +11752,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "Precision CNC Aluminum & Soft-Touch Matte Polycarbonate"
       },
       {
         "label": "Compatibility",
@@ -12556,11 +12558,11 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "CNC Anodized Aluminum Alloy & Fireproof PC"
       },
       {
         "label": "Compatibility",
-        "value": "Apple 18W/20W/30W Chargers & MagSafe"
+        "value": "Universal USB-C & USB-A Smartphones, Tablets & Dashcams"
       },
       {
         "label": "Charging Standard",
@@ -12694,11 +12696,11 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "CNC Anodized Aluminum Alloy & Fireproof PC"
       },
       {
         "label": "Compatibility",
-        "value": "Apple 18W/20W/30W Chargers & MagSafe"
+        "value": "Universal USB-C & USB-A Smartphones, Tablets & Dashcams"
       },
       {
         "label": "Charging Standard",
@@ -12971,7 +12973,7 @@
     "specs": [
       {
         "label": "Material",
-        "value": "Dual-Braided Nylon & Reinforced Aluminum Connectors"
+        "value": "Precision CNC Aluminum & Soft-Touch Matte Polycarbonate"
       },
       {
         "label": "Compatibility",
