@@ -661,7 +661,7 @@
       return;
     }
 
-    strip.style.display = 'flex';
+    strip.style.display = uniqueImgs.length > 1 ? 'flex' : 'none';
     strip.classList.add('pdp-vertical-thumbs');
     if (counter) counter.style.display = uniqueImgs.length > 1 ? 'inline-block' : 'none';
 
@@ -679,7 +679,7 @@
     // Render strictly only the images of the selected color
     strip.innerHTML = uniqueImgs.map((src, idx) => `
       <button type="button" class="pdp-vthumb pdp-thumb-btn ${src === activeSrc ? 'active' : ''}" data-img="${src}" aria-label="View product image ${idx + 1}">
-        <img src="${bustUrl(src)}" alt="${product.title} angle ${idx + 1}" loading="eager" decoding="async" onerror="if(this.src.split('?')[0].endsWith('.webp')){this.src=this.src.replace(/\\.webp(\\?|$)/,'.png$1');}">
+        <img src="${bustUrl(src)}" alt="${product.title} angle ${idx + 1}" loading="eager" decoding="async" onerror="if(this.dataset.retried){var b=this.closest('.pdp-thumb-btn');if(b)b.style.display='none';}else if(this.src.split('?')[0].endsWith('.webp')){this.dataset.retried='1';this.src=this.src.replace(/\\.webp(\\?|$)/,'.png$1');}else{var b=this.closest('.pdp-thumb-btn');if(b)b.style.display='none';}">
       </button>
     `).join('');
 
