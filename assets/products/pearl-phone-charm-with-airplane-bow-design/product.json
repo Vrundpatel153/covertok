@@ -22,10 +22,7 @@
   "tags": [],
   "primary_image": "assets/products/pearl-phone-charm-with-airplane-bow-design/pearlescent-white/01_packshot.webp",
   "images": [
-    "assets/products/pearl-phone-charm-with-airplane-bow-design/pearlescent-white/01_packshot.webp",
-    "assets/products/pearl-phone-charm-with-airplane-bow-design/extra/01_extra.webp",
-    "assets/products/pearl-phone-charm-with-airplane-bow-design/extra/02_extra.webp",
-    "assets/products/pearl-phone-charm-with-airplane-bow-design/extra/03_extra.webp"
+    "assets/products/pearl-phone-charm-with-airplane-bow-design/pearlescent-white/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -36,7 +33,8 @@
       "images": [
         "assets/products/pearl-phone-charm-with-airplane-bow-design/pearlescent-white/01_packshot.webp"
       ],
-      "value": "#F8FAFC"
+      "value": "#F8FAFC",
+      "showcase": []
     }
   ],
   "models": [],
@@ -143,5 +141,6 @@
         "Default Title"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

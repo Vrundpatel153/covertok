@@ -22,12 +22,7 @@
   "tags": [],
   "primary_image": "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/ultra-clear/01_packshot.webp",
   "images": [
-    "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/ultra-clear/01_packshot.webp",
-    "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/01_extra.webp",
-    "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/02_extra.webp",
-    "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/03_extra.webp",
-    "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/04_extra.webp",
-    "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/05_extra.webp"
+    "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/ultra-clear/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -38,7 +33,8 @@
       "images": [
         "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/ultra-clear/01_packshot.webp"
       ],
-      "value": "#E2E8F0"
+      "value": "#E2E8F0",
+      "showcase": []
     }
   ],
   "models": [],
@@ -491,5 +487,6 @@
         "iPhone 17 Air"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

@@ -24,52 +24,20 @@
   "tags": [],
   "primary_image": "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp",
   "images": [
-    "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp",
-    "assets/products/magsafe-wallet-with-kickstand/black/02_lifestyle.png",
-    "assets/products/magsafe-wallet-with-kickstand/dark-blue/01_packshot.webp",
-    "assets/products/magsafe-wallet-with-kickstand/dark-blue/02_lifestyle.png",
-    "assets/products/magsafe-wallet-with-kickstand/violet/01_packshot.webp",
-    "assets/products/magsafe-wallet-with-kickstand/violet/02_lifestyle.png",
-    "assets/products/magsafe-wallet-with-kickstand/extra/01_extra.webp",
-    "assets/products/magsafe-wallet-with-kickstand/extra/02_extra.webp",
-    "assets/products/magsafe-wallet-with-kickstand/extra/03_extra.webp",
-    "assets/products/magsafe-wallet-with-kickstand/extra/04_extra.webp",
-    "assets/products/magsafe-wallet-with-kickstand/extra/05_extra.webp"
+    "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Black",
       "hex": "#18181B",
-      "price": 1099.0,
+      "price": 1099,
       "image": "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp",
       "images": [
-        "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp",
-        "assets/products/magsafe-wallet-with-kickstand/black/02_lifestyle.png"
+        "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp"
       ],
-      "value": "#18181B"
-    },
-    {
-      "name": "Dark Blue",
-      "hex": "#1E3A8A",
-      "price": 1099.0,
-      "image": "assets/products/magsafe-wallet-with-kickstand/dark-blue/01_packshot.webp",
-      "images": [
-        "assets/products/magsafe-wallet-with-kickstand/dark-blue/01_packshot.webp",
-        "assets/products/magsafe-wallet-with-kickstand/dark-blue/02_lifestyle.png"
-      ],
-      "value": "#1E3A8A"
-    },
-    {
-      "name": "Violet",
-      "hex": "#7C3AED",
-      "price": 1099.0,
-      "image": "assets/products/magsafe-wallet-with-kickstand/violet/01_packshot.webp",
-      "images": [
-        "assets/products/magsafe-wallet-with-kickstand/violet/01_packshot.webp",
-        "assets/products/magsafe-wallet-with-kickstand/violet/02_lifestyle.png"
-      ],
-      "value": "#7C3AED"
+      "value": "#18181B",
+      "showcase": []
     }
   ],
   "models": [],
@@ -257,5 +225,6 @@
         "Violet"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

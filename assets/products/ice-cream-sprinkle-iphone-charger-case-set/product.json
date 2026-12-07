@@ -24,20 +24,18 @@
   "is_womens": false,
   "primary_image": "assets/products/ice-cream-sprinkle-iphone-charger-case-set-/strawberry-pink/01_packshot.webp",
   "images": [
-    "assets/products/ice-cream-sprinkle-iphone-charger-case-set-/strawberry-pink/01_packshot.webp",
-    "assets/products/ice-cream-sprinkle-iphone-charger-case-set-/extra/01_extra.webp",
-    "assets/products/ice-cream-sprinkle-iphone-charger-case-set-/extra/02_extra.webp",
-    "assets/products/ice-cream-sprinkle-iphone-charger-case-set-/extra/03_extra.webp"
+    "assets/products/ice-cream-sprinkle-iphone-charger-case-set/strawberry-pink/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Strawberry Pink",
       "hex": "#F472B6",
-      "image": "assets/products/ice-cream-sprinkle-iphone-charger-case-set-/strawberry-pink/01_packshot.webp",
+      "image": "assets/products/ice-cream-sprinkle-iphone-charger-case-set/strawberry-pink/01_packshot.webp",
       "images": [
-        "assets/products/ice-cream-sprinkle-iphone-charger-case-set-/strawberry-pink/01_packshot.webp"
+        "assets/products/ice-cream-sprinkle-iphone-charger-case-set/strawberry-pink/01_packshot.webp"
       ],
-      "value": "#F472B6"
+      "value": "#F472B6",
+      "showcase": []
     }
   ],
   "models": [],
@@ -74,5 +72,6 @@
   ],
   "features": [],
   "description_text": "Description: Turn your charger into a treat with our Ice Cream Sprinkle iPhone Charger Case Set. Designed with a playful pink ice cream look, complete with colorful sprinkle details and a bite-effect corner, this set adds sweetness to your daily charging routine. The durable silicone case protects your adapter from scratches and wear, while the matching cable cover and coiled wire protector keep your charging cable neat and long-lasting. Cute, fun, and practical—perfect for anyone who loves a dash of dessert-inspired style!",
-  "description_html": "<p>Description:<br>Turn your charger into a treat with our Ice Cream Sprinkle iPhone Charger Case Set. Designed with a playful pink ice cream look, complete with colorful sprinkle details and a bite-effect corner, this set adds sweetness to your daily charging routine. The durable silicone case protects your adapter from scratches and wear, while the matching cable cover and coiled wire protector keep your charging cable neat and long-lasting. Cute, fun, and practical—perfect for anyone who loves a dash of dessert-inspired style!</p>"
+  "description_html": "<p>Description:<br>Turn your charger into a treat with our Ice Cream Sprinkle iPhone Charger Case Set. Designed with a playful pink ice cream look, complete with colorful sprinkle details and a bite-effect corner, this set adds sweetness to your daily charging routine. The durable silicone case protects your adapter from scratches and wear, while the matching cable cover and coiled wire protector keep your charging cable neat and long-lasting. Cute, fun, and practical—perfect for anyone who loves a dash of dessert-inspired style!</p>",
+  "showcase": []
 }

@@ -24,35 +24,18 @@
   "is_womens": false,
   "primary_image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/black-grey/01_packshot.webp",
   "images": [
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/black-grey/01_packshot.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/black-grey/02_lifestyle.jpg",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/01_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/02_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/03_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/04_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/05_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/06_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/07_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/08_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/09_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/10_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/11_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/12_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/13_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/14_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/15_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/extra/16_extra.webp"
+    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/black-grey/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Black+Grey",
       "hex": "#18181B",
-      "price": 999.0,
-      "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/black-grey/01_packshot.webp",
+      "price": 999,
+      "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/black-grey/01_packshot.webp",
       "images": [
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/black-grey/01_packshot.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-copy-1/black-grey/02_lifestyle.jpg"
-      ]
+        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/black-grey/01_packshot.webp"
+      ],
+      "showcase": []
     }
   ],
   "models": [
@@ -148,5 +131,6 @@
   ],
   "features": [],
   "description_text": "Description: Style meets comfort with our Dual-Tone Magnetic Smartwatch Bands. Designed with a flexible magnetic closure for a secure fit and effortless wear, these bands combine durability with a modern two-tone look. Perfect for both casual and formal outfits, they bring a premium upgrade to your smartwatch. ✅ Available in sizes: 40mm, 41mm, 42mm, 44mm, 45mm, 46mm, 49mm ✅ Dual-color combinations: Black + Grey, Orange + Midnight, Blue + Midnight, Cloud Grey + Blue, Green + Deep Blue, Starlight + Pink ✅ Comfortable, durable, and easy to snap on/off A stylish companion for everyday wear that keeps your watch looking fresh and elegant.",
-  "description_html": "<p>Description:<br>Style meets comfort with our Dual-Tone Magnetic Smartwatch Bands. Designed with a flexible magnetic closure for a secure fit and effortless wear, these bands combine durability with a modern two-tone look. Perfect for both casual and formal outfits, they bring a premium upgrade to your smartwatch.</p>\n<p>✅ Available in sizes: 40mm, 41mm, 42mm, 44mm, 45mm, 46mm, 49mm<br>✅ Dual-color combinations: Black + Grey, Orange + Midnight, Blue + Midnight, Cloud Grey + Blue, Green + Deep Blue, Starlight + Pink<br>✅ Comfortable, durable, and easy to snap on/off</p>\n<p>A stylish companion for everyday wear that keeps your watch looking fresh and elegant.</p>"
+  "description_html": "<p>Description:<br>Style meets comfort with our Dual-Tone Magnetic Smartwatch Bands. Designed with a flexible magnetic closure for a secure fit and effortless wear, these bands combine durability with a modern two-tone look. Perfect for both casual and formal outfits, they bring a premium upgrade to your smartwatch.</p>\n<p>✅ Available in sizes: 40mm, 41mm, 42mm, 44mm, 45mm, 46mm, 49mm<br>✅ Dual-color combinations: Black + Grey, Orange + Midnight, Blue + Midnight, Cloud Grey + Blue, Green + Deep Blue, Starlight + Pink<br>✅ Comfortable, durable, and easy to snap on/off</p>\n<p>A stylish companion for everyday wear that keeps your watch looking fresh and elegant.</p>",
+  "showcase": []
 }

@@ -23,20 +23,17 @@
   "is_womens": false,
   "primary_image": "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/bold-orange/01_packshot.webp",
   "images": [
-    "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/bold-orange/01_packshot.webp",
-    "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/extra/01_extra.webp",
-    "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/extra/02_extra.webp",
-    "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/extra/03_extra.webp",
-    "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/extra/04_extra.webp"
+    "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/bold-orange/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Bold Orange",
       "hex": "#FF5500",
-      "image": "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/bold-orange/01_packshot.webp",
+      "image": "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/bold-orange/01_packshot.webp",
       "images": [
-        "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap-copy/bold-orange/01_packshot.webp"
-      ]
+        "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/bold-orange/01_packshot.webp"
+      ],
+      "showcase": []
     }
   ],
   "models": [
@@ -195,5 +192,6 @@
   ],
   "features": [],
   "description_text": "Description: Stand out with this rugged transparent protective case and striking orange strap for Apple Watch. Built for durability and a sporty lifestyle, it offers full-body protection against shocks, scratches, and accidental drops while keeping your watch’s sleek design visible. The soft yet sturdy silicone strap ensures all-day comfort, making it perfect for workouts, outdoor activities, and everyday wear. Designed with precise cutouts for the crown, buttons, and sensors, it guarantees effortless functionality with maximum protection. ✅ 360° rugged shockproof protection ✅ Transparent case with stylish orange strap ✅ Comfortable, sweat-resistant silicone band ✅ Easy to install with secure screw-lock frame ✅ Ideal for sports, fitness, and daily use",
-  "description_html": "<p>Description:<br>Stand out with this rugged transparent protective case and striking orange strap for Apple Watch. Built for durability and a sporty lifestyle, it offers full-body protection against shocks, scratches, and accidental drops while keeping your watch’s sleek design visible. The soft yet sturdy silicone strap ensures all-day comfort, making it perfect for workouts, outdoor activities, and everyday wear. Designed with precise cutouts for the crown, buttons, and sensors, it guarantees effortless functionality with maximum protection.</p>\n<p>✅ 360° rugged shockproof protection<br>✅ Transparent case with stylish orange strap<br>✅ Comfortable, sweat-resistant silicone band<br>✅ Easy to install with secure screw-lock frame<br>✅ Ideal for sports, fitness, and daily use</p>"
+  "description_html": "<p>Description:<br>Stand out with this rugged transparent protective case and striking orange strap for Apple Watch. Built for durability and a sporty lifestyle, it offers full-body protection against shocks, scratches, and accidental drops while keeping your watch’s sleek design visible. The soft yet sturdy silicone strap ensures all-day comfort, making it perfect for workouts, outdoor activities, and everyday wear. Designed with precise cutouts for the crown, buttons, and sensors, it guarantees effortless functionality with maximum protection.</p>\n<p>✅ 360° rugged shockproof protection<br>✅ Transparent case with stylish orange strap<br>✅ Comfortable, sweat-resistant silicone band<br>✅ Easy to install with secure screw-lock frame<br>✅ Ideal for sports, fitness, and daily use</p>",
+  "showcase": []
 }

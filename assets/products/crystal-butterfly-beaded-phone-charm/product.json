@@ -24,36 +24,19 @@
   "is_womens": false,
   "primary_image": "assets/products/crystal-butterfly-beaded-phone-charm-/ocean-butterfly/01_packshot.webp",
   "images": [
-    "assets/products/crystal-butterfly-beaded-phone-charm-/ocean-butterfly/01_packshot.webp",
-    "assets/products/crystal-butterfly-beaded-phone-charm-/ocean-butterfly/02_lifestyle.png",
-    "assets/products/crystal-butterfly-beaded-phone-charm-/blush-butterfly/01_packshot.webp",
-    "assets/products/crystal-butterfly-beaded-phone-charm-/blush-butterfly/02_lifestyle.png",
-    "assets/products/crystal-butterfly-beaded-phone-charm-/extra/01_extra.webp",
-    "assets/products/crystal-butterfly-beaded-phone-charm-/extra/02_extra.webp",
-    "assets/products/crystal-butterfly-beaded-phone-charm-/extra/03_extra.webp",
-    "assets/products/crystal-butterfly-beaded-phone-charm-/extra/04_extra.webp",
-    "assets/products/crystal-butterfly-beaded-phone-charm-/extra/05_extra.webp"
+    "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Ocean Butterfly",
       "hex": "#38BDF8",
-      "price": 249.0,
-      "image": "assets/products/crystal-butterfly-beaded-phone-charm-/ocean-butterfly/01_packshot.webp",
+      "price": 249,
+      "image": "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp",
       "images": [
-        "assets/products/crystal-butterfly-beaded-phone-charm-/ocean-butterfly/01_packshot.webp",
-        "assets/products/crystal-butterfly-beaded-phone-charm-/ocean-butterfly/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Blush Butterfly",
-      "hex": "#F472B6",
-      "price": 249.0,
-      "image": "assets/products/crystal-butterfly-beaded-phone-charm-/blush-butterfly/01_packshot.webp",
-      "images": [
-        "assets/products/crystal-butterfly-beaded-phone-charm-/blush-butterfly/01_packshot.webp",
-        "assets/products/crystal-butterfly-beaded-phone-charm-/blush-butterfly/02_lifestyle.png"
-      ]
+        "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp"
+      ],
+      "value": "#38BDF8",
+      "showcase": []
     }
   ],
   "models": [],
@@ -136,5 +119,6 @@
   ],
   "features": [],
   "description_text": "Description: Bring sparkle and elegance to your phone with our Crystal Butterfly Beaded Phone Charm Strap. Designed with shimmering faceted beads, a detailed butterfly pendant, and a dazzling crystal centerpiece, this charm is both stylish and functional. Available in Blue Crystal and Pink Crystal variants, it securely attaches to your phone case while doubling as a chic hand strap. Perfect for adding a touch of glam and personality to your everyday accessories.",
-  "description_html": "<p>Description:<br>Bring sparkle and elegance to your phone with our Crystal Butterfly Beaded Phone Charm Strap. Designed with shimmering faceted beads, a detailed butterfly pendant, and a dazzling crystal centerpiece, this charm is both stylish and functional. Available in Blue Crystal and Pink Crystal variants, it securely attaches to your phone case while doubling as a chic hand strap. Perfect for adding a touch of glam and personality to your everyday accessories.</p>"
+  "description_html": "<p>Description:<br>Bring sparkle and elegance to your phone with our Crystal Butterfly Beaded Phone Charm Strap. Designed with shimmering faceted beads, a detailed butterfly pendant, and a dazzling crystal centerpiece, this charm is both stylish and functional. Available in Blue Crystal and Pink Crystal variants, it securely attaches to your phone case while doubling as a chic hand strap. Perfect for adding a touch of glam and personality to your everyday accessories.</p>",
+  "showcase": []
 }

@@ -24,19 +24,18 @@
   "is_womens": false,
   "primary_image": "assets/products/pink-beaded-heart-phone-charm-/blush-pink/01_packshot.webp",
   "images": [
-    "assets/products/pink-beaded-heart-phone-charm-/blush-pink/01_packshot.webp",
-    "assets/products/pink-beaded-heart-phone-charm-/extra/01_extra.webp",
-    "assets/products/pink-beaded-heart-phone-charm-/extra/02_extra.webp",
-    "assets/products/pink-beaded-heart-phone-charm-/extra/03_extra.webp"
+    "assets/products/pink-beaded-heart-phone-charm/blush-pink/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Blush Pink",
       "hex": "#F472B6",
-      "image": "assets/products/pink-beaded-heart-phone-charm-/blush-pink/01_packshot.webp",
+      "image": "assets/products/pink-beaded-heart-phone-charm/blush-pink/01_packshot.webp",
       "images": [
-        "assets/products/pink-beaded-heart-phone-charm-/blush-pink/01_packshot.webp"
-      ]
+        "assets/products/pink-beaded-heart-phone-charm/blush-pink/01_packshot.webp"
+      ],
+      "value": "#F472B6",
+      "showcase": []
     }
   ],
   "models": [],
@@ -73,5 +72,6 @@
   ],
   "features": [],
   "description_text": "Add a touch of sweetness to your phone with our Pink Beaded Heart Charm . Made with delicate pink beads, sparkling crystal-like heart accents, and a satin bow detail, this strap is both cute and functional. Perfect for carrying your phone securely while adding a stylish, aesthetic vibe. Lightweight yet durable, it’s an adorable accessory for anyone who loves pastel, girly, and kawaii-inspired looks.",
-  "description_html": "<p>Add a touch of sweetness to your phone with our Pink Beaded Heart Charm . Made with delicate pink beads, sparkling crystal-like heart accents, and a satin bow detail, this strap is both cute and functional. Perfect for carrying your phone securely while adding a stylish, aesthetic vibe. Lightweight yet durable, it’s an adorable accessory for anyone who loves pastel, girly, and kawaii-inspired looks.</p>"
+  "description_html": "<p>Add a touch of sweetness to your phone with our Pink Beaded Heart Charm . Made with delicate pink beads, sparkling crystal-like heart accents, and a satin bow detail, this strap is both cute and functional. Perfect for carrying your phone securely while adding a stylish, aesthetic vibe. Lightweight yet durable, it’s an adorable accessory for anyone who loves pastel, girly, and kawaii-inspired looks.</p>",
+  "showcase": []
 }

@@ -24,19 +24,18 @@
   "is_womens": false,
   "primary_image": "assets/products/pastel-beaded-phone-charm-/pastel-rainbow/01_packshot.webp",
   "images": [
-    "assets/products/pastel-beaded-phone-charm-/pastel-rainbow/01_packshot.webp",
-    "assets/products/pastel-beaded-phone-charm-/extra/01_extra.webp",
-    "assets/products/pastel-beaded-phone-charm-/extra/02_extra.webp",
-    "assets/products/pastel-beaded-phone-charm-/extra/03_extra.webp"
+    "assets/products/pastel-beaded-phone-charm/pastel-rainbow/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Pastel Rainbow",
       "hex": "#FBCFE8",
-      "image": "assets/products/pastel-beaded-phone-charm-/pastel-rainbow/01_packshot.webp",
+      "image": "assets/products/pastel-beaded-phone-charm/pastel-rainbow/01_packshot.webp",
       "images": [
-        "assets/products/pastel-beaded-phone-charm-/pastel-rainbow/01_packshot.webp"
-      ]
+        "assets/products/pastel-beaded-phone-charm/pastel-rainbow/01_packshot.webp"
+      ],
+      "value": "#FBCFE8",
+      "showcase": []
     }
   ],
   "models": [],
@@ -73,5 +72,6 @@
   ],
   "features": [],
   "description_text": "Description: Add a cute and aesthetic touch to your phone with our Pastel Beaded Phone Charm Strap. Designed with a mix of pastel pink beads, pearls, and decorative charms like a butterfly, cross, hearts, and flowers, this strap is both stylish and functional. It securely attaches to your phone case, making it easy to carry while adding a playful accessory vibe. Perfect for everyday use, this charm strap combines durability with pastel elegance.",
-  "description_html": "<p>Description:<br>Add a cute and aesthetic touch to your phone with our Pastel Beaded Phone Charm Strap. Designed with a mix of pastel pink beads, pearls, and decorative charms like a butterfly, cross, hearts, and flowers, this strap is both stylish and functional. It securely attaches to your phone case, making it easy to carry while adding a playful accessory vibe. Perfect for everyday use, this charm strap combines durability with pastel elegance.</p>"
+  "description_html": "<p>Description:<br>Add a cute and aesthetic touch to your phone with our Pastel Beaded Phone Charm Strap. Designed with a mix of pastel pink beads, pearls, and decorative charms like a butterfly, cross, hearts, and flowers, this strap is both stylish and functional. It securely attaches to your phone case, making it easy to carry while adding a playful accessory vibe. Perfect for everyday use, this charm strap combines durability with pastel elegance.</p>",
+  "showcase": []
 }

@@ -22,20 +22,17 @@
   "is_womens": false,
   "primary_image": "assets/products/premium-silicone-watch-bands-available-in-18-colors-copy/tactical-black/01_packshot.webp",
   "images": [
-    "assets/products/premium-silicone-watch-bands-available-in-18-colors-copy/tactical-black/01_packshot.webp",
-    "assets/products/premium-silicone-watch-bands-available-in-18-colors-copy/extra/01_extra.webp",
-    "assets/products/premium-silicone-watch-bands-available-in-18-colors-copy/extra/02_extra.webp",
-    "assets/products/premium-silicone-watch-bands-available-in-18-colors-copy/extra/03_extra.webp",
-    "assets/products/premium-silicone-watch-bands-available-in-18-colors-copy/extra/04_extra.webp"
+    "assets/products/rugged-armor-protective-watch-case-with-sport-band/tactical-black/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Tactical Black",
       "hex": "#1C1D1F",
-      "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors-copy/tactical-black/01_packshot.webp",
+      "image": "assets/products/rugged-armor-protective-watch-case-with-sport-band/tactical-black/01_packshot.webp",
       "images": [
-        "assets/products/premium-silicone-watch-bands-available-in-18-colors-copy/tactical-black/01_packshot.webp"
-      ]
+        "assets/products/rugged-armor-protective-watch-case-with-sport-band/tactical-black/01_packshot.webp"
+      ],
+      "showcase": []
     }
   ],
   "models": [
@@ -194,5 +191,6 @@
   ],
   "features": [],
   "description_text": "Description: Give your smartwatch a bold, durable upgrade with our Rugged Armor Protective Case and Sport Band combo. Designed for ultimate protection, this case features a shock-resistant build with reinforced edges, ensuring your watch stays safe from bumps, scratches, and everyday wear. The transparent case highlights the watch’s design while adding a tough, industrial look. Paired with a high-quality silicone sport band, it offers superior comfort, flexibility, and a secure fit—perfect for workouts, outdoor adventures, or daily use. ⚡ Sleek. Strong. Built to last. Protect your smartwatch in style.",
-  "description_html": "<p>Description:<br>Give your smartwatch a bold, durable upgrade with our Rugged Armor Protective Case and Sport Band combo. Designed for ultimate protection, this case features a shock-resistant build with reinforced edges, ensuring your watch stays safe from bumps, scratches, and everyday wear.</p>\n<p>The transparent case highlights the watch’s design while adding a tough, industrial look. Paired with a high-quality silicone sport band, it offers superior comfort, flexibility, and a secure fit—perfect for workouts, outdoor adventures, or daily use.</p>\n<p>⚡ Sleek. Strong. Built to last. Protect your smartwatch in style.</p>"
+  "description_html": "<p>Description:<br>Give your smartwatch a bold, durable upgrade with our Rugged Armor Protective Case and Sport Band combo. Designed for ultimate protection, this case features a shock-resistant build with reinforced edges, ensuring your watch stays safe from bumps, scratches, and everyday wear.</p>\n<p>The transparent case highlights the watch’s design while adding a tough, industrial look. Paired with a high-quality silicone sport band, it offers superior comfort, flexibility, and a secure fit—perfect for workouts, outdoor adventures, or daily use.</p>\n<p>⚡ Sleek. Strong. Built to last. Protect your smartwatch in style.</p>",
+  "showcase": []
 }

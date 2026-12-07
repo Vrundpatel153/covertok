@@ -23,87 +23,19 @@
   "is_womens": false,
   "primary_image": "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-orange/01_packshot.webp",
   "images": [
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-orange/01_packshot.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-orange/02_lifestyle.png",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/hot-pink/01_packshot.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/hot-pink/02_lifestyle.png",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/lime-green/01_packshot.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/lime-green/02_lifestyle.png",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/aqua-blue/01_packshot.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/aqua-blue/02_lifestyle.png",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/classic-white/01_packshot.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/classic-white/02_lifestyle.png",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-pink/01_packshot.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-pink/02_lifestyle.png",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-pink/03_lifestyle.png",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/extra/01_extra.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/extra/02_extra.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/extra/03_extra.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/extra/04_extra.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/extra/05_extra.webp",
-    "assets/products/glow-sand-airpods-cases-playful-luminous-/extra/06_extra.webp"
+    "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Neon Orange",
       "hex": "#F97316",
-      "price": 699.0,
-      "image": "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-orange/01_packshot.webp",
+      "price": 699,
+      "image": "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp",
       "images": [
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-orange/01_packshot.webp",
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-orange/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Hot Pink",
-      "hex": "#DB2777",
-      "price": 699.0,
-      "image": "assets/products/glow-sand-airpods-cases-playful-luminous-/hot-pink/01_packshot.webp",
-      "images": [
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/hot-pink/01_packshot.webp",
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/hot-pink/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Lime Green",
-      "hex": "#84CC16",
-      "price": 699.0,
-      "image": "assets/products/glow-sand-airpods-cases-playful-luminous-/lime-green/01_packshot.webp",
-      "images": [
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/lime-green/01_packshot.webp",
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/lime-green/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Aqua Blue",
-      "hex": "#06B6D4",
-      "price": 699.0,
-      "image": "assets/products/glow-sand-airpods-cases-playful-luminous-/aqua-blue/01_packshot.webp",
-      "images": [
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/aqua-blue/01_packshot.webp",
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/aqua-blue/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Classic White",
-      "hex": "#F1F5F9",
-      "price": 699.0,
-      "image": "assets/products/glow-sand-airpods-cases-playful-luminous-/classic-white/01_packshot.webp",
-      "images": [
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/classic-white/01_packshot.webp",
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/classic-white/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Neon Pink",
-      "hex": "#F43F5E",
-      "price": 699.0,
-      "image": "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-pink/01_packshot.webp",
-      "images": [
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-pink/01_packshot.webp",
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-pink/02_lifestyle.png",
-        "assets/products/glow-sand-airpods-cases-playful-luminous-/neon-pink/03_lifestyle.png"
-      ]
+        "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp"
+      ],
+      "value": "#F97316",
+      "showcase": []
     }
   ],
   "models": [
@@ -981,5 +913,6 @@
   ],
   "features": [],
   "description_text": "Description: Light up your accessories with our Glow Sand AirPods Cases! These unique cases not only protect your AirPods but also double as a fun fidget toy. Each case is filled with flowing sand that you can play with, creating a soothing effect while keeping your hands busy. And when the lights go out—they glow in the dark, making your AirPods easy to spot and adding a cool, luminous vibe. Available in vibrant colors like Neon Red, Aqua Blue, Lime Green, Hot Pink, and Classic White, these cases bring protection, playfulness, and style all in one.",
-  "description_html": "<p>Description:<br>Light up your accessories with our Glow Sand AirPods Cases! These unique cases not only protect your AirPods but also double as a fun fidget toy. Each case is filled with flowing sand that you can play with, creating a soothing effect while keeping your hands busy. And when the lights go out—they glow in the dark, making your AirPods easy to spot and adding a cool, luminous vibe. Available in vibrant colors like Neon Red, Aqua Blue, Lime Green, Hot Pink, and Classic White, these cases bring protection, playfulness, and style all in one.</p>"
+  "description_html": "<p>Description:<br>Light up your accessories with our Glow Sand AirPods Cases! These unique cases not only protect your AirPods but also double as a fun fidget toy. Each case is filled with flowing sand that you can play with, creating a soothing effect while keeping your hands busy. And when the lights go out—they glow in the dark, making your AirPods easy to spot and adding a cool, luminous vibe. Available in vibrant colors like Neon Red, Aqua Blue, Lime Green, Hot Pink, and Classic White, these cases bring protection, playfulness, and style all in one.</p>",
+  "showcase": []
 }

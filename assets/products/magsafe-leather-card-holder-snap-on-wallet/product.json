@@ -24,52 +24,20 @@
   "tags": [],
   "primary_image": "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp",
   "images": [
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/02_lifestyle.png",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/01_packshot.webp",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/02_lifestyle.png",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/black/01_packshot.webp",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/black/02_lifestyle.png",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/01_extra.webp",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/02_extra.webp",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/03_extra.webp",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/04_extra.webp",
-    "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/05_extra.webp"
+    "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Orange",
       "hex": "#F97316",
-      "price": 999.0,
+      "price": 999,
       "image": "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp",
       "images": [
-        "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp",
-        "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/02_lifestyle.png"
+        "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp"
       ],
-      "value": "#F97316"
-    },
-    {
-      "name": "Dark Blue",
-      "hex": "#1E3A8A",
-      "price": 999.0,
-      "image": "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/01_packshot.webp",
-      "images": [
-        "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/01_packshot.webp",
-        "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/02_lifestyle.png"
-      ],
-      "value": "#1E3A8A"
-    },
-    {
-      "name": "Black",
-      "hex": "#18181B",
-      "price": 999.0,
-      "image": "assets/products/magsafe-leather-card-holder-snap-on-wallet/black/01_packshot.webp",
-      "images": [
-        "assets/products/magsafe-leather-card-holder-snap-on-wallet/black/01_packshot.webp",
-        "assets/products/magsafe-leather-card-holder-snap-on-wallet/black/02_lifestyle.png"
-      ],
-      "value": "#18181B"
+      "value": "#F97316",
+      "showcase": []
     }
   ],
   "models": [],
@@ -259,5 +227,6 @@
         "Black"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

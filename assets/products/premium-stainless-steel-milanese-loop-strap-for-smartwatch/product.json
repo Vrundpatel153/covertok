@@ -26,136 +26,20 @@
   ],
   "primary_image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp",
   "images": [
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/blue/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/blue/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/titanium/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/titanium/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black-red-stripe/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black-red-stripe/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/01_packshot.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/02_lifestyle.png",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/01_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/02_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/03_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/04_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/05_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/06_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/07_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/08_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/09_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/10_extra.webp",
-    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/11_extra.webp"
+    "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Silver",
       "hex": "#E4E4E7",
-      "price": 1099.0,
+      "price": 1099,
       "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp",
       "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/02_lifestyle.png"
+        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp"
       ],
-      "value": "#E4E4E7"
-    },
-    {
-      "name": "Black",
-      "hex": "#18181B",
-      "price": 1099.0,
-      "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/01_packshot.webp",
-      "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/02_lifestyle.png"
-      ],
-      "value": "#18181B"
-    },
-    {
-      "name": "Rose Gold",
-      "hex": "#FDA4AF",
-      "price": 1099.0,
-      "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/01_packshot.webp",
-      "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/02_lifestyle.png"
-      ],
-      "value": "#FDA4AF"
-    },
-    {
-      "name": "Blue",
-      "hex": "#2563EB",
-      "price": 1099.0,
-      "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/blue/01_packshot.webp",
-      "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/blue/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/blue/02_lifestyle.png"
-      ],
-      "value": "#2563EB"
-    },
-    {
-      "name": "Titanium",
-      "hex": "#D4D4D8",
-      "price": 1099.0,
-      "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/titanium/01_packshot.webp",
-      "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/titanium/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/titanium/02_lifestyle.png"
-      ],
-      "value": "#D4D4D8"
-    },
-    {
-      "name": "Natural",
-      "hex": "#E2E8F0",
-      "price": 1099.0,
-      "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/01_packshot.webp",
-      "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/02_lifestyle.png"
-      ],
-      "value": "#E2E8F0"
-    },
-    {
-      "name": "Stone",
-      "hex": "#A8A29E",
-      "price": 1099.0,
-      "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/01_packshot.webp",
-      "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/02_lifestyle.png"
-      ],
-      "value": "#A8A29E"
-    },
-    {
-      "name": "Black/Red Stripe",
-      "hex": "#18181B",
-      "price": 1099.0,
-      "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black-red-stripe/01_packshot.webp",
-      "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black-red-stripe/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black-red-stripe/02_lifestyle.png"
-      ],
-      "value": "#18181B"
-    },
-    {
-      "name": "Gold",
-      "hex": "#EAB308",
-      "price": 1099.0,
-      "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/01_packshot.webp",
-      "images": [
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/01_packshot.webp",
-        "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/02_lifestyle.png"
-      ],
-      "value": "#EAB308"
+      "value": "#E4E4E7",
+      "showcase": []
     }
   ],
   "models": [
@@ -834,5 +718,6 @@
         "42/44/45/49mm"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

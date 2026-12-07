@@ -24,22 +24,18 @@
   "is_womens": false,
   "primary_image": "assets/products/crystal-beaded-phone-charm-/crystal-glass/01_packshot.webp",
   "images": [
-    "assets/products/crystal-beaded-phone-charm-/crystal-glass/01_packshot.webp",
-    "assets/products/crystal-beaded-phone-charm-/extra/01_extra.webp",
-    "assets/products/crystal-beaded-phone-charm-/extra/02_extra.webp",
-    "assets/products/crystal-beaded-phone-charm-/extra/03_extra.webp",
-    "assets/products/crystal-beaded-phone-charm-/extra/04_extra.webp",
-    "assets/products/crystal-beaded-phone-charm-/extra/05_extra.webp",
-    "assets/products/crystal-beaded-phone-charm-/extra/06_extra.webp"
+    "assets/products/crystal-beaded-phone-charm/crystal-glass/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Crystal Glass",
       "hex": "#E0E7FF",
-      "image": "assets/products/crystal-beaded-phone-charm-/crystal-glass/01_packshot.webp",
+      "image": "assets/products/crystal-beaded-phone-charm/crystal-glass/01_packshot.webp",
       "images": [
-        "assets/products/crystal-beaded-phone-charm-/crystal-glass/01_packshot.webp"
-      ]
+        "assets/products/crystal-beaded-phone-charm/crystal-glass/01_packshot.webp"
+      ],
+      "value": "#E0E7FF",
+      "showcase": []
     }
   ],
   "models": [],
@@ -76,5 +72,6 @@
   ],
   "features": [],
   "description_text": "Description: Add a luxe edge to your phone with our Crystal Beaded Phone Charm Strap. Crafted with faceted smoky crystal beads that catch the light beautifully, this strap is both elegant and durable. The metallic ring clasp makes it easy to attach to your phone case, bag, or keys, offering both style and practicality. Perfect for elevating your everyday look with a chic, modern accessory that doubles as a secure hand strap.",
-  "description_html": "<p>Description:<br>Add a luxe edge to your phone with our Crystal Beaded Phone Charm Strap. Crafted with faceted smoky crystal beads that catch the light beautifully, this strap is both elegant and durable. The metallic ring clasp makes it easy to attach to your phone case, bag, or keys, offering both style and practicality. Perfect for elevating your everyday look with a chic, modern accessory that doubles as a secure hand strap.</p>"
+  "description_html": "<p>Description:<br>Add a luxe edge to your phone with our Crystal Beaded Phone Charm Strap. Crafted with faceted smoky crystal beads that catch the light beautifully, this strap is both elegant and durable. The metallic ring clasp makes it easy to attach to your phone case, bag, or keys, offering both style and practicality. Perfect for elevating your everyday look with a chic, modern accessory that doubles as a secure hand strap.</p>",
+  "showcase": []
 }

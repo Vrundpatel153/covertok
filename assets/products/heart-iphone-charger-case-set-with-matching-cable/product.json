@@ -23,81 +23,19 @@
   "is_womens": false,
   "primary_image": "assets/products/heart-iphone-charger-case-set-with-matching-cable-/yellow/01_packshot.webp",
   "images": [
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/yellow/01_packshot.webp",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/yellow/02_lifestyle.png",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/violet/01_packshot.webp",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/violet/02_lifestyle.png",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/black/01_packshot.webp",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/black/02_lifestyle.png",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/green/01_packshot.webp",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/green/02_lifestyle.png",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/blue/01_packshot.webp",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/blue/02_lifestyle.png",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/pink/01_packshot.webp",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/pink/02_lifestyle.png",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/extra/01_extra.webp",
-    "assets/products/heart-iphone-charger-case-set-with-matching-cable-/extra/02_extra.webp"
+    "assets/products/heart-iphone-charger-case-set-with-matching-cable/yellow/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Yellow",
       "hex": "#EAB308",
-      "price": 499.0,
-      "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable-/yellow/01_packshot.webp",
+      "price": 499,
+      "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable/yellow/01_packshot.webp",
       "images": [
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/yellow/01_packshot.webp",
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/yellow/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Violet",
-      "hex": "#7C3AED",
-      "price": 499.0,
-      "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable-/violet/01_packshot.webp",
-      "images": [
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/violet/01_packshot.webp",
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/violet/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Black",
-      "hex": "#18181B",
-      "price": 499.0,
-      "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable-/black/01_packshot.webp",
-      "images": [
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/black/01_packshot.webp",
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/black/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Green",
-      "hex": "#16A34A",
-      "price": 499.0,
-      "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable-/green/01_packshot.webp",
-      "images": [
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/green/01_packshot.webp",
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/green/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Blue",
-      "hex": "#2563EB",
-      "price": 499.0,
-      "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable-/blue/01_packshot.webp",
-      "images": [
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/blue/01_packshot.webp",
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/blue/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Pink",
-      "hex": "#EC4899",
-      "price": 499.0,
-      "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable-/pink/01_packshot.webp",
-      "images": [
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/pink/01_packshot.webp",
-        "assets/products/heart-iphone-charger-case-set-with-matching-cable-/pink/02_lifestyle.png"
-      ]
+        "assets/products/heart-iphone-charger-case-set-with-matching-cable/yellow/01_packshot.webp"
+      ],
+      "value": "#EAB308",
+      "showcase": []
     }
   ],
   "models": [],
@@ -312,5 +250,6 @@
   ],
   "features": [],
   "description_text": "Description: Make your charger as stylish as your phone with our Heart iPhone Charger Case Set. Each set includes a protective charger case and a matching braided cable, both designed with a cute 3D heart accent. Made from durable materials, these cases keep your adapter safe from scratches and wear while giving it a trendy, aesthetic look. The tangle-free braided cable ensures long-lasting use and completes the coordinated design.",
-  "description_html": "<p>Description:<br>Make your charger as stylish as your phone with our Heart iPhone Charger Case Set. Each set includes a protective charger case and a matching braided cable, both designed with a cute 3D heart accent. Made from durable materials, these cases keep your adapter safe from scratches and wear while giving it a trendy, aesthetic look. The tangle-free braided cable ensures long-lasting use and completes the coordinated design.</p>"
+  "description_html": "<p>Description:<br>Make your charger as stylish as your phone with our Heart iPhone Charger Case Set. Each set includes a protective charger case and a matching braided cable, both designed with a cute 3D heart accent. Made from durable materials, these cases keep your adapter safe from scratches and wear while giving it a trendy, aesthetic look. The tangle-free braided cable ensures long-lasting use and completes the coordinated design.</p>",
+  "showcase": []
 }

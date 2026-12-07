@@ -24,19 +24,18 @@
   "is_womens": false,
   "primary_image": "assets/products/bow-pearl-iphone-charger-case-set-/pearl-white/01_packshot.webp",
   "images": [
-    "assets/products/bow-pearl-iphone-charger-case-set-/pearl-white/01_packshot.webp",
-    "assets/products/bow-pearl-iphone-charger-case-set-/extra/01_extra.webp",
-    "assets/products/bow-pearl-iphone-charger-case-set-/extra/02_extra.webp",
-    "assets/products/bow-pearl-iphone-charger-case-set-/extra/03_extra.webp"
+    "assets/products/bow-pearl-iphone-charger-case-set/pearl-white/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Pearl White",
       "hex": "#FDF4FF",
-      "image": "assets/products/bow-pearl-iphone-charger-case-set-/pearl-white/01_packshot.webp",
+      "image": "assets/products/bow-pearl-iphone-charger-case-set/pearl-white/01_packshot.webp",
       "images": [
-        "assets/products/bow-pearl-iphone-charger-case-set-/pearl-white/01_packshot.webp"
-      ]
+        "assets/products/bow-pearl-iphone-charger-case-set/pearl-white/01_packshot.webp"
+      ],
+      "value": "#FDF4FF",
+      "showcase": []
     }
   ],
   "models": [],
@@ -73,5 +72,6 @@
   ],
   "features": [],
   "description_text": "Description: Elevate your charging style with our Bow Pearl iPhone Charger Case Set. Featuring a glittery white base with delicate mini bow designs and pearl accents, this charger case transforms your regular adapter into a fashionable accessory. The set includes a matching cable cover and a stylish scrunchie-inspired cord protector, combining elegance with functionality. Durable, protective, and absolutely aesthetic—perfect for keeping your charger safe while adding a luxe touch to your everyday essentials.",
-  "description_html": "<p>Description:<br>Elevate your charging style with our Bow Pearl iPhone Charger Case Set. Featuring a glittery white base with delicate mini bow designs and pearl accents, this charger case transforms your regular adapter into a fashionable accessory. The set includes a matching cable cover and a stylish scrunchie-inspired cord protector, combining elegance with functionality. Durable, protective, and absolutely aesthetic—perfect for keeping your charger safe while adding a luxe touch to your everyday essentials.</p>"
+  "description_html": "<p>Description:<br>Elevate your charging style with our Bow Pearl iPhone Charger Case Set. Featuring a glittery white base with delicate mini bow designs and pearl accents, this charger case transforms your regular adapter into a fashionable accessory. The set includes a matching cable cover and a stylish scrunchie-inspired cord protector, combining elegance with functionality. Durable, protective, and absolutely aesthetic—perfect for keeping your charger safe while adding a luxe touch to your everyday essentials.</p>",
+  "showcase": []
 }

@@ -24,13 +24,7 @@
   "tags": [],
   "primary_image": "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp",
   "images": [
-    "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp",
-    "assets/products/foldable-magnetic-vacuum-holder/extra/01_extra.webp",
-    "assets/products/foldable-magnetic-vacuum-holder/extra/02_extra.webp",
-    "assets/products/foldable-magnetic-vacuum-holder/extra/03_extra.webp",
-    "assets/products/foldable-magnetic-vacuum-holder/extra/04_extra.webp",
-    "assets/products/foldable-magnetic-vacuum-holder/extra/05_extra.webp",
-    "assets/products/foldable-magnetic-vacuum-holder/extra/06_extra.webp"
+    "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -41,7 +35,8 @@
       "images": [
         "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp"
       ],
-      "value": "#CBD5E1"
+      "value": "#CBD5E1",
+      "showcase": []
     }
   ],
   "models": [],
@@ -148,5 +143,6 @@
         "Default Title"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

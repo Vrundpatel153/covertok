@@ -23,15 +23,7 @@
   "tags": [],
   "primary_image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp",
   "images": [
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/01_packshot.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/cloud-grey-blue/01_packshot.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/black-grey/01_packshot.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/starlight-pink/01_packshot.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/09_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/10_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/11_extra.webp",
-    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/12_extra.webp"
+    "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -40,74 +32,10 @@
       "value": "#FF5500",
       "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp",
       "images": [
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/02_lifestyle.png",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/09_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/10_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/11_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/12_extra.webp"
+        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp"
       ],
-      "hex": "#FF5500"
-    },
-    {
-      "name": "Blue+Midnight Black",
-      "value": "#1E3A8A",
-      "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/01_packshot.webp",
-      "images": [
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/01_packshot.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/02_lifestyle.jpg",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/01_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/02_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/03_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/09_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/10_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/11_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/12_extra.webp"
-      ],
-      "hex": "#1E3A8A"
-    },
-    {
-      "name": "Cloud Grey+Blue",
-      "value": "#6B7280",
-      "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/cloud-grey-blue/01_packshot.webp",
-      "images": [
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/cloud-grey-blue/01_packshot.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/cloud-grey-blue/02_lifestyle.jpg",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/08_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/09_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/10_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/11_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/12_extra.webp"
-      ],
-      "hex": "#6B7280"
-    },
-    {
-      "name": "Black+Grey",
-      "value": "#1F2937",
-      "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/black-grey/01_packshot.webp",
-      "images": [
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/black-grey/01_packshot.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/black-grey/02_lifestyle.jpg",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/09_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/10_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/11_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/12_extra.webp"
-      ],
-      "hex": "#1F2937"
-    },
-    {
-      "name": "Starlight+Pink",
-      "value": "#F472B6",
-      "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/starlight-pink/01_packshot.webp",
-      "images": [
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/starlight-pink/01_packshot.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/starlight-pink/02_lifestyle.png",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/09_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/10_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/11_extra.webp",
-        "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/12_extra.webp"
-      ],
-      "hex": "#F472B6"
+      "hex": "#FF5500",
+      "showcase": []
     }
   ],
   "models": [
@@ -283,5 +211,6 @@
     "magnetic-loop-smartwatch-bands-dual-color-edition-copy-1",
     "magnetic-loop-smartwatch-bands-dual-color-edition-copy-2",
     "magnetic-loop-smartwatch-bands-dual-color-edition-copy-copy"
-  ]
+  ],
+  "showcase": []
 }

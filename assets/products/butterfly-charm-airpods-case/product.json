@@ -24,38 +24,20 @@
   "tags": [],
   "primary_image": "assets/products/pearl-charm-bow-airpods-cases--copy/pink/01_packshot.webp",
   "images": [
-    "assets/products/pearl-charm-bow-airpods-cases--copy/pink/01_packshot.webp",
-    "assets/products/pearl-charm-bow-airpods-cases--copy/pink/02_lifestyle.png",
-    "assets/products/pearl-charm-bow-airpods-cases--copy/blue/01_packshot.webp",
-    "assets/products/pearl-charm-bow-airpods-cases--copy/blue/02_lifestyle.png",
-    "assets/products/pearl-charm-bow-airpods-cases--copy/extra/01_extra.webp",
-    "assets/products/pearl-charm-bow-airpods-cases--copy/extra/02_extra.webp",
-    "assets/products/pearl-charm-bow-airpods-cases--copy/extra/03_extra.webp",
-    "assets/products/pearl-charm-bow-airpods-cases--copy/extra/04_extra.webp"
+    "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Pink",
       "hex": "#EC4899",
-      "price": 549.0,
-      "image": "assets/products/pearl-charm-bow-airpods-cases--copy/pink/01_packshot.webp",
+      "price": 549,
+      "image": "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp",
       "images": [
-        "assets/products/pearl-charm-bow-airpods-cases--copy/pink/01_packshot.webp",
-        "assets/products/pearl-charm-bow-airpods-cases--copy/pink/02_lifestyle.png"
+        "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp"
       ],
-      "value": "#EC4899"
-    },
-    {
-      "name": "Blue",
-      "hex": "#2563EB",
-      "price": 549.0,
-      "image": "assets/products/pearl-charm-bow-airpods-cases--copy/blue/01_packshot.webp",
-      "images": [
-        "assets/products/pearl-charm-bow-airpods-cases--copy/blue/01_packshot.webp",
-        "assets/products/pearl-charm-bow-airpods-cases--copy/blue/02_lifestyle.png"
-      ],
-      "value": "#2563EB"
+      "value": "#EC4899",
+      "showcase": []
     }
   ],
   "models": [
@@ -524,5 +506,6 @@
   ],
   "alias_handles": [
     "pearl-charm-bow-airpods-cases-🎀✨-copy"
-  ]
+  ],
+  "showcase": []
 }

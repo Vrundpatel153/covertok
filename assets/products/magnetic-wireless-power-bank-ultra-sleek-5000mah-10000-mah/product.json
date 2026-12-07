@@ -24,51 +24,20 @@
   "tags": [],
   "primary_image": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp",
   "images": [
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/02_lifestyle.png",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/01_packshot.webp",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/02_lifestyle.png",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/01_packshot.webp",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/02_lifestyle.png",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/extra/01_extra.webp",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/extra/02_extra.webp",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/extra/03_extra.webp",
-    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/extra/04_extra.webp"
+    "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Black",
       "hex": "#18181B",
-      "price": 2099.0,
+      "price": 2099,
       "image": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp",
       "images": [
-        "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp",
-        "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/02_lifestyle.png"
+        "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp"
       ],
-      "value": "#18181B"
-    },
-    {
-      "name": "Rose Gold",
-      "hex": "#FDA4AF",
-      "price": 2099.0,
-      "image": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/01_packshot.webp",
-      "images": [
-        "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/01_packshot.webp",
-        "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/02_lifestyle.png"
-      ],
-      "value": "#FDA4AF"
-    },
-    {
-      "name": "Grey",
-      "hex": "#6B7280",
-      "price": 2099.0,
-      "image": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/01_packshot.webp",
-      "images": [
-        "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/01_packshot.webp",
-        "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/02_lifestyle.png"
-      ],
-      "value": "#6B7280"
+      "value": "#18181B",
+      "showcase": []
     }
   ],
   "models": [
@@ -330,5 +299,6 @@
         "Grey"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

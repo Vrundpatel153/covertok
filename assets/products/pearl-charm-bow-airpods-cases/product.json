@@ -24,35 +24,19 @@
   "is_womens": false,
   "primary_image": "assets/products/pearl-charm-bow-airpods-cases-/sweet-pink/01_packshot.webp",
   "images": [
-    "assets/products/pearl-charm-bow-airpods-cases-/sweet-pink/01_packshot.webp",
-    "assets/products/pearl-charm-bow-airpods-cases-/sweet-pink/02_lifestyle.png",
-    "assets/products/pearl-charm-bow-airpods-cases-/classic-white/01_packshot.webp",
-    "assets/products/pearl-charm-bow-airpods-cases-/classic-white/02_lifestyle.png",
-    "assets/products/pearl-charm-bow-airpods-cases-/extra/01_extra.webp",
-    "assets/products/pearl-charm-bow-airpods-cases-/extra/02_extra.webp",
-    "assets/products/pearl-charm-bow-airpods-cases-/extra/03_extra.webp",
-    "assets/products/pearl-charm-bow-airpods-cases-/extra/04_extra.webp"
+    "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Sweet Pink",
       "hex": "#FBCFE8",
-      "price": 549.0,
-      "image": "assets/products/pearl-charm-bow-airpods-cases-/sweet-pink/01_packshot.webp",
+      "price": 549,
+      "image": "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp",
       "images": [
-        "assets/products/pearl-charm-bow-airpods-cases-/sweet-pink/01_packshot.webp",
-        "assets/products/pearl-charm-bow-airpods-cases-/sweet-pink/02_lifestyle.png"
-      ]
-    },
-    {
-      "name": "Classic White",
-      "hex": "#F1F5F9",
-      "price": 549.0,
-      "image": "assets/products/pearl-charm-bow-airpods-cases-/classic-white/01_packshot.webp",
-      "images": [
-        "assets/products/pearl-charm-bow-airpods-cases-/classic-white/01_packshot.webp",
-        "assets/products/pearl-charm-bow-airpods-cases-/classic-white/02_lifestyle.png"
-      ]
+        "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp"
+      ],
+      "value": "#FBCFE8",
+      "showcase": []
     }
   ],
   "models": [
@@ -448,5 +432,6 @@
   ],
   "features": [],
   "description_text": "Description: Dress up your AirPods in style with our Pearl Charm Bow Cases. Featuring an adorable 3D bow design with delicate pearl details, these cases add a touch of elegance while keeping your AirPods safe from scratches and dust. Each case comes with a matching pearl bracelet charm, making it both fashionable and functional—perfect for carrying or attaching to your bag. Available in sweet pink and classic white, they’re the ultimate mix of cute and classy for your everyday look.",
-  "description_html": "<p>Description:<br>Dress up your AirPods in style with our Pearl Charm Bow Cases. Featuring an adorable 3D bow design with delicate pearl details, these cases add a touch of elegance while keeping your AirPods safe from scratches and dust. Each case comes with a matching pearl bracelet charm, making it both fashionable and functional—perfect for carrying or attaching to your bag. Available in sweet pink and classic white, they’re the ultimate mix of cute and classy for your everyday look.</p>"
+  "description_html": "<p>Description:<br>Dress up your AirPods in style with our Pearl Charm Bow Cases. Featuring an adorable 3D bow design with delicate pearl details, these cases add a touch of elegance while keeping your AirPods safe from scratches and dust. Each case comes with a matching pearl bracelet charm, making it both fashionable and functional—perfect for carrying or attaching to your bag. Available in sweet pink and classic white, they’re the ultimate mix of cute and classy for your everyday look.</p>",
+  "showcase": []
 }

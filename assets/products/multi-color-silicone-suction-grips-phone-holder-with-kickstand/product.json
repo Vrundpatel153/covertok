@@ -24,117 +24,20 @@
   "tags": [],
   "primary_image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp",
   "images": [
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/02_lifestyle.png",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/beige/01_packshot.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/beige/02_lifestyle.png",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/pink/01_packshot.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/pink/02_lifestyle.png",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/mint-green/01_packshot.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/mint-green/02_lifestyle.jpg",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/blue/01_packshot.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/blue/02_lifestyle.png",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/peach/01_packshot.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/peach/02_lifestyle.png",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/01_packshot.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/02_lifestyle.png",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/lavender/01_packshot.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/lavender/02_lifestyle.png",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/01_extra.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/02_extra.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/03_extra.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/04_extra.webp",
-    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/05_extra.webp"
+    "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Black",
       "hex": "#18181B",
-      "price": 299.0,
+      "price": 299,
       "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp",
       "images": [
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp",
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/02_lifestyle.png"
+        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp"
       ],
-      "value": "#18181B"
-    },
-    {
-      "name": "Beige",
-      "hex": "#F5F5DC",
-      "price": 299.0,
-      "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/beige/01_packshot.webp",
-      "images": [
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/beige/01_packshot.webp",
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/beige/02_lifestyle.png"
-      ],
-      "value": "#F5F5DC"
-    },
-    {
-      "name": "Pink",
-      "hex": "#EC4899",
-      "price": 299.0,
-      "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/pink/01_packshot.webp",
-      "images": [
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/pink/01_packshot.webp",
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/pink/02_lifestyle.png"
-      ],
-      "value": "#EC4899"
-    },
-    {
-      "name": "Mint Green",
-      "hex": "#4ADE80",
-      "price": 299.0,
-      "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/mint-green/01_packshot.webp",
-      "images": [
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/mint-green/01_packshot.webp",
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/mint-green/02_lifestyle.jpg"
-      ],
-      "value": "#4ADE80"
-    },
-    {
-      "name": "Blue",
-      "hex": "#2563EB",
-      "price": 299.0,
-      "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/blue/01_packshot.webp",
-      "images": [
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/blue/01_packshot.webp",
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/blue/02_lifestyle.png"
-      ],
-      "value": "#2563EB"
-    },
-    {
-      "name": "Peach",
-      "hex": "#FDBA74",
-      "price": 299.0,
-      "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/peach/01_packshot.webp",
-      "images": [
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/peach/01_packshot.webp",
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/peach/02_lifestyle.png"
-      ],
-      "value": "#FDBA74"
-    },
-    {
-      "name": "Brown",
-      "hex": "#854D0E",
-      "price": 299.0,
-      "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/01_packshot.webp",
-      "images": [
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/01_packshot.webp",
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/02_lifestyle.png"
-      ],
-      "value": "#854D0E"
-    },
-    {
-      "name": "Lavender",
-      "hex": "#DDD6FE",
-      "price": 299.0,
-      "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/lavender/01_packshot.webp",
-      "images": [
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/lavender/01_packshot.webp",
-        "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/lavender/02_lifestyle.png"
-      ],
-      "value": "#DDD6FE"
+      "value": "#18181B",
+      "showcase": []
     }
   ],
   "models": [],
@@ -527,5 +430,6 @@
         "Lavender"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

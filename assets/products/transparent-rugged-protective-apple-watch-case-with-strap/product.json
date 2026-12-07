@@ -22,20 +22,17 @@
   "is_womens": false,
   "primary_image": "assets/products/rugged-armor-protective-watch-case-with-sport-band-copy/clear-titanium/01_packshot.webp",
   "images": [
-    "assets/products/rugged-armor-protective-watch-case-with-sport-band-copy/clear-titanium/01_packshot.webp",
-    "assets/products/rugged-armor-protective-watch-case-with-sport-band-copy/extra/01_extra.webp",
-    "assets/products/rugged-armor-protective-watch-case-with-sport-band-copy/extra/02_extra.webp",
-    "assets/products/rugged-armor-protective-watch-case-with-sport-band-copy/extra/03_extra.webp",
-    "assets/products/rugged-armor-protective-watch-case-with-sport-band-copy/extra/04_extra.webp"
+    "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/clear-titanium/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Clear Titanium",
       "hex": "#94A3B8",
-      "image": "assets/products/rugged-armor-protective-watch-case-with-sport-band-copy/clear-titanium/01_packshot.webp",
+      "image": "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/clear-titanium/01_packshot.webp",
       "images": [
-        "assets/products/rugged-armor-protective-watch-case-with-sport-band-copy/clear-titanium/01_packshot.webp"
-      ]
+        "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/clear-titanium/01_packshot.webp"
+      ],
+      "showcase": []
     }
   ],
   "models": [
@@ -194,5 +191,6 @@
   ],
   "features": [],
   "description_text": "Description: Elevate your Apple Watch with this transparent rugged case and strap combo, designed for ultimate protection without compromising style. Crafted from durable, impact-resistant material, it shields your watch from scratches, shocks, and daily wear while maintaining a sleek, modern look. The crystal-clear design highlights your Apple Watch’s original beauty, while the secure fit and precise cutouts ensure easy access to buttons, crown, and sensors. Perfect for everyday use, workouts, and outdoor adventures, this case delivers 360° protection and premium comfort. ✅ Shockproof & Scratch-resistant ✅ Transparent modern design ✅ Easy installation with screw-secured frame ✅ Compatible with multiple Apple Watch sizes",
-  "description_html": "<p>Description:<br>Elevate your Apple Watch with this transparent rugged case and strap combo, designed for ultimate protection without compromising style. Crafted from durable, impact-resistant material, it shields your watch from scratches, shocks, and daily wear while maintaining a sleek, modern look. The crystal-clear design highlights your Apple Watch’s original beauty, while the secure fit and precise cutouts ensure easy access to buttons, crown, and sensors. Perfect for everyday use, workouts, and outdoor adventures, this case delivers 360° protection and premium comfort.</p>\n<p>✅ Shockproof &amp; Scratch-resistant<br>✅ Transparent modern design<br>✅ Easy installation with screw-secured frame<br>✅ Compatible with multiple Apple Watch sizes</p>"
+  "description_html": "<p>Description:<br>Elevate your Apple Watch with this transparent rugged case and strap combo, designed for ultimate protection without compromising style. Crafted from durable, impact-resistant material, it shields your watch from scratches, shocks, and daily wear while maintaining a sleek, modern look. The crystal-clear design highlights your Apple Watch’s original beauty, while the secure fit and precise cutouts ensure easy access to buttons, crown, and sensors. Perfect for everyday use, workouts, and outdoor adventures, this case delivers 360° protection and premium comfort.</p>\n<p>✅ Shockproof &amp; Scratch-resistant<br>✅ Transparent modern design<br>✅ Easy installation with screw-secured frame<br>✅ Compatible with multiple Apple Watch sizes</p>",
+  "showcase": []
 }

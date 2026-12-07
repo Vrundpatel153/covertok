@@ -23,99 +23,20 @@
   "tags": [],
   "primary_image": "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp",
   "images": [
-    "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/blue/02_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/blue/03_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/orange/01_packshot.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/orange/02_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/orange/03_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/pink/01_packshot.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/pink/02_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/pink/03_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/black/01_packshot.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/black/02_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/black/03_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/brown/01_packshot.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/brown/02_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/brown/03_lifestyle.jpg",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/01_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/02_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/03_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/04_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/05_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/06_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/07_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/08_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/09_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/10_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/11_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/12_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/13_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/14_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/15_extra.webp",
-    "assets/products/ribbed-knit-phone-sling-pouch/extra/16_extra.webp"
+    "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Blue",
       "hex": "#2563EB",
-      "price": 999.0,
+      "price": 999,
       "image": "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp",
       "images": [
-        "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp",
-        "assets/products/ribbed-knit-phone-sling-pouch/blue/02_lifestyle.jpg",
-        "assets/products/ribbed-knit-phone-sling-pouch/blue/03_lifestyle.jpg"
+        "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp"
       ],
-      "value": "#2563EB"
-    },
-    {
-      "name": "Orange",
-      "hex": "#F97316",
-      "price": 999.0,
-      "image": "assets/products/ribbed-knit-phone-sling-pouch/orange/01_packshot.webp",
-      "images": [
-        "assets/products/ribbed-knit-phone-sling-pouch/orange/01_packshot.webp",
-        "assets/products/ribbed-knit-phone-sling-pouch/orange/02_lifestyle.jpg",
-        "assets/products/ribbed-knit-phone-sling-pouch/orange/03_lifestyle.jpg"
-      ],
-      "value": "#F97316"
-    },
-    {
-      "name": "Pink",
-      "hex": "#EC4899",
-      "price": 999.0,
-      "image": "assets/products/ribbed-knit-phone-sling-pouch/pink/01_packshot.webp",
-      "images": [
-        "assets/products/ribbed-knit-phone-sling-pouch/pink/01_packshot.webp",
-        "assets/products/ribbed-knit-phone-sling-pouch/pink/02_lifestyle.jpg",
-        "assets/products/ribbed-knit-phone-sling-pouch/pink/03_lifestyle.jpg"
-      ],
-      "value": "#EC4899"
-    },
-    {
-      "name": "Black",
-      "hex": "#18181B",
-      "price": 999.0,
-      "image": "assets/products/ribbed-knit-phone-sling-pouch/black/01_packshot.webp",
-      "images": [
-        "assets/products/ribbed-knit-phone-sling-pouch/black/01_packshot.webp",
-        "assets/products/ribbed-knit-phone-sling-pouch/black/02_lifestyle.jpg",
-        "assets/products/ribbed-knit-phone-sling-pouch/black/03_lifestyle.jpg"
-      ],
-      "value": "#18181B"
-    },
-    {
-      "name": "Brown",
-      "hex": "#854D0E",
-      "price": 999.0,
-      "image": "assets/products/ribbed-knit-phone-sling-pouch/brown/01_packshot.webp",
-      "images": [
-        "assets/products/ribbed-knit-phone-sling-pouch/brown/01_packshot.webp",
-        "assets/products/ribbed-knit-phone-sling-pouch/brown/02_lifestyle.jpg",
-        "assets/products/ribbed-knit-phone-sling-pouch/brown/03_lifestyle.jpg"
-      ],
-      "value": "#854D0E"
+      "value": "#2563EB",
+      "showcase": []
     }
   ],
   "models": [
@@ -538,5 +459,6 @@
         "Long ( sling pouch)"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

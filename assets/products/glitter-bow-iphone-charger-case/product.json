@@ -23,19 +23,18 @@
   "is_womens": false,
   "primary_image": "assets/products/glitter-bow-iphone-charger-case-/rose-gold/01_packshot.webp",
   "images": [
-    "assets/products/glitter-bow-iphone-charger-case-/rose-gold/01_packshot.webp",
-    "assets/products/glitter-bow-iphone-charger-case-/extra/01_extra.webp",
-    "assets/products/glitter-bow-iphone-charger-case-/extra/02_extra.webp",
-    "assets/products/glitter-bow-iphone-charger-case-/extra/03_extra.webp"
+    "assets/products/glitter-bow-iphone-charger-case/rose-gold/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Rose Gold",
       "hex": "#FDA4AF",
-      "image": "assets/products/glitter-bow-iphone-charger-case-/rose-gold/01_packshot.webp",
+      "image": "assets/products/glitter-bow-iphone-charger-case/rose-gold/01_packshot.webp",
       "images": [
-        "assets/products/glitter-bow-iphone-charger-case-/rose-gold/01_packshot.webp"
-      ]
+        "assets/products/glitter-bow-iphone-charger-case/rose-gold/01_packshot.webp"
+      ],
+      "value": "#FDA4AF",
+      "showcase": []
     }
   ],
   "models": [],
@@ -72,5 +71,6 @@
   ],
   "features": [],
   "description_text": "Description: Give your charger a glamorous upgrade with our Glitter Bow iPhone Charger Case. Designed with sparkling glitter, elegant pearls, and mini black bow accents, this case turns your regular adapter into a stylish accessory. The durable protective shell keeps your charger safe from scratches, dust, and wear, while the coiled black cable adds extra durability and a sleek touch. Perfect for those who love mixing fashion with function—charging has never looked this pretty!",
-  "description_html": "<p>Description:<br>Give your charger a glamorous upgrade with our Glitter Bow iPhone Charger Case. Designed with sparkling glitter, elegant pearls, and mini black bow accents, this case turns your regular adapter into a stylish accessory. The durable protective shell keeps your charger safe from scratches, dust, and wear, while the coiled black cable adds extra durability and a sleek touch. Perfect for those who love mixing fashion with function—charging has never looked this pretty!</p>"
+  "description_html": "<p>Description:<br>Give your charger a glamorous upgrade with our Glitter Bow iPhone Charger Case. Designed with sparkling glitter, elegant pearls, and mini black bow accents, this case turns your regular adapter into a stylish accessory. The durable protective shell keeps your charger safe from scratches, dust, and wear, while the coiled black cable adds extra durability and a sleek touch. Perfect for those who love mixing fashion with function—charging has never looked this pretty!</p>",
+  "showcase": []
 }

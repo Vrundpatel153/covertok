@@ -22,30 +22,18 @@
   "is_womens": false,
   "primary_image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/black/01_packshot.webp",
   "images": [
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/black/01_packshot.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/black/02_lifestyle.jpg",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/01_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/02_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/03_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/04_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/05_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/06_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/07_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/08_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/09_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/10_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/extra/11_extra.webp"
+    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp"
   ],
   "colors": [
     {
       "name": "Black",
       "hex": "#18181B",
-      "price": 1299.0,
-      "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/black/01_packshot.webp",
+      "price": 1299,
+      "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp",
       "images": [
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/black/01_packshot.webp",
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-copy/black/02_lifestyle.jpg"
-      ]
+        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp"
+      ],
+      "showcase": []
     }
   ],
   "models": [
@@ -141,5 +129,6 @@
   ],
   "features": [],
   "description_text": "Description: Elevate your Apple Watch with our stylish Magnetic Leather Loop Straps, designed for a perfect blend of comfort and elegance. Crafted from high-quality leather with a soft lining, these bands feature a secure magnetic closure that ensures a snug fit all day long. Available in multiple vibrant and classic colors to match your personality and style. ✅ Compatible with Apple Watch sizes 40mm/41mm/42mm/44mm/45mm/49mm ✅ Strong magnetic clasp for secure fit ✅ Durable, flexible, and comfortable for everyday wear ✅ Perfect for casual, office, or formal occasions",
-  "description_html": "<p>Description:<br>Elevate your Apple Watch with our stylish Magnetic Leather Loop Straps, designed for a perfect blend of comfort and elegance. Crafted from high-quality leather with a soft lining, these bands feature a secure magnetic closure that ensures a snug fit all day long. Available in multiple vibrant and classic colors to match your personality and style.</p>\n<p>✅ Compatible with Apple Watch sizes 40mm/41mm/42mm/44mm/45mm/49mm<br>✅ Strong magnetic clasp for secure fit<br>✅ Durable, flexible, and comfortable for everyday wear<br>✅ Perfect for casual, office, or formal occasions</p>"
+  "description_html": "<p>Description:<br>Elevate your Apple Watch with our stylish Magnetic Leather Loop Straps, designed for a perfect blend of comfort and elegance. Crafted from high-quality leather with a soft lining, these bands feature a secure magnetic closure that ensures a snug fit all day long. Available in multiple vibrant and classic colors to match your personality and style.</p>\n<p>✅ Compatible with Apple Watch sizes 40mm/41mm/42mm/44mm/45mm/49mm<br>✅ Strong magnetic clasp for secure fit<br>✅ Durable, flexible, and comfortable for everyday wear<br>✅ Perfect for casual, office, or formal occasions</p>",
+  "showcase": []
 }

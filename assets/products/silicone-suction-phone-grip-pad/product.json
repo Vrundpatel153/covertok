@@ -27,52 +27,20 @@
   ],
   "primary_image": "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp",
   "images": [
-    "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp",
-    "assets/products/silicone-suction-phone-grip-pad/orange/02_lifestyle.png",
-    "assets/products/silicone-suction-phone-grip-pad/violet/01_packshot.webp",
-    "assets/products/silicone-suction-phone-grip-pad/violet/02_lifestyle.png",
-    "assets/products/silicone-suction-phone-grip-pad/black/01_packshot.webp",
-    "assets/products/silicone-suction-phone-grip-pad/black/02_lifestyle.png",
-    "assets/products/silicone-suction-phone-grip-pad/extra/01_extra.webp",
-    "assets/products/silicone-suction-phone-grip-pad/extra/02_extra.webp",
-    "assets/products/silicone-suction-phone-grip-pad/extra/03_extra.webp",
-    "assets/products/silicone-suction-phone-grip-pad/extra/04_extra.webp",
-    "assets/products/silicone-suction-phone-grip-pad/extra/05_extra.webp"
+    "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Orange",
       "hex": "#F97316",
-      "price": 149.0,
+      "price": 149,
       "image": "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp",
       "images": [
-        "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp",
-        "assets/products/silicone-suction-phone-grip-pad/orange/02_lifestyle.png"
+        "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp"
       ],
-      "value": "#F97316"
-    },
-    {
-      "name": "Violet",
-      "hex": "#7C3AED",
-      "price": 149.0,
-      "image": "assets/products/silicone-suction-phone-grip-pad/violet/01_packshot.webp",
-      "images": [
-        "assets/products/silicone-suction-phone-grip-pad/violet/01_packshot.webp",
-        "assets/products/silicone-suction-phone-grip-pad/violet/02_lifestyle.png"
-      ],
-      "value": "#7C3AED"
-    },
-    {
-      "name": "Black",
-      "hex": "#18181B",
-      "price": 149.0,
-      "image": "assets/products/silicone-suction-phone-grip-pad/black/01_packshot.webp",
-      "images": [
-        "assets/products/silicone-suction-phone-grip-pad/black/01_packshot.webp",
-        "assets/products/silicone-suction-phone-grip-pad/black/02_lifestyle.png"
-      ],
-      "value": "#18181B"
+      "value": "#F97316",
+      "showcase": []
     }
   ],
   "models": [],
@@ -258,5 +226,6 @@
         "Black"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

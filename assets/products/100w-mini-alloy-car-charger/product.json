@@ -25,8 +25,7 @@
   "tags": [],
   "primary_image": "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp",
   "images": [
-    "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp",
-    "assets/products/100w-mini-alloy-car-charger/extra/01_extra.webp"
+    "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -37,7 +36,8 @@
       "images": [
         "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp"
       ],
-      "value": "#111827"
+      "value": "#111827",
+      "showcase": []
     }
   ],
   "models": [],
@@ -144,5 +144,6 @@
         "Default Title"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

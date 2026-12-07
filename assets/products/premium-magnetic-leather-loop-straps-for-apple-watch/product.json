@@ -22,24 +22,7 @@
   "tags": [],
   "primary_image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp",
   "images": [
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/grey-black/01_packshot.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/black/01_packshot.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/starlight-grey/01_packshot.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/orange-grey/01_packshot.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/light-blue/01_packshot.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/01_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/02_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/03_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/04_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/05_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/06_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/07_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/08_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/09_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/10_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/11_extra.webp",
-    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/12_extra.webp"
+    "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
@@ -48,60 +31,10 @@
       "value": "#E6A838",
       "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp",
       "images": [
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp",
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/02_lifestyle.jpg"
+        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp"
       ],
-      "hex": "#E6A838"
-    },
-    {
-      "name": "Grey+Black",
-      "value": "#4A4A4A",
-      "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/grey-black/01_packshot.webp",
-      "images": [
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/grey-black/01_packshot.webp",
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/grey-black/02_lifestyle.jpg"
-      ],
-      "hex": "#4A4A4A"
-    },
-    {
-      "name": "Black",
-      "value": "#1C1C1E",
-      "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/black/01_packshot.webp",
-      "images": [
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/black/01_packshot.webp",
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/black/02_lifestyle.jpg"
-      ],
-      "hex": "#1C1C1E"
-    },
-    {
-      "name": "Starlight+Grey",
-      "value": "#D6D0C4",
-      "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/starlight-grey/01_packshot.webp",
-      "images": [
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/starlight-grey/01_packshot.webp",
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/starlight-grey/02_lifestyle.jpg"
-      ],
-      "hex": "#D6D0C4"
-    },
-    {
-      "name": "Orange+Grey",
-      "value": "#FF5500",
-      "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/orange-grey/01_packshot.webp",
-      "images": [
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/orange-grey/01_packshot.webp",
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/orange-grey/02_lifestyle.jpg"
-      ],
-      "hex": "#FF5500"
-    },
-    {
-      "name": "Light Blue",
-      "value": "#7FAFC4",
-      "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/light-blue/01_packshot.webp",
-      "images": [
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/light-blue/01_packshot.webp",
-        "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/light-blue/02_lifestyle.jpg"
-      ],
-      "hex": "#7FAFC4"
+      "hex": "#E6A838",
+      "showcase": []
     }
   ],
   "models": [
@@ -278,5 +211,6 @@
     "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-1",
     "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-2",
     "premium-magnetic-leather-loop-straps-for-apple-watch-copy-copy-3"
-  ]
+  ],
+  "showcase": []
 }

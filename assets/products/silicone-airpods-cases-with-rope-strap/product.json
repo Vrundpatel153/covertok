@@ -22,89 +22,20 @@
   "tags": [],
   "primary_image": "assets/products/title-butterfly-charm-airpods-case--copy/mocha-brown/01_packshot.webp",
   "images": [
-    "assets/products/title-butterfly-charm-airpods-case--copy/mocha-brown/01_packshot.webp",
-    "assets/products/title-butterfly-charm-airpods-case--copy/mocha-brown/02_lifestyle.png",
-    "assets/products/title-butterfly-charm-airpods-case--copy/caramel-tan/01_packshot.webp",
-    "assets/products/title-butterfly-charm-airpods-case--copy/caramel-tan/02_lifestyle.png",
-    "assets/products/title-butterfly-charm-airpods-case--copy/blush-pink/01_packshot.webp",
-    "assets/products/title-butterfly-charm-airpods-case--copy/blush-pink/02_lifestyle.png",
-    "assets/products/title-butterfly-charm-airpods-case--copy/sunshine-yellow/01_packshot.webp",
-    "assets/products/title-butterfly-charm-airpods-case--copy/sunshine-yellow/02_lifestyle.png",
-    "assets/products/title-butterfly-charm-airpods-case--copy/aqua-teal/01_packshot.webp",
-    "assets/products/title-butterfly-charm-airpods-case--copy/aqua-teal/02_lifestyle.png",
-    "assets/products/title-butterfly-charm-airpods-case--copy/candy-pink/01_packshot.webp",
-    "assets/products/title-butterfly-charm-airpods-case--copy/candy-pink/02_lifestyle.png",
-    "assets/products/title-butterfly-charm-airpods-case--copy/extra/01_extra.webp",
-    "assets/products/title-butterfly-charm-airpods-case--copy/extra/02_extra.webp",
-    "assets/products/title-butterfly-charm-airpods-case--copy/extra/03_extra.webp"
+    "assets/products/silicone-airpods-cases-with-rope-strap/mocha-brown/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Mocha Brown",
       "hex": "#78350F",
-      "price": 599.0,
-      "image": "assets/products/title-butterfly-charm-airpods-case--copy/mocha-brown/01_packshot.webp",
+      "price": 599,
+      "image": "assets/products/silicone-airpods-cases-with-rope-strap/mocha-brown/01_packshot.webp",
       "images": [
-        "assets/products/title-butterfly-charm-airpods-case--copy/mocha-brown/01_packshot.webp",
-        "assets/products/title-butterfly-charm-airpods-case--copy/mocha-brown/02_lifestyle.png"
+        "assets/products/silicone-airpods-cases-with-rope-strap/mocha-brown/01_packshot.webp"
       ],
-      "value": "#78350F"
-    },
-    {
-      "name": "Caramel Tan",
-      "hex": "#92400E",
-      "price": 599.0,
-      "image": "assets/products/title-butterfly-charm-airpods-case--copy/caramel-tan/01_packshot.webp",
-      "images": [
-        "assets/products/title-butterfly-charm-airpods-case--copy/caramel-tan/01_packshot.webp",
-        "assets/products/title-butterfly-charm-airpods-case--copy/caramel-tan/02_lifestyle.png"
-      ],
-      "value": "#92400E"
-    },
-    {
-      "name": "Blush Pink",
-      "hex": "#F472B6",
-      "price": 599.0,
-      "image": "assets/products/title-butterfly-charm-airpods-case--copy/blush-pink/01_packshot.webp",
-      "images": [
-        "assets/products/title-butterfly-charm-airpods-case--copy/blush-pink/01_packshot.webp",
-        "assets/products/title-butterfly-charm-airpods-case--copy/blush-pink/02_lifestyle.png"
-      ],
-      "value": "#F472B6"
-    },
-    {
-      "name": "Sunshine Yellow",
-      "hex": "#FACC15",
-      "price": 599.0,
-      "image": "assets/products/title-butterfly-charm-airpods-case--copy/sunshine-yellow/01_packshot.webp",
-      "images": [
-        "assets/products/title-butterfly-charm-airpods-case--copy/sunshine-yellow/01_packshot.webp",
-        "assets/products/title-butterfly-charm-airpods-case--copy/sunshine-yellow/02_lifestyle.png"
-      ],
-      "value": "#FACC15"
-    },
-    {
-      "name": "Aqua Teal",
-      "hex": "#14B8A6",
-      "price": 599.0,
-      "image": "assets/products/title-butterfly-charm-airpods-case--copy/aqua-teal/01_packshot.webp",
-      "images": [
-        "assets/products/title-butterfly-charm-airpods-case--copy/aqua-teal/01_packshot.webp",
-        "assets/products/title-butterfly-charm-airpods-case--copy/aqua-teal/02_lifestyle.png"
-      ],
-      "value": "#14B8A6"
-    },
-    {
-      "name": "Candy Pink",
-      "hex": "#FDA4AF",
-      "price": 599.0,
-      "image": "assets/products/title-butterfly-charm-airpods-case--copy/candy-pink/01_packshot.webp",
-      "images": [
-        "assets/products/title-butterfly-charm-airpods-case--copy/candy-pink/01_packshot.webp",
-        "assets/products/title-butterfly-charm-airpods-case--copy/candy-pink/02_lifestyle.png"
-      ],
-      "value": "#FDA4AF"
+      "value": "#78350F",
+      "showcase": []
     }
   ],
   "models": [
@@ -1295,5 +1226,6 @@
   ],
   "alias_handles": [
     "title-butterfly-charm-airpods-case-✨-copy"
-  ]
+  ],
+  "showcase": []
 }

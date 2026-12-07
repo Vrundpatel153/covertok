@@ -24,37 +24,20 @@
   "tags": [],
   "primary_image": "assets/products/silicone-airpods-cases-with-rope-strap-copy/red/01_packshot.webp",
   "images": [
-    "assets/products/silicone-airpods-cases-with-rope-strap-copy/red/01_packshot.webp",
-    "assets/products/silicone-airpods-cases-with-rope-strap-copy/red/02_lifestyle.png",
-    "assets/products/silicone-airpods-cases-with-rope-strap-copy/brown/01_packshot.webp",
-    "assets/products/silicone-airpods-cases-with-rope-strap-copy/brown/02_lifestyle.png",
-    "assets/products/silicone-airpods-cases-with-rope-strap-copy/extra/01_extra.webp",
-    "assets/products/silicone-airpods-cases-with-rope-strap-copy/extra/02_extra.webp",
-    "assets/products/silicone-airpods-cases-with-rope-strap-copy/extra/03_extra.webp"
+    "assets/products/labubu-airpods-case/red/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Red",
       "hex": "#DC2626",
-      "price": 599.0,
-      "image": "assets/products/silicone-airpods-cases-with-rope-strap-copy/red/01_packshot.webp",
+      "price": 599,
+      "image": "assets/products/labubu-airpods-case/red/01_packshot.webp",
       "images": [
-        "assets/products/silicone-airpods-cases-with-rope-strap-copy/red/01_packshot.webp",
-        "assets/products/silicone-airpods-cases-with-rope-strap-copy/red/02_lifestyle.png"
+        "assets/products/labubu-airpods-case/red/01_packshot.webp"
       ],
-      "value": "#DC2626"
-    },
-    {
-      "name": "Brown",
-      "hex": "#854D0E",
-      "price": 599.0,
-      "image": "assets/products/silicone-airpods-cases-with-rope-strap-copy/brown/01_packshot.webp",
-      "images": [
-        "assets/products/silicone-airpods-cases-with-rope-strap-copy/brown/01_packshot.webp",
-        "assets/products/silicone-airpods-cases-with-rope-strap-copy/brown/02_lifestyle.png"
-      ],
-      "value": "#854D0E"
+      "value": "#DC2626",
+      "showcase": []
     }
   ],
   "models": [
@@ -520,5 +503,6 @@
         "Brown"
       ]
     }
-  ]
+  ],
+  "showcase": []
 }

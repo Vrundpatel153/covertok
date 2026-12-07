@@ -176,33 +176,7 @@
     "tags": [],
     "primary_image": "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp",
     "images": [
-      "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/orange/01_packshot.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/pink/01_packshot.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/black/01_packshot.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/brown/01_packshot.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/01_model.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/02_angle.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/03_quality.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/04_feature.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/05_marketing.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/blue/03_lifestyle.jpg",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/01_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/02_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/03_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/04_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/05_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/06_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/07_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/08_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/09_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/10_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/11_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/12_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/13_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/14_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/15_extra.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/extra/16_extra.webp"
+      "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -212,50 +186,10 @@
         "price": 999,
         "image": "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp",
         "images": [
-          "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp",
-          "assets/products/ribbed-knit-phone-sling-pouch/blue/03_lifestyle.jpg"
+          "assets/products/ribbed-knit-phone-sling-pouch/blue/01_packshot.webp"
         ],
-        "value": "#2563EB"
-      },
-      {
-        "name": "Orange",
-        "hex": "#F97316",
-        "price": 999,
-        "image": "assets/products/ribbed-knit-phone-sling-pouch/orange/01_packshot.webp",
-        "images": [
-          "assets/products/ribbed-knit-phone-sling-pouch/orange/01_packshot.webp"
-        ],
-        "value": "#F97316"
-      },
-      {
-        "name": "Pink",
-        "hex": "#EC4899",
-        "price": 999,
-        "image": "assets/products/ribbed-knit-phone-sling-pouch/pink/01_packshot.webp",
-        "images": [
-          "assets/products/ribbed-knit-phone-sling-pouch/pink/01_packshot.webp"
-        ],
-        "value": "#EC4899"
-      },
-      {
-        "name": "Black",
-        "hex": "#18181B",
-        "price": 999,
-        "image": "assets/products/ribbed-knit-phone-sling-pouch/black/01_packshot.webp",
-        "images": [
-          "assets/products/ribbed-knit-phone-sling-pouch/black/01_packshot.webp"
-        ],
-        "value": "#18181B"
-      },
-      {
-        "name": "Brown",
-        "hex": "#854D0E",
-        "price": 999,
-        "image": "assets/products/ribbed-knit-phone-sling-pouch/brown/01_packshot.webp",
-        "images": [
-          "assets/products/ribbed-knit-phone-sling-pouch/brown/01_packshot.webp"
-        ],
-        "value": "#854D0E"
+        "value": "#2563EB",
+        "showcase": []
       }
     ],
     "models": [
@@ -356,13 +290,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/01_model.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/02_angle.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/03_quality.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/04_feature.webp",
-      "assets/products/ribbed-knit-phone-sling-pouch/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9989730304298",
@@ -1552,31 +1480,7 @@
     ],
     "primary_image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp",
     "images": [
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/02_lifestyle.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/02_lifestyle.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/blue/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/titanium/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/02_lifestyle.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/02_lifestyle.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black-red-stripe/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/01_packshot.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/02_lifestyle.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/01_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/02_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/03_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/04_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/05_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/06_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/07_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/08_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/09_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/10_extra.webp",
-      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/11_extra.webp"
+      "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -1586,102 +1490,10 @@
         "price": 1099,
         "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp",
         "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/01_extra.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/09_extra.webp"
+          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/silver/01_packshot.webp"
         ],
-        "value": "#E4E4E7"
-      },
-      {
-        "name": "Black",
-        "hex": "#18181B",
-        "price": 1099,
-        "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/01_packshot.webp",
-        "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/01_packshot.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black/02_lifestyle.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/08_extra.webp"
-        ],
-        "value": "#18181B"
-      },
-      {
-        "name": "Rose Gold",
-        "hex": "#FDA4AF",
-        "price": 1099,
-        "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/01_packshot.webp",
-        "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/01_packshot.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/rose-gold/02_lifestyle.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/03_extra.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/07_extra.webp"
-        ],
-        "value": "#FDA4AF"
-      },
-      {
-        "name": "Blue",
-        "hex": "#1E3A8A",
-        "price": 1099,
-        "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/06_extra.webp",
-        "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/06_extra.webp"
-        ],
-        "value": "#2563EB"
-      },
-      {
-        "name": "Titanium",
-        "hex": "#CBD5E1",
-        "price": 1099,
-        "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/titanium/01_packshot.webp",
-        "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/titanium/01_packshot.webp"
-        ],
-        "value": "#D4D4D8"
-      },
-      {
-        "name": "Natural",
-        "hex": "#D6D3CD",
-        "price": 1099,
-        "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/01_packshot.webp",
-        "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/01_packshot.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/natural/02_lifestyle.webp"
-        ],
-        "value": "#E2E8F0"
-      },
-      {
-        "name": "Stone",
-        "hex": "#78716C",
-        "price": 1099,
-        "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/01_packshot.webp",
-        "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/01_packshot.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/stone/02_lifestyle.webp"
-        ],
-        "value": "#A8A29E"
-      },
-      {
-        "name": "Black/Red Stripe",
-        "hex": "#991B1B",
-        "price": 1099,
-        "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black-red-stripe/01_packshot.webp",
-        "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/black-red-stripe/01_packshot.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/05_extra.webp"
-        ],
-        "value": "#18181B"
-      },
-      {
-        "name": "Gold",
-        "hex": "#EAB308",
-        "price": 1099,
-        "image": "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/01_packshot.webp",
-        "images": [
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/01_packshot.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/gold/02_lifestyle.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/02_extra.webp",
-          "assets/products/premium-stainless-steel-milanese-loop-strap-for-smartwatch/extra/04_extra.webp"
-        ],
-        "value": "#EAB308"
+        "value": "#E4E4E7",
+        "showcase": []
       }
     ],
     "models": [
@@ -1791,7 +1603,8 @@
           "42/44/45/49mm"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9904686924074",
@@ -1817,15 +1630,7 @@
     "tags": [],
     "primary_image": "assets/products/pearl-phone-charm-with-airplane-bow-design/pearlescent-white/01_packshot.webp",
     "images": [
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/pearlescent-white/01_packshot.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/01_model.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/02_angle.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/03_quality.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/04_feature.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/05_marketing.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/extra/01_extra.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/extra/02_extra.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/extra/03_extra.webp"
+      "assets/products/pearl-phone-charm-with-airplane-bow-design/pearlescent-white/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -1836,7 +1641,8 @@
         "images": [
           "assets/products/pearl-phone-charm-with-airplane-bow-design/pearlescent-white/01_packshot.webp"
         ],
-        "value": "#F8FAFC"
+        "value": "#F8FAFC",
+        "showcase": []
       }
     ],
     "models": [],
@@ -1922,13 +1728,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/01_model.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/02_angle.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/03_quality.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/04_feature.webp",
-      "assets/products/pearl-phone-charm-with-airplane-bow-design/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9893318426922",
@@ -2185,25 +1985,7 @@
     "tags": [],
     "primary_image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp",
     "images": [
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/beige/01_packshot.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/pink/01_packshot.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/mint-green/01_packshot.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/blue/01_packshot.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/peach/01_packshot.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/01_packshot.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/lavender/01_packshot.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/01_model.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/02_angle.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/03_quality.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/04_feature.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/05_marketing.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/02_lifestyle.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/01_extra.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/02_extra.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/03_extra.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/04_extra.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/extra/05_extra.webp"
+      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -2215,78 +1997,8 @@
         "images": [
           "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/black/01_packshot.webp"
         ],
-        "value": "#18181B"
-      },
-      {
-        "name": "Beige",
-        "hex": "#F5F5DC",
-        "price": 299,
-        "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/beige/01_packshot.webp",
-        "images": [
-          "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/beige/01_packshot.webp"
-        ],
-        "value": "#F5F5DC"
-      },
-      {
-        "name": "Pink",
-        "hex": "#EC4899",
-        "price": 299,
-        "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/pink/01_packshot.webp",
-        "images": [
-          "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/pink/01_packshot.webp"
-        ],
-        "value": "#EC4899"
-      },
-      {
-        "name": "Mint Green",
-        "hex": "#4ADE80",
-        "price": 299,
-        "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/mint-green/01_packshot.webp",
-        "images": [
-          "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/mint-green/01_packshot.webp"
-        ],
-        "value": "#4ADE80"
-      },
-      {
-        "name": "Blue",
-        "hex": "#2563EB",
-        "price": 299,
-        "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/blue/01_packshot.webp",
-        "images": [
-          "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/blue/01_packshot.webp"
-        ],
-        "value": "#2563EB"
-      },
-      {
-        "name": "Peach",
-        "hex": "#FDBA74",
-        "price": 299,
-        "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/peach/01_packshot.webp",
-        "images": [
-          "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/peach/01_packshot.webp"
-        ],
-        "value": "#FDBA74"
-      },
-      {
-        "name": "Brown",
-        "hex": "#854D0E",
-        "price": 299,
-        "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/01_packshot.webp",
-        "images": [
-          "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/01_packshot.webp",
-          "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/brown/02_lifestyle.webp"
-        ],
-        "value": "#854D0E"
-      },
-      {
-        "name": "Lavender",
-        "hex": "#DDD6FE",
-        "price": 299,
-        "image": "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/lavender/01_packshot.webp",
-        "images": [
-          "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/lavender/01_packshot.webp"
-        ],
-        "value": "#DDD6FE"
+        "value": "#18181B",
+        "showcase": []
       }
     ],
     "models": [],
@@ -2379,13 +2091,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/01_model.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/02_angle.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/03_quality.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/04_feature.webp",
-      "assets/products/multi-color-silicone-suction-grips-phone-holder-with-kickstand/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9888955924778",
@@ -2413,20 +2119,7 @@
     "tags": [],
     "primary_image": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp",
     "images": [
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/01_packshot.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/01_packshot.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/01_model.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/02_angle.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/03_quality.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/04_feature.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/05_marketing.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/02_lifestyle.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/02_lifestyle.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/extra/01_extra.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/extra/02_extra.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/extra/03_extra.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/extra/04_extra.webp"
+      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -2438,29 +2131,8 @@
         "images": [
           "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/black/01_packshot.webp"
         ],
-        "value": "#18181B"
-      },
-      {
-        "name": "Rose Gold",
-        "hex": "#FDA4AF",
-        "price": 2099,
-        "image": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/01_packshot.webp",
-          "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/rose-gold/02_lifestyle.webp"
-        ],
-        "value": "#FDA4AF"
-      },
-      {
-        "name": "Grey",
-        "hex": "#6B7280",
-        "price": 2099,
-        "image": "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/01_packshot.webp",
-          "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/grey/02_lifestyle.webp"
-        ],
-        "value": "#6B7280"
+        "value": "#18181B",
+        "showcase": []
       }
     ],
     "models": [
@@ -2567,13 +2239,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/01_model.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/02_angle.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/03_quality.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/04_feature.webp",
-      "assets/products/magnetic-wireless-power-bank-ultra-sleek-5000mah-10000-mah/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9882472382762",
@@ -2600,43 +2266,7 @@
     "tags": [],
     "primary_image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/orange/01_packshot.webp",
     "images": [
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/orange/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/light-blue/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/stone-blue/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/stone-blue/02_lifestyle.jpg",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/purple-lilac/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/purple-lilac/02_lifestyle.jpg",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/fruit-purple/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/midnight-blue/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/pine-needle-green/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/alfalfa/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/wine-red/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/starlight/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/black/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/red/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/natural-titanium/01_packshot.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/natural-titanium/02_lifestyle.jpg",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/01_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/02_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/03_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/04_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/05_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/06_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/07_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/08_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/09_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/10_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/11_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/12_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/13_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/14_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/15_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/16_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/17_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/18_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/19_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/20_extra.webp",
-      "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/21_extra.webp"
+      "assets/products/premium-silicone-watch-bands-available-in-18-colors/orange/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -2646,144 +2276,10 @@
         "price": 799,
         "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/orange/01_packshot.webp",
         "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/orange/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/08_extra.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/07_extra.webp"
+          "assets/products/premium-silicone-watch-bands-available-in-18-colors/orange/01_packshot.webp"
         ],
-        "value": "#F97316"
-      },
-      {
-        "name": "Light Blue",
-        "hex": "#5B7B8C",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/light-blue/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/light-blue/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/16_extra.webp"
-        ],
-        "value": "#60A5FA"
-      },
-      {
-        "name": "Stone Blue",
-        "hex": "#0F766E",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/stone-blue/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/stone-blue/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/stone-blue/02_lifestyle.jpg",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/17_extra.webp"
-        ],
-        "value": "#64748B"
-      },
-      {
-        "name": "Purple Lilac",
-        "hex": "#C084FC",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/purple-lilac/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/purple-lilac/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/purple-lilac/02_lifestyle.jpg",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/06_extra.webp"
-        ],
-        "value": "#C084FC"
-      },
-      {
-        "name": "Fruit Purple",
-        "hex": "#5B213A",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/fruit-purple/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/fruit-purple/01_packshot.webp"
-        ],
-        "value": "#7E22CE"
-      },
-      {
-        "name": "Midnight Blue",
-        "hex": "#0F172A",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/midnight-blue/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/midnight-blue/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/19_extra.webp"
-        ],
-        "value": "#0F172A"
-      },
-      {
-        "name": "Pine Needle Green",
-        "hex": "#14532D",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/pine-needle-green/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/pine-needle-green/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/15_extra.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/14_extra.webp"
-        ],
-        "value": "#14532D"
-      },
-      {
-        "name": "Alfalfa",
-        "hex": "#2E6F40",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/13_extra.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/13_extra.webp"
-        ],
-        "value": "#4D7C0F"
-      },
-      {
-        "name": "Wine Red",
-        "hex": "#881337",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/18_extra.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/18_extra.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/12_extra.webp"
-        ],
-        "value": "#881337"
-      },
-      {
-        "name": "Starlight",
-        "hex": "#E7E0D3",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/03_extra.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/03_extra.webp"
-        ],
-        "value": "#F5EBE0"
-      },
-      {
-        "name": "Black",
-        "hex": "#18181B",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/black/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/black/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/10_extra.webp"
-        ],
-        "value": "#18181B"
-      },
-      {
-        "name": "Red",
-        "hex": "#DC2626",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/red/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/red/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/11_extra.webp"
-        ],
-        "value": "#DC2626"
-      },
-      {
-        "name": "Natural Titanium",
-        "hex": "#CBD5E1",
-        "price": 799,
-        "image": "assets/products/premium-silicone-watch-bands-available-in-18-colors/natural-titanium/01_packshot.webp",
-        "images": [
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/natural-titanium/01_packshot.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/02_extra.webp",
-          "assets/products/premium-silicone-watch-bands-available-in-18-colors/extra/01_extra.webp"
-        ],
-        "value": "#CBD5E1"
+        "value": "#F97316",
+        "showcase": []
       }
     ],
     "models": [
@@ -2900,7 +2396,8 @@
     "alias_handles": [
       "rugged-armor-protective-watch-case-with-sport-band",
       "premium-silicone-watch-bands-available-in-18-colors"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9876014432554",
@@ -3311,16 +2808,7 @@
     "tags": [],
     "primary_image": "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/ultra-clear/01_packshot.webp",
     "images": [
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/ultra-clear/01_packshot.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/01_model.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/02_angle.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/03_quality.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/04_feature.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/05_marketing.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/01_extra.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/02_extra.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/03_extra.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/extra/04_extra.webp"
+      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/ultra-clear/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -3331,7 +2819,8 @@
         "images": [
           "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/ultra-clear/01_packshot.webp"
         ],
-        "value": "#E2E8F0"
+        "value": "#E2E8F0",
+        "showcase": []
       }
     ],
     "models": [],
@@ -3440,13 +2929,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/01_model.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/02_angle.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/03_quality.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/04_feature.webp",
-      "assets/products/premium-tempered-glass-screen-protector-with-easy-installation-kit/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9875054297386",
@@ -3649,11 +3132,7 @@
     "tags": [],
     "primary_image": "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/bold-orange/01_packshot.webp",
     "images": [
-      "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/bold-orange/01_packshot.webp",
-      "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/extra/01_extra.webp",
-      "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/extra/02_extra.webp",
-      "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/extra/03_extra.webp",
-      "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/extra/04_extra.webp"
+      "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/bold-orange/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -3663,7 +3142,8 @@
         "image": "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/bold-orange/01_packshot.webp",
         "images": [
           "assets/products/black-transparent-rugged-apple-watch-case-with-bold-orange-strap/bold-orange/01_packshot.webp"
-        ]
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -3761,7 +3241,8 @@
           "46mm"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873120330026",
@@ -3787,11 +3268,7 @@
     "tags": [],
     "primary_image": "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/bright-orange/01_packshot.webp",
     "images": [
-      "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/bright-orange/01_packshot.webp",
-      "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/extra/01_extra.webp",
-      "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/extra/02_extra.webp",
-      "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/extra/03_extra.webp",
-      "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/extra/04_extra.webp"
+      "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/bright-orange/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -3801,7 +3278,8 @@
         "image": "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/bright-orange/01_packshot.webp",
         "images": [
           "assets/products/transparent-rugged-apple-watch-case-with-orange-sports-strap/bright-orange/01_packshot.webp"
-        ]
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -3898,7 +3376,8 @@
           "46mm"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873118855466",
@@ -3924,11 +3403,7 @@
     "tags": [],
     "primary_image": "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/clear-titanium/01_packshot.webp",
     "images": [
-      "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/clear-titanium/01_packshot.webp",
-      "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/extra/01_extra.webp",
-      "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/extra/02_extra.webp",
-      "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/extra/03_extra.webp",
-      "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/extra/04_extra.webp"
+      "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/clear-titanium/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -3938,7 +3413,8 @@
         "image": "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/clear-titanium/01_packshot.webp",
         "images": [
           "assets/products/transparent-rugged-protective-apple-watch-case-with-strap/clear-titanium/01_packshot.webp"
-        ]
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -4035,7 +3511,8 @@
           "46mm"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873118101802",
@@ -4061,11 +3538,7 @@
     "tags": [],
     "primary_image": "assets/products/rugged-armor-protective-watch-case-with-sport-band/tactical-black/01_packshot.webp",
     "images": [
-      "assets/products/rugged-armor-protective-watch-case-with-sport-band/tactical-black/01_packshot.webp",
-      "assets/products/rugged-armor-protective-watch-case-with-sport-band/extra/01_extra.webp",
-      "assets/products/rugged-armor-protective-watch-case-with-sport-band/extra/02_extra.webp",
-      "assets/products/rugged-armor-protective-watch-case-with-sport-band/extra/03_extra.webp",
-      "assets/products/rugged-armor-protective-watch-case-with-sport-band/extra/04_extra.webp"
+      "assets/products/rugged-armor-protective-watch-case-with-sport-band/tactical-black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -4075,7 +3548,8 @@
         "image": "assets/products/rugged-armor-protective-watch-case-with-sport-band/tactical-black/01_packshot.webp",
         "images": [
           "assets/products/rugged-armor-protective-watch-case-with-sport-band/tactical-black/01_packshot.webp"
-        ]
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -4169,7 +3643,8 @@
           "46mm"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873114038570",
@@ -4396,20 +3871,7 @@
     "tags": [],
     "primary_image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/yellow/01_packshot.webp",
     "images": [
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/yellow/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/yellow/02_lifestyle.jpg",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/01_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/02_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/03_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/04_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/05_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/06_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/07_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/08_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/09_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/10_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/11_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/extra/12_extra.webp"
+      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/yellow/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -4419,9 +3881,9 @@
         "price": 1299,
         "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/yellow/01_packshot.webp",
         "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/yellow/01_packshot.webp",
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/yellow/02_lifestyle.jpg"
-        ]
+          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8458/yellow/01_packshot.webp"
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -4522,7 +3984,8 @@
           "Yellow"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873108435242",
@@ -4548,21 +4011,7 @@
     "tags": [],
     "primary_image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/grey-black/01_packshot.webp",
     "images": [
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/grey-black/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/grey-black/02_lifestyle.jpg",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/01_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/02_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/03_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/04_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/05_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/06_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/07_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/08_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/09_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/10_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/11_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/12_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/extra/13_extra.webp"
+      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/grey-black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -4572,9 +4021,9 @@
         "price": 1299,
         "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/grey-black/01_packshot.webp",
         "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/grey-black/01_packshot.webp",
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/grey-black/02_lifestyle.jpg"
-        ]
+          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-5242/grey-black/01_packshot.webp"
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -4675,7 +4124,8 @@
           "Grey+Black"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873108238634",
@@ -4701,21 +4151,7 @@
     "tags": [],
     "primary_image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/orange-grey/01_packshot.webp",
     "images": [
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/orange-grey/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/orange-grey/02_lifestyle.jpg",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/01_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/02_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/03_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/04_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/05_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/06_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/07_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/08_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/09_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/10_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/11_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/12_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/extra/13_extra.webp"
+      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/orange-grey/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -4725,9 +4161,9 @@
         "price": 1299,
         "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/orange-grey/01_packshot.webp",
         "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/orange-grey/01_packshot.webp",
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/orange-grey/02_lifestyle.jpg"
-        ]
+          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-8634/orange-grey/01_packshot.webp"
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -4828,7 +4264,8 @@
           "Orange+Grey"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873108074794",
@@ -4854,19 +4291,7 @@
     "tags": [],
     "primary_image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/light-blue/01_packshot.webp",
     "images": [
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/light-blue/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/light-blue/02_lifestyle.jpg",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/01_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/02_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/03_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/04_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/05_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/06_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/07_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/08_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/09_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/10_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/extra/11_extra.webp"
+      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/light-blue/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -4876,9 +4301,9 @@
         "price": 1299,
         "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/light-blue/01_packshot.webp",
         "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/light-blue/01_packshot.webp",
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/light-blue/02_lifestyle.jpg"
-        ]
+          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-4794/light-blue/01_packshot.webp"
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -4979,7 +4404,8 @@
           "Light Blue"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873108042026",
@@ -5005,19 +4431,7 @@
     "tags": [],
     "primary_image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp",
     "images": [
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/02_lifestyle.jpg",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/01_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/02_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/03_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/04_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/05_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/06_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/07_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/08_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/09_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/10_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/extra/11_extra.webp"
+      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -5027,9 +4441,9 @@
         "price": 1299,
         "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp",
         "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp",
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/02_lifestyle.jpg"
-        ]
+          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch-2026/black/01_packshot.webp"
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -5130,7 +4544,8 @@
           "Black"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9873108009258",
@@ -5156,24 +4571,7 @@
     "tags": [],
     "primary_image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp",
     "images": [
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/grey-black/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/black/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/starlight-grey/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/orange-grey/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/light-blue/01_packshot.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/01_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/02_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/03_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/04_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/05_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/06_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/07_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/08_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/09_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/10_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/11_extra.webp",
-      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/extra/12_extra.webp"
+      "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -5184,54 +4582,8 @@
         "images": [
           "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/yellow/01_packshot.webp"
         ],
-        "hex": "#E6A838"
-      },
-      {
-        "name": "Grey+Black",
-        "value": "#4A4A4A",
-        "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/grey-black/01_packshot.webp",
-        "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/grey-black/01_packshot.webp",
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/grey-black/02_lifestyle.jpg"
-        ],
-        "hex": "#4A4A4A"
-      },
-      {
-        "name": "Black",
-        "value": "#1C1C1E",
-        "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/black/01_packshot.webp",
-        "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/black/01_packshot.webp"
-        ],
-        "hex": "#1C1C1E"
-      },
-      {
-        "name": "Starlight+Grey",
-        "value": "#D6D0C4",
-        "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/starlight-grey/01_packshot.webp",
-        "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/starlight-grey/01_packshot.webp",
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/starlight-grey/02_lifestyle.jpg"
-        ],
-        "hex": "#D6D0C4"
-      },
-      {
-        "name": "Orange+Grey",
-        "value": "#FF5500",
-        "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/orange-grey/01_packshot.webp",
-        "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/orange-grey/01_packshot.webp"
-        ],
-        "hex": "#FF5500"
-      },
-      {
-        "name": "Light Blue",
-        "value": "#7FAFC4",
-        "image": "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/light-blue/01_packshot.webp",
-        "images": [
-          "assets/products/premium-magnetic-leather-loop-straps-for-apple-watch/light-blue/01_packshot.webp"
-        ],
-        "hex": "#7FAFC4"
+        "hex": "#E6A838",
+        "showcase": []
       }
     ],
     "models": [
@@ -5346,7 +4698,8 @@
       "9873108238634",
       "9873108435242",
       "9873108828458"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9871368651050",
@@ -5588,16 +4941,7 @@
     "tags": [],
     "primary_image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/starlight-pink/01_packshot.webp",
     "images": [
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/starlight-pink/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/starlight-pink/02_lifestyle.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/extra/01_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/extra/02_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/extra/03_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/extra/04_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/extra/05_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/extra/06_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/extra/07_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/extra/09_extra.webp"
+      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/starlight-pink/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -5608,43 +4952,8 @@
         "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/starlight-pink/01_packshot.webp",
         "images": [
           "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/starlight-pink/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Cloud Grey+Blue",
-        "hex": "#64748B",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Blue+Midnight Black",
-        "hex": "#1E3A8A",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/blue-midnight-black/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/blue-midnight-black/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Black+Grey",
-        "hex": "#18181B",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/black-grey/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/black-grey/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Orange+Midnight Black",
-        "hex": "#EA580C",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/orange-midnight-black/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/orange-midnight-black/01_packshot.webp"
-        ]
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -5745,7 +5054,8 @@
           "Starlight+Pink"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9871358624042",
@@ -5773,21 +5083,7 @@
     "tags": [],
     "primary_image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/black-grey/01_packshot.webp",
     "images": [
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/black-grey/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/01_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/02_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/03_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/04_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/05_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/06_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/07_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/08_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/09_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/10_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/12_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/13_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/14_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/extra/15_extra.webp"
+      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/black-grey/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -5798,43 +5094,8 @@
         "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/black-grey/01_packshot.webp",
         "images": [
           "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-black-grey/black-grey/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Cloud Grey+Blue",
-        "hex": "#64748B",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Blue+Midnight Black",
-        "hex": "#1E3A8A",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Starlight+Pink",
-        "hex": "#F472B6",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/starlight-pink/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-starlight-pink/starlight-pink/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Orange+Midnight Black",
-        "hex": "#EA580C",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/orange-midnight-black/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/orange-midnight-black/01_packshot.webp"
-        ]
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -5935,7 +5196,8 @@
           "Black+Grey"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9871361442090",
@@ -5962,21 +5224,7 @@
     "tags": [],
     "primary_image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/orange-midnight-black/01_packshot.webp",
     "images": [
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/orange-midnight-black/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/orange-midnight-black/02_lifestyle.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/01_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/02_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/03_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/04_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/05_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/06_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/07_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/08_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/09_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/10_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/11_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/12_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/extra/13_extra.webp"
+      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/orange-midnight-black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -5987,43 +5235,8 @@
         "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/orange-midnight-black/01_packshot.webp",
         "images": [
           "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/orange-midnight-black/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Cloud Grey+Blue",
-        "hex": "#64748B",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Blue+Midnight Black",
-        "hex": "#1E3A8A",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/blue-midnight-black/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/blue-midnight-black/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Black+Grey",
-        "hex": "#18181B",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/black-grey/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/black-grey/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Starlight+Pink",
-        "hex": "#F472B6",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/starlight-pink/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-orange-midnight-black/starlight-pink/01_packshot.webp"
-        ]
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -6124,7 +5337,8 @@
           "Orange+Midnight Black"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9871354528042",
@@ -6151,16 +5365,7 @@
     "tags": [],
     "primary_image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp",
     "images": [
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/01_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/02_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/03_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/04_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/05_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/07_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/08_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/09_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/extra/10_extra.webp"
+      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -6171,43 +5376,8 @@
         "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp",
         "images": [
           "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/cloud-grey-blue/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Blue+Midnight Black",
-        "hex": "#1E3A8A",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/blue-midnight-black/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/blue-midnight-black/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Black+Grey",
-        "hex": "#18181B",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/black-grey/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/black-grey/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Starlight+Pink",
-        "hex": "#F472B6",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/starlight-pink/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/starlight-pink/01_packshot.webp"
-        ]
-      },
-      {
-        "name": "Orange+Midnight Black",
-        "hex": "#EA580C",
-        "price": 999,
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/orange-midnight-black/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition-cloud-grey-blue/orange-midnight-black/01_packshot.webp"
-        ]
+        ],
+        "showcase": []
       }
     ],
     "models": [
@@ -6308,7 +5478,8 @@
           "Cloud Grey+Blue"
         ]
       }
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9871022719274",
@@ -6335,13 +5506,7 @@
     "tags": [],
     "primary_image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp",
     "images": [
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/cloud-grey-blue/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/black-grey/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/starlight-pink/01_packshot.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/10_extra.webp",
-      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/extra/12_extra.webp"
+      "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -6350,48 +5515,10 @@
         "value": "#FF5500",
         "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp",
         "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp",
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/02_lifestyle.webp"
+          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/orange-midnight-black/01_packshot.webp"
         ],
-        "hex": "#FF5500"
-      },
-      {
-        "name": "Blue+Midnight Black",
-        "value": "#1E3A8A",
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/01_packshot.webp",
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/blue-midnight-black/02_lifestyle.jpg"
-        ],
-        "hex": "#1E3A8A"
-      },
-      {
-        "name": "Cloud Grey+Blue",
-        "value": "#6B7280",
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/cloud-grey-blue/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/cloud-grey-blue/01_packshot.webp"
-        ],
-        "hex": "#6B7280"
-      },
-      {
-        "name": "Black+Grey",
-        "value": "#1F2937",
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/black-grey/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/black-grey/01_packshot.webp"
-        ],
-        "hex": "#1F2937"
-      },
-      {
-        "name": "Starlight+Pink",
-        "value": "#F472B6",
-        "image": "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/starlight-pink/01_packshot.webp",
-        "images": [
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/starlight-pink/01_packshot.webp",
-          "assets/products/magnetic-loop-smartwatch-bands-dual-color-edition/starlight-pink/02_lifestyle.webp"
-        ],
-        "hex": "#F472B6"
+        "hex": "#FF5500",
+        "showcase": []
       }
     ],
     "models": [
@@ -6504,7 +5631,8 @@
       "9871358624042",
       "9871361442090",
       "9871367274794"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870560330026",
@@ -6531,24 +5659,7 @@
     "tags": [],
     "primary_image": "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp",
     "images": [
-      "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/02_lifestyle.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/hot-pink/01_packshot.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/lime-green/01_packshot.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/lime-green/02_lifestyle.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/aqua-blue/01_packshot.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/aqua-blue/02_lifestyle.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/classic-white/01_packshot.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/classic-white/02_lifestyle.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/neon-pink/01_packshot.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/neon-pink/02_lifestyle.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/neon-pink/03_lifestyle.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/extra/01_extra.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/extra/02_extra.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/extra/03_extra.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/extra/04_extra.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/extra/05_extra.webp",
-      "assets/products/glow-sand-airpods-cases-playful-luminous/extra/06_extra.webp"
+      "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -6558,65 +5669,10 @@
         "price": 699,
         "image": "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp",
         "images": [
-          "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp",
-          "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/02_lifestyle.webp"
+          "assets/products/glow-sand-airpods-cases-playful-luminous/neon-orange/01_packshot.webp"
         ],
-        "value": "#F97316"
-      },
-      {
-        "name": "Hot Pink",
-        "hex": "#DB2777",
-        "price": 699,
-        "image": "assets/products/glow-sand-airpods-cases-playful-luminous/hot-pink/01_packshot.webp",
-        "images": [
-          "assets/products/glow-sand-airpods-cases-playful-luminous/hot-pink/01_packshot.webp"
-        ],
-        "value": "#DB2777"
-      },
-      {
-        "name": "Lime Green",
-        "hex": "#84CC16",
-        "price": 699,
-        "image": "assets/products/glow-sand-airpods-cases-playful-luminous/lime-green/01_packshot.webp",
-        "images": [
-          "assets/products/glow-sand-airpods-cases-playful-luminous/lime-green/01_packshot.webp",
-          "assets/products/glow-sand-airpods-cases-playful-luminous/lime-green/02_lifestyle.webp"
-        ],
-        "value": "#84CC16"
-      },
-      {
-        "name": "Aqua Blue",
-        "hex": "#06B6D4",
-        "price": 699,
-        "image": "assets/products/glow-sand-airpods-cases-playful-luminous/aqua-blue/01_packshot.webp",
-        "images": [
-          "assets/products/glow-sand-airpods-cases-playful-luminous/aqua-blue/01_packshot.webp",
-          "assets/products/glow-sand-airpods-cases-playful-luminous/aqua-blue/02_lifestyle.webp"
-        ],
-        "value": "#06B6D4"
-      },
-      {
-        "name": "Classic White",
-        "hex": "#F1F5F9",
-        "price": 699,
-        "image": "assets/products/glow-sand-airpods-cases-playful-luminous/classic-white/01_packshot.webp",
-        "images": [
-          "assets/products/glow-sand-airpods-cases-playful-luminous/classic-white/01_packshot.webp",
-          "assets/products/glow-sand-airpods-cases-playful-luminous/classic-white/02_lifestyle.webp"
-        ],
-        "value": "#F1F5F9"
-      },
-      {
-        "name": "Neon Pink",
-        "hex": "#F43F5E",
-        "price": 699,
-        "image": "assets/products/glow-sand-airpods-cases-playful-luminous/neon-pink/01_packshot.webp",
-        "images": [
-          "assets/products/glow-sand-airpods-cases-playful-luminous/neon-pink/01_packshot.webp",
-          "assets/products/glow-sand-airpods-cases-playful-luminous/neon-pink/02_lifestyle.webp",
-          "assets/products/glow-sand-airpods-cases-playful-luminous/neon-pink/03_lifestyle.webp"
-        ],
-        "value": "#F43F5E"
+        "value": "#F97316",
+        "showcase": []
       }
     ],
     "models": [
@@ -6724,7 +5780,8 @@
     ],
     "alias_handles": [
       "glow-sand-airpods-cases-playful-luminous-🌙✨"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870559183146",
@@ -6752,14 +5809,7 @@
     "tags": [],
     "primary_image": "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp",
     "images": [
-      "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp",
-      "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/02_lifestyle.webp",
-      "assets/products/crystal-butterfly-beaded-phone-charm/blush-butterfly/01_packshot.webp",
-      "assets/products/crystal-butterfly-beaded-phone-charm/extra/01_extra.webp",
-      "assets/products/crystal-butterfly-beaded-phone-charm/extra/02_extra.webp",
-      "assets/products/crystal-butterfly-beaded-phone-charm/extra/03_extra.webp",
-      "assets/products/crystal-butterfly-beaded-phone-charm/extra/04_extra.webp",
-      "assets/products/crystal-butterfly-beaded-phone-charm/extra/05_extra.webp"
+      "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -6769,20 +5819,10 @@
         "price": 249,
         "image": "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp",
         "images": [
-          "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp",
-          "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/02_lifestyle.webp"
+          "assets/products/crystal-butterfly-beaded-phone-charm/ocean-butterfly/01_packshot.webp"
         ],
-        "value": "#38BDF8"
-      },
-      {
-        "name": "Blush Butterfly",
-        "hex": "#F472B6",
-        "price": 249,
-        "image": "assets/products/crystal-butterfly-beaded-phone-charm/blush-butterfly/01_packshot.webp",
-        "images": [
-          "assets/products/crystal-butterfly-beaded-phone-charm/blush-butterfly/01_packshot.webp"
-        ],
-        "value": "#F472B6"
+        "value": "#38BDF8",
+        "showcase": []
       }
     ],
     "models": [],
@@ -6871,7 +5911,8 @@
     ],
     "alias_handles": [
       "crystal-butterfly-beaded-phone-charm-✨"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870558363946",
@@ -6899,10 +5940,7 @@
     "tags": [],
     "primary_image": "assets/products/pastel-beaded-phone-charm/pastel-rainbow/01_packshot.webp",
     "images": [
-      "assets/products/pastel-beaded-phone-charm/pastel-rainbow/01_packshot.webp",
-      "assets/products/pastel-beaded-phone-charm/extra/01_extra.webp",
-      "assets/products/pastel-beaded-phone-charm/extra/02_extra.webp",
-      "assets/products/pastel-beaded-phone-charm/extra/03_extra.webp"
+      "assets/products/pastel-beaded-phone-charm/pastel-rainbow/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -6913,7 +5951,8 @@
         "images": [
           "assets/products/pastel-beaded-phone-charm/pastel-rainbow/01_packshot.webp"
         ],
-        "value": "#FBCFE8"
+        "value": "#FBCFE8",
+        "showcase": []
       }
     ],
     "models": [],
@@ -7001,7 +6040,8 @@
     ],
     "alias_handles": [
       "pastel-beaded-phone-charm-✨🌸"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870558036266",
@@ -7029,13 +6069,7 @@
     "tags": [],
     "primary_image": "assets/products/crystal-beaded-phone-charm/crystal-glass/01_packshot.webp",
     "images": [
-      "assets/products/crystal-beaded-phone-charm/crystal-glass/01_packshot.webp",
-      "assets/products/crystal-beaded-phone-charm/extra/01_extra.webp",
-      "assets/products/crystal-beaded-phone-charm/extra/02_extra.webp",
-      "assets/products/crystal-beaded-phone-charm/extra/03_extra.webp",
-      "assets/products/crystal-beaded-phone-charm/extra/04_extra.webp",
-      "assets/products/crystal-beaded-phone-charm/extra/05_extra.webp",
-      "assets/products/crystal-beaded-phone-charm/extra/06_extra.webp"
+      "assets/products/crystal-beaded-phone-charm/crystal-glass/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -7046,7 +6080,8 @@
         "images": [
           "assets/products/crystal-beaded-phone-charm/crystal-glass/01_packshot.webp"
         ],
-        "value": "#E0E7FF"
+        "value": "#E0E7FF",
+        "showcase": []
       }
     ],
     "models": [],
@@ -7134,7 +6169,8 @@
     ],
     "alias_handles": [
       "crystal-beaded-phone-charm-✨"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870555054378",
@@ -7162,10 +6198,7 @@
     "tags": [],
     "primary_image": "assets/products/pink-beaded-heart-phone-charm/blush-pink/01_packshot.webp",
     "images": [
-      "assets/products/pink-beaded-heart-phone-charm/blush-pink/01_packshot.webp",
-      "assets/products/pink-beaded-heart-phone-charm/extra/01_extra.webp",
-      "assets/products/pink-beaded-heart-phone-charm/extra/02_extra.webp",
-      "assets/products/pink-beaded-heart-phone-charm/extra/03_extra.webp"
+      "assets/products/pink-beaded-heart-phone-charm/blush-pink/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -7176,7 +6209,8 @@
         "images": [
           "assets/products/pink-beaded-heart-phone-charm/blush-pink/01_packshot.webp"
         ],
-        "value": "#F472B6"
+        "value": "#F472B6",
+        "showcase": []
       }
     ],
     "models": [],
@@ -7264,7 +6298,8 @@
     ],
     "alias_handles": [
       "pink-beaded-heart-phone-charm-🎀💖"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870554038570",
@@ -7292,10 +6327,7 @@
     "tags": [],
     "primary_image": "assets/products/ice-cream-sprinkle-iphone-charger-case-set/strawberry-pink/01_packshot.webp",
     "images": [
-      "assets/products/ice-cream-sprinkle-iphone-charger-case-set/strawberry-pink/01_packshot.webp",
-      "assets/products/ice-cream-sprinkle-iphone-charger-case-set/extra/01_extra.webp",
-      "assets/products/ice-cream-sprinkle-iphone-charger-case-set/extra/02_extra.webp",
-      "assets/products/ice-cream-sprinkle-iphone-charger-case-set/extra/03_extra.webp"
+      "assets/products/ice-cream-sprinkle-iphone-charger-case-set/strawberry-pink/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -7306,7 +6338,8 @@
         "images": [
           "assets/products/ice-cream-sprinkle-iphone-charger-case-set/strawberry-pink/01_packshot.webp"
         ],
-        "value": "#F472B6"
+        "value": "#F472B6",
+        "showcase": []
       }
     ],
     "models": [],
@@ -7394,7 +6427,8 @@
     ],
     "alias_handles": [
       "ice-cream-sprinkle-iphone-charger-case-set-🍦✨"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870550761770",
@@ -7422,10 +6456,7 @@
     "tags": [],
     "primary_image": "assets/products/bow-pearl-iphone-charger-case-set/pearl-white/01_packshot.webp",
     "images": [
-      "assets/products/bow-pearl-iphone-charger-case-set/pearl-white/01_packshot.webp",
-      "assets/products/bow-pearl-iphone-charger-case-set/extra/01_extra.webp",
-      "assets/products/bow-pearl-iphone-charger-case-set/extra/02_extra.webp",
-      "assets/products/bow-pearl-iphone-charger-case-set/extra/03_extra.webp"
+      "assets/products/bow-pearl-iphone-charger-case-set/pearl-white/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -7436,7 +6467,8 @@
         "images": [
           "assets/products/bow-pearl-iphone-charger-case-set/pearl-white/01_packshot.webp"
         ],
-        "value": "#FDF4FF"
+        "value": "#FDF4FF",
+        "showcase": []
       }
     ],
     "models": [],
@@ -7524,7 +6556,8 @@
     ],
     "alias_handles": [
       "bow-pearl-iphone-charger-case-set-✨🎀"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870548533546",
@@ -7551,14 +6584,7 @@
     "tags": [],
     "primary_image": "assets/products/heart-iphone-charger-case-set-with-matching-cable/yellow/01_packshot.webp",
     "images": [
-      "assets/products/heart-iphone-charger-case-set-with-matching-cable/yellow/01_packshot.webp",
-      "assets/products/heart-iphone-charger-case-set-with-matching-cable/violet/01_packshot.webp",
-      "assets/products/heart-iphone-charger-case-set-with-matching-cable/black/01_packshot.webp",
-      "assets/products/heart-iphone-charger-case-set-with-matching-cable/green/01_packshot.webp",
-      "assets/products/heart-iphone-charger-case-set-with-matching-cable/blue/01_packshot.webp",
-      "assets/products/heart-iphone-charger-case-set-with-matching-cable/pink/01_packshot.webp",
-      "assets/products/heart-iphone-charger-case-set-with-matching-cable/extra/01_extra.webp",
-      "assets/products/heart-iphone-charger-case-set-with-matching-cable/extra/02_extra.webp"
+      "assets/products/heart-iphone-charger-case-set-with-matching-cable/yellow/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -7570,57 +6596,8 @@
         "images": [
           "assets/products/heart-iphone-charger-case-set-with-matching-cable/yellow/01_packshot.webp"
         ],
-        "value": "#EAB308"
-      },
-      {
-        "name": "Violet",
-        "hex": "#7C3AED",
-        "price": 499,
-        "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable/violet/01_packshot.webp",
-        "images": [
-          "assets/products/heart-iphone-charger-case-set-with-matching-cable/violet/01_packshot.webp"
-        ],
-        "value": "#7C3AED"
-      },
-      {
-        "name": "Black",
-        "hex": "#18181B",
-        "price": 499,
-        "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable/black/01_packshot.webp",
-        "images": [
-          "assets/products/heart-iphone-charger-case-set-with-matching-cable/black/01_packshot.webp"
-        ],
-        "value": "#18181B"
-      },
-      {
-        "name": "Green",
-        "hex": "#16A34A",
-        "price": 499,
-        "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable/green/01_packshot.webp",
-        "images": [
-          "assets/products/heart-iphone-charger-case-set-with-matching-cable/green/01_packshot.webp"
-        ],
-        "value": "#16A34A"
-      },
-      {
-        "name": "Blue",
-        "hex": "#2563EB",
-        "price": 499,
-        "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable/blue/01_packshot.webp",
-        "images": [
-          "assets/products/heart-iphone-charger-case-set-with-matching-cable/blue/01_packshot.webp"
-        ],
-        "value": "#2563EB"
-      },
-      {
-        "name": "Pink",
-        "hex": "#EC4899",
-        "price": 499,
-        "image": "assets/products/heart-iphone-charger-case-set-with-matching-cable/pink/01_packshot.webp",
-        "images": [
-          "assets/products/heart-iphone-charger-case-set-with-matching-cable/pink/01_packshot.webp"
-        ],
-        "value": "#EC4899"
+        "value": "#EAB308",
+        "showcase": []
       }
     ],
     "models": [],
@@ -7713,7 +6690,8 @@
     ],
     "alias_handles": [
       "heart-iphone-charger-case-set-with-matching-cable-💖✨"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870544142634",
@@ -7740,10 +6718,7 @@
     "tags": [],
     "primary_image": "assets/products/glitter-bow-iphone-charger-case/rose-gold/01_packshot.webp",
     "images": [
-      "assets/products/glitter-bow-iphone-charger-case/rose-gold/01_packshot.webp",
-      "assets/products/glitter-bow-iphone-charger-case/extra/01_extra.webp",
-      "assets/products/glitter-bow-iphone-charger-case/extra/02_extra.webp",
-      "assets/products/glitter-bow-iphone-charger-case/extra/03_extra.webp"
+      "assets/products/glitter-bow-iphone-charger-case/rose-gold/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -7754,7 +6729,8 @@
         "images": [
           "assets/products/glitter-bow-iphone-charger-case/rose-gold/01_packshot.webp"
         ],
-        "value": "#FDA4AF"
+        "value": "#FDA4AF",
+        "showcase": []
       }
     ],
     "models": [],
@@ -7842,7 +6818,8 @@
     ],
     "alias_handles": [
       "glitter-bow-iphone-charger-case-✨🎀"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870520320298",
@@ -7869,11 +6846,7 @@
     "tags": [],
     "primary_image": "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp",
     "images": [
-      "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp",
-      "assets/products/metallic-coil-iphone-charger-case/bloom-edition/02_lifestyle.webp",
-      "assets/products/metallic-coil-iphone-charger-case/extra/01_extra.webp",
-      "assets/products/metallic-coil-iphone-charger-case/extra/02_extra.webp",
-      "assets/products/metallic-coil-iphone-charger-case/extra/03_extra.webp"
+      "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -7883,10 +6856,10 @@
         "price": 499,
         "image": "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp",
         "images": [
-          "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp",
-          "assets/products/metallic-coil-iphone-charger-case/bloom-edition/02_lifestyle.webp"
+          "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp"
         ],
-        "value": "#E19975"
+        "value": "#E19975",
+        "showcase": []
       }
     ],
     "models": [],
@@ -7974,7 +6947,8 @@
     ],
     "alias_handles": [
       "metallic-coil-iphone-charger-case⚡✨"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870514487594",
@@ -8001,10 +6975,7 @@
     "tags": [],
     "primary_image": "assets/products/blue-gingham-iphone-charger-case/sky-blue/01_packshot.webp",
     "images": [
-      "assets/products/blue-gingham-iphone-charger-case/sky-blue/01_packshot.webp",
-      "assets/products/blue-gingham-iphone-charger-case/extra/01_extra.webp",
-      "assets/products/blue-gingham-iphone-charger-case/extra/02_extra.webp",
-      "assets/products/blue-gingham-iphone-charger-case/extra/03_extra.webp"
+      "assets/products/blue-gingham-iphone-charger-case/sky-blue/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -8015,7 +6986,8 @@
         "images": [
           "assets/products/blue-gingham-iphone-charger-case/sky-blue/01_packshot.webp"
         ],
-        "value": "#7DD3FC"
+        "value": "#7DD3FC",
+        "showcase": []
       }
     ],
     "models": [],
@@ -8103,7 +7075,8 @@
     ],
     "alias_handles": [
       "blue-gingham-iphone-charger-case✨🔌"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870500364586",
@@ -8131,12 +7104,7 @@
     "tags": [],
     "primary_image": "assets/products/labubu-airpods-case/red/01_packshot.webp",
     "images": [
-      "assets/products/labubu-airpods-case/red/01_packshot.webp",
-      "assets/products/labubu-airpods-case/brown/01_packshot.webp",
-      "assets/products/labubu-airpods-case/brown/02_lifestyle.webp",
-      "assets/products/labubu-airpods-case/extra/01_extra.webp",
-      "assets/products/labubu-airpods-case/extra/02_extra.webp",
-      "assets/products/labubu-airpods-case/extra/03_extra.webp"
+      "assets/products/labubu-airpods-case/red/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -8148,18 +7116,8 @@
         "images": [
           "assets/products/labubu-airpods-case/red/01_packshot.webp"
         ],
-        "value": "#DC2626"
-      },
-      {
-        "name": "Brown",
-        "hex": "#854D0E",
-        "price": 599,
-        "image": "assets/products/labubu-airpods-case/brown/01_packshot.webp",
-        "images": [
-          "assets/products/labubu-airpods-case/brown/01_packshot.webp",
-          "assets/products/labubu-airpods-case/brown/02_lifestyle.webp"
-        ],
-        "value": "#854D0E"
+        "value": "#DC2626",
+        "showcase": []
       }
     ],
     "models": [
@@ -8268,7 +7226,8 @@
     ],
     "alias_handles": [
       "labubu-airpods-case"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870484341034",
@@ -8294,16 +7253,7 @@
     "tags": [],
     "primary_image": "assets/products/silicone-airpods-cases-with-rope-strap/mocha-brown/01_packshot.webp",
     "images": [
-      "assets/products/silicone-airpods-cases-with-rope-strap/mocha-brown/01_packshot.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/caramel-tan/01_packshot.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/caramel-tan/02_lifestyle.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/blush-pink/01_packshot.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/sunshine-yellow/01_packshot.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/sunshine-yellow/02_lifestyle.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/aqua-teal/01_packshot.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/candy-pink/01_packshot.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/extra/02_extra.webp",
-      "assets/products/silicone-airpods-cases-with-rope-strap/extra/03_extra.webp"
+      "assets/products/silicone-airpods-cases-with-rope-strap/mocha-brown/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -8315,49 +7265,8 @@
         "images": [
           "assets/products/silicone-airpods-cases-with-rope-strap/mocha-brown/01_packshot.webp"
         ],
-        "value": "#78350F"
-      },
-      {
-        "name": "Caramel Tan",
-        "hex": "#92400E",
-        "price": 599,
-        "image": "assets/products/silicone-airpods-cases-with-rope-strap/caramel-tan/01_packshot.webp",
-        "images": [
-          "assets/products/silicone-airpods-cases-with-rope-strap/caramel-tan/01_packshot.webp",
-          "assets/products/silicone-airpods-cases-with-rope-strap/caramel-tan/02_lifestyle.webp"
-        ],
-        "value": "#92400E"
-      },
-      {
-        "name": "Blush Pink",
-        "hex": "#F472B6",
-        "price": 599,
-        "image": "assets/products/silicone-airpods-cases-with-rope-strap/blush-pink/01_packshot.webp",
-        "images": [
-          "assets/products/silicone-airpods-cases-with-rope-strap/blush-pink/01_packshot.webp"
-        ],
-        "value": "#F472B6"
-      },
-      {
-        "name": "Sunshine Yellow",
-        "hex": "#FACC15",
-        "price": 599,
-        "image": "assets/products/silicone-airpods-cases-with-rope-strap/sunshine-yellow/01_packshot.webp",
-        "images": [
-          "assets/products/silicone-airpods-cases-with-rope-strap/sunshine-yellow/01_packshot.webp",
-          "assets/products/silicone-airpods-cases-with-rope-strap/sunshine-yellow/02_lifestyle.webp"
-        ],
-        "value": "#FACC15"
-      },
-      {
-        "name": "Candy Pink",
-        "hex": "#FDA4AF",
-        "price": 599,
-        "image": "assets/products/silicone-airpods-cases-with-rope-strap/candy-pink/01_packshot.webp",
-        "images": [
-          "assets/products/silicone-airpods-cases-with-rope-strap/candy-pink/01_packshot.webp"
-        ],
-        "value": "#FDA4AF"
+        "value": "#78350F",
+        "showcase": []
       }
     ],
     "models": [
@@ -8467,7 +7376,8 @@
     ],
     "alias_handles": [
       "title-butterfly-charm-airpods-case-✨-copy"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870479524138",
@@ -8495,14 +7405,7 @@
     "tags": [],
     "primary_image": "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp",
     "images": [
-      "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp",
-      "assets/products/butterfly-charm-airpods-case/pink/02_lifestyle.webp",
-      "assets/products/butterfly-charm-airpods-case/blue/01_packshot.webp",
-      "assets/products/butterfly-charm-airpods-case/blue/02_lifestyle.webp",
-      "assets/products/butterfly-charm-airpods-case/extra/01_extra.webp",
-      "assets/products/butterfly-charm-airpods-case/extra/02_extra.webp",
-      "assets/products/butterfly-charm-airpods-case/extra/03_extra.webp",
-      "assets/products/butterfly-charm-airpods-case/extra/04_extra.webp"
+      "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -8512,21 +7415,10 @@
         "price": 549,
         "image": "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp",
         "images": [
-          "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp",
-          "assets/products/butterfly-charm-airpods-case/pink/02_lifestyle.webp"
+          "assets/products/butterfly-charm-airpods-case/pink/01_packshot.webp"
         ],
-        "value": "#EC4899"
-      },
-      {
-        "name": "Blue",
-        "hex": "#2563EB",
-        "price": 549,
-        "image": "assets/products/butterfly-charm-airpods-case/blue/01_packshot.webp",
-        "images": [
-          "assets/products/butterfly-charm-airpods-case/blue/01_packshot.webp",
-          "assets/products/butterfly-charm-airpods-case/blue/02_lifestyle.webp"
-        ],
-        "value": "#2563EB"
+        "value": "#EC4899",
+        "showcase": []
       }
     ],
     "models": [
@@ -8632,7 +7524,8 @@
     ],
     "alias_handles": [
       "pearl-charm-bow-airpods-cases-🎀✨-copy"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870479425834",
@@ -8660,13 +7553,7 @@
     "tags": [],
     "primary_image": "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp",
     "images": [
-      "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp",
-      "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/02_lifestyle.webp",
-      "assets/products/pearl-charm-bow-airpods-cases/classic-white/01_packshot.webp",
-      "assets/products/pearl-charm-bow-airpods-cases/extra/01_extra.webp",
-      "assets/products/pearl-charm-bow-airpods-cases/extra/02_extra.webp",
-      "assets/products/pearl-charm-bow-airpods-cases/extra/03_extra.webp",
-      "assets/products/pearl-charm-bow-airpods-cases/extra/04_extra.webp"
+      "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -8676,20 +7563,10 @@
         "price": 549,
         "image": "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp",
         "images": [
-          "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp",
-          "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/02_lifestyle.webp"
+          "assets/products/pearl-charm-bow-airpods-cases/sweet-pink/01_packshot.webp"
         ],
-        "value": "#FBCFE8"
-      },
-      {
-        "name": "Classic White",
-        "hex": "#F1F5F9",
-        "price": 549,
-        "image": "assets/products/pearl-charm-bow-airpods-cases/classic-white/01_packshot.webp",
-        "images": [
-          "assets/products/pearl-charm-bow-airpods-cases/classic-white/01_packshot.webp"
-        ],
-        "value": "#F1F5F9"
+        "value": "#FBCFE8",
+        "showcase": []
       }
     ],
     "models": [
@@ -8799,7 +7676,8 @@
     ],
     "alias_ids": [
       "9870479524138"
-    ]
+    ],
+    "showcase": []
   },
   {
     "id": "9870469464362",
@@ -11012,22 +9890,7 @@
     ],
     "primary_image": "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp",
     "images": [
-      "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp",
-      "assets/products/silicone-suction-phone-grip-pad/violet/01_packshot.webp",
-      "assets/products/silicone-suction-phone-grip-pad/black/01_packshot.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/01_model.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/02_angle.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/03_quality.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/04_feature.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/05_marketing.webp",
-      "assets/products/silicone-suction-phone-grip-pad/orange/02_lifestyle.webp",
-      "assets/products/silicone-suction-phone-grip-pad/violet/02_lifestyle.webp",
-      "assets/products/silicone-suction-phone-grip-pad/black/02_lifestyle.webp",
-      "assets/products/silicone-suction-phone-grip-pad/extra/01_extra.webp",
-      "assets/products/silicone-suction-phone-grip-pad/extra/02_extra.webp",
-      "assets/products/silicone-suction-phone-grip-pad/extra/03_extra.webp",
-      "assets/products/silicone-suction-phone-grip-pad/extra/04_extra.webp",
-      "assets/products/silicone-suction-phone-grip-pad/extra/05_extra.webp"
+      "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -11037,32 +9900,10 @@
         "price": 149,
         "image": "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp",
         "images": [
-          "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp",
-          "assets/products/silicone-suction-phone-grip-pad/orange/02_lifestyle.webp"
+          "assets/products/silicone-suction-phone-grip-pad/orange/01_packshot.webp"
         ],
-        "value": "#F97316"
-      },
-      {
-        "name": "Violet",
-        "hex": "#7C3AED",
-        "price": 149,
-        "image": "assets/products/silicone-suction-phone-grip-pad/violet/01_packshot.webp",
-        "images": [
-          "assets/products/silicone-suction-phone-grip-pad/violet/01_packshot.webp",
-          "assets/products/silicone-suction-phone-grip-pad/violet/02_lifestyle.webp"
-        ],
-        "value": "#7C3AED"
-      },
-      {
-        "name": "Black",
-        "hex": "#18181B",
-        "price": 149,
-        "image": "assets/products/silicone-suction-phone-grip-pad/black/01_packshot.webp",
-        "images": [
-          "assets/products/silicone-suction-phone-grip-pad/black/01_packshot.webp",
-          "assets/products/silicone-suction-phone-grip-pad/black/02_lifestyle.webp"
-        ],
-        "value": "#18181B"
+        "value": "#F97316",
+        "showcase": []
       }
     ],
     "models": [],
@@ -11150,13 +9991,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/silicone-suction-phone-grip-pad/showcase/01_model.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/02_angle.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/03_quality.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/04_feature.webp",
-      "assets/products/silicone-suction-phone-grip-pad/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9854428905770",
@@ -11360,20 +10195,7 @@
     "tags": [],
     "primary_image": "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp",
     "images": [
-      "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp",
-      "assets/products/magsafe-wallet-with-kickstand/dark-blue/01_packshot.webp",
-      "assets/products/magsafe-wallet-with-kickstand/violet/01_packshot.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/01_model.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/02_angle.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/03_quality.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/04_feature.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/05_marketing.webp",
-      "assets/products/magsafe-wallet-with-kickstand/violet/02_lifestyle.webp",
-      "assets/products/magsafe-wallet-with-kickstand/extra/01_extra.webp",
-      "assets/products/magsafe-wallet-with-kickstand/extra/02_extra.webp",
-      "assets/products/magsafe-wallet-with-kickstand/extra/03_extra.webp",
-      "assets/products/magsafe-wallet-with-kickstand/extra/04_extra.webp",
-      "assets/products/magsafe-wallet-with-kickstand/extra/05_extra.webp"
+      "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -11385,28 +10207,8 @@
         "images": [
           "assets/products/magsafe-wallet-with-kickstand/black/01_packshot.webp"
         ],
-        "value": "#18181B"
-      },
-      {
-        "name": "Dark Blue",
-        "hex": "#1E3A8A",
-        "price": 1099,
-        "image": "assets/products/magsafe-wallet-with-kickstand/dark-blue/01_packshot.webp",
-        "images": [
-          "assets/products/magsafe-wallet-with-kickstand/dark-blue/01_packshot.webp"
-        ],
-        "value": "#1E3A8A"
-      },
-      {
-        "name": "Violet",
-        "hex": "#7C3AED",
-        "price": 1099,
-        "image": "assets/products/magsafe-wallet-with-kickstand/violet/01_packshot.webp",
-        "images": [
-          "assets/products/magsafe-wallet-with-kickstand/violet/01_packshot.webp",
-          "assets/products/magsafe-wallet-with-kickstand/violet/02_lifestyle.webp"
-        ],
-        "value": "#7C3AED"
+        "value": "#18181B",
+        "showcase": []
       }
     ],
     "models": [],
@@ -11496,13 +10298,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/magsafe-wallet-with-kickstand/showcase/01_model.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/02_angle.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/03_quality.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/04_feature.webp",
-      "assets/products/magsafe-wallet-with-kickstand/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9853944529194",
@@ -11530,21 +10326,7 @@
     "tags": [],
     "primary_image": "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp",
     "images": [
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/01_packshot.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/black/01_packshot.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/01_model.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/02_angle.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/03_quality.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/04_feature.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/05_marketing.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/02_lifestyle.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/02_lifestyle.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/01_extra.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/02_extra.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/03_extra.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/04_extra.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/extra/05_extra.webp"
+      "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -11554,31 +10336,10 @@
         "price": 999,
         "image": "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp",
         "images": [
-          "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp",
-          "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/02_lifestyle.webp"
+          "assets/products/magsafe-leather-card-holder-snap-on-wallet/orange/01_packshot.webp"
         ],
-        "value": "#F97316"
-      },
-      {
-        "name": "Dark Blue",
-        "hex": "#1E3A8A",
-        "price": 999,
-        "image": "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/01_packshot.webp",
-        "images": [
-          "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/01_packshot.webp",
-          "assets/products/magsafe-leather-card-holder-snap-on-wallet/dark-blue/02_lifestyle.webp"
-        ],
-        "value": "#1E3A8A"
-      },
-      {
-        "name": "Black",
-        "hex": "#18181B",
-        "price": 999,
-        "image": "assets/products/magsafe-leather-card-holder-snap-on-wallet/black/01_packshot.webp",
-        "images": [
-          "assets/products/magsafe-leather-card-holder-snap-on-wallet/black/01_packshot.webp"
-        ],
-        "value": "#18181B"
+        "value": "#F97316",
+        "showcase": []
       }
     ],
     "models": [],
@@ -11670,13 +10431,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/01_model.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/02_angle.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/03_quality.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/04_feature.webp",
-      "assets/products/magsafe-leather-card-holder-snap-on-wallet/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9853542105386",
@@ -11705,14 +10460,7 @@
     "tags": [],
     "primary_image": "assets/products/magsafe-wireless-charger-usb-c/pure-white/01_packshot.webp",
     "images": [
-      "assets/products/magsafe-wireless-charger-usb-c/pure-white/01_packshot.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/01_model.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/02_angle.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/03_quality.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/04_feature.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/05_marketing.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/extra/01_extra.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/extra/02_extra.webp"
+      "assets/products/magsafe-wireless-charger-usb-c/pure-white/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -11723,7 +10471,8 @@
         "images": [
           "assets/products/magsafe-wireless-charger-usb-c/pure-white/01_packshot.webp"
         ],
-        "value": "#F8FAFC"
+        "value": "#F8FAFC",
+        "showcase": []
       }
     ],
     "models": [],
@@ -11809,13 +10558,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/01_model.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/02_angle.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/03_quality.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/04_feature.webp",
-      "assets/products/magsafe-wireless-charger-usb-c/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9853490954538",
@@ -12512,13 +11255,7 @@
     "tags": [],
     "primary_image": "assets/products/39w-dual-usb-car-charger/space-grey/01_packshot.webp",
     "images": [
-      "assets/products/39w-dual-usb-car-charger/space-grey/01_packshot.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/01_model.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/02_angle.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/03_quality.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/04_feature.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/05_marketing.webp",
-      "assets/products/39w-dual-usb-car-charger/extra/01_extra.webp"
+      "assets/products/39w-dual-usb-car-charger/space-grey/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -12529,7 +11266,8 @@
         "images": [
           "assets/products/39w-dual-usb-car-charger/space-grey/01_packshot.webp"
         ],
-        "value": "#374151"
+        "value": "#374151",
+        "showcase": []
       }
     ],
     "models": [],
@@ -12615,13 +11353,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/39w-dual-usb-car-charger/showcase/01_model.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/02_angle.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/03_quality.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/04_feature.webp",
-      "assets/products/39w-dual-usb-car-charger/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9851856716074",
@@ -12650,13 +11382,7 @@
     "tags": [],
     "primary_image": "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp",
     "images": [
-      "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/01_model.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/02_angle.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/03_quality.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/04_feature.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/05_marketing.webp",
-      "assets/products/100w-mini-alloy-car-charger/extra/01_extra.webp"
+      "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -12667,7 +11393,8 @@
         "images": [
           "assets/products/100w-mini-alloy-car-charger/titanium-black/01_packshot.webp"
         ],
-        "value": "#111827"
+        "value": "#111827",
+        "showcase": []
       }
     ],
     "models": [],
@@ -12753,13 +11480,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/100w-mini-alloy-car-charger/showcase/01_model.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/02_angle.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/03_quality.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/04_feature.webp",
-      "assets/products/100w-mini-alloy-car-charger/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9851843182890",
@@ -12787,16 +11508,7 @@
     "tags": [],
     "primary_image": "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp",
     "images": [
-      "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/01_model.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/02_angle.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/03_quality.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/04_feature.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/05_marketing.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/extra/01_extra.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/extra/02_extra.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/extra/03_extra.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/extra/04_extra.webp"
+      "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -12807,7 +11519,8 @@
         "images": [
           "assets/products/foldable-magnetic-vacuum-holder/metallic-silver/01_packshot.webp"
         ],
-        "value": "#CBD5E1"
+        "value": "#CBD5E1",
+        "showcase": []
       }
     ],
     "models": [],
@@ -12893,13 +11606,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/01_model.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/02_angle.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/03_quality.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/04_feature.webp",
-      "assets/products/foldable-magnetic-vacuum-holder/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9851840495914",
@@ -12927,13 +11634,7 @@
     "tags": [],
     "primary_image": "assets/products/3-in-1-wireless-charger-station/matte-black/01_packshot.webp",
     "images": [
-      "assets/products/3-in-1-wireless-charger-station/matte-black/01_packshot.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/01_model.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/02_angle.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/03_quality.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/04_feature.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/05_marketing.webp",
-      "assets/products/3-in-1-wireless-charger-station/extra/01_extra.webp"
+      "assets/products/3-in-1-wireless-charger-station/matte-black/01_packshot.webp"
     ],
     "has_colors": true,
     "colors": [
@@ -12944,7 +11645,8 @@
         "images": [
           "assets/products/3-in-1-wireless-charger-station/matte-black/01_packshot.webp"
         ],
-        "value": "#1F2937"
+        "value": "#1F2937",
+        "showcase": []
       }
     ],
     "models": [],
@@ -13030,13 +11732,7 @@
         ]
       }
     ],
-    "showcase": [
-      "assets/products/3-in-1-wireless-charger-station/showcase/01_model.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/02_angle.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/03_quality.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/04_feature.webp",
-      "assets/products/3-in-1-wireless-charger-station/showcase/05_marketing.webp"
-    ]
+    "showcase": []
   },
   {
     "id": "9848506057002",

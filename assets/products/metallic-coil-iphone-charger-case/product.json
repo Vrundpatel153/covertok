@@ -23,24 +23,20 @@
   "tags": [],
   "primary_image": "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp",
   "images": [
-    "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp",
-    "assets/products/metallic-coil-iphone-charger-case/bloom-edition/02_lifestyle.png",
-    "assets/products/metallic-coil-iphone-charger-case/extra/01_extra.webp",
-    "assets/products/metallic-coil-iphone-charger-case/extra/02_extra.webp",
-    "assets/products/metallic-coil-iphone-charger-case/extra/03_extra.webp"
+    "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp"
   ],
   "has_colors": true,
   "colors": [
     {
       "name": "Bloom Edition",
       "hex": "#E19975",
-      "price": 499.0,
+      "price": 499,
       "image": "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp",
       "images": [
-        "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp",
-        "assets/products/metallic-coil-iphone-charger-case/bloom-edition/02_lifestyle.png"
+        "assets/products/metallic-coil-iphone-charger-case/bloom-edition/01_packshot.webp"
       ],
-      "value": "#E19975"
+      "value": "#E19975",
+      "showcase": []
     }
   ],
   "models": [],
@@ -163,5 +159,6 @@
   ],
   "alias_handles": [
     "metallic-coil-iphone-charger-case⚡✨"
-  ]
+  ],
+  "showcase": []
 }
