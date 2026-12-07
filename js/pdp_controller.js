@@ -4,7 +4,7 @@
  * and handles the strict multi-color image-window swap while keeping title and description constant.
  * Tailors option visibility (models, finishes, specs) dynamically by product category.
  */
-(function() {
+(function () {
   let currentProduct = null;
   let selectedColor = null;
   let selectedModel = null;
@@ -67,14 +67,14 @@
     if (currentProduct && currentProduct.handle && window.history && window.history.replaceState) {
       try {
         const isPathStyle = window.location.pathname.startsWith('/products/');
-        let cleanUrl = isPathStyle 
+        let cleanUrl = isPathStyle
           ? `/products/${currentProduct.handle}`
           : `product.html?handle=${currentProduct.handle}`;
         if (targetAliasColor) {
           cleanUrl += `&color=${encodeURIComponent(targetAliasColor)}`;
         }
         window.history.replaceState({ id: currentProduct.id, handle: currentProduct.handle }, '', cleanUrl);
-      } catch(e) {}
+      } catch (e) { }
     }
 
     setupImageFallbacks();
@@ -90,7 +90,7 @@
 
   // Universal Global Image Error Fallback Handler
   function setupImageFallbacks() {
-    window.addEventListener('error', function(e) {
+    window.addEventListener('error', function (e) {
       if (e.target && e.target.tagName === 'IMG') {
         const img = e.target;
         const currentSrc = img.getAttribute('src') || '';
@@ -184,10 +184,10 @@
         if (targetProd) {
           switcher.querySelectorAll('.pdp-switch-pill').forEach(b => b.classList.remove('active'));
           btn.classList.add('active');
-          
+
           // Update URL
           const isPathStyle = window.location.pathname.startsWith('/products/');
-          const cleanUrl = isPathStyle 
+          const cleanUrl = isPathStyle
             ? `/products/${targetProd.handle}`
             : `product.html?handle=${targetProd.handle}`;
           window.history.pushState({ id: targetProd.id, handle: targetProd.handle }, '', cleanUrl);
@@ -239,8 +239,8 @@
       }
       if (brandTag) {
         const cat = (product.category_name || '').toUpperCase();
-        const displayTag = (cat === 'OTHER ACCESSORIES' || cat === 'OTHER-ACCESSORIES') 
-          ? 'TECH ESSENTIALS' 
+        const displayTag = (cat === 'OTHER ACCESSORIES' || cat === 'OTHER-ACCESSORIES')
+          ? 'TECH ESSENTIALS'
           : (cat || 'COVERTOK');
         brandTag.textContent = `${displayTag} • COVERTOK ORIGINAL`;
       }
@@ -266,15 +266,15 @@
     const ratingCountEl = document.querySelector('.pdp-review-count');
     if (ratingCountEl) {
       const starsEl = document.querySelector('.pdp-rating-row .pdp-stars');
-    if (starsEl) {
-      const starSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
-      starsEl.innerHTML = starSvg.repeat(5);
-    }
-    const scoreBigEl = document.getElementById('reviewBigScore');
-    if (scoreBigEl) {
-      scoreBigEl.textContent = (product.rating || 4.9).toFixed(1);
-    }
-    ratingCountEl.textContent = `(${product.reviews_count.toLocaleString()} Verified Reviews)`;
+      if (starsEl) {
+        const starSvg = '<svg width="14" height="14" viewBox="0 0 24 24" fill="#F59E0B" stroke="#F59E0B" stroke-width="1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>';
+        starsEl.innerHTML = starSvg.repeat(5);
+      }
+      const scoreBigEl = document.getElementById('reviewBigScore');
+      if (scoreBigEl) {
+        scoreBigEl.textContent = (product.rating || 4.9).toFixed(1);
+      }
+      ratingCountEl.textContent = `(${product.reviews_count.toLocaleString()} Verified Reviews)`;
     }
 
     // 2A. Dynamic Trust Badge: 10ft Drop Protection for mobile covers, Precision Fit for other accessories
@@ -289,8 +289,8 @@
         cat === 'iphone-cases' || cat === 'womens-cover' || cat === 'mens-cover' ||
         catName === 'iphone covers' || catName === 'women' || catName === 'men' ||
         ((title.includes('phone case') || title.includes('case with')) &&
-         !title.includes('airpod') && !title.includes('charger') && !title.includes('watch') &&
-         !title.includes('strap') && !title.includes('mount') && !title.includes('stand') && !title.includes('glass'))
+          !title.includes('airpod') && !title.includes('charger') && !title.includes('watch') &&
+          !title.includes('strap') && !title.includes('mount') && !title.includes('stand') && !title.includes('glass'))
       );
 
       if (isMobileCover) {
@@ -412,7 +412,7 @@
           }
         });
       } catch (e) { /* keep fallback html */ }
-      
+
       // Reset collapsed state on product load
       if (overviewWrap) {
         overviewWrap.classList.remove('expanded');
@@ -540,7 +540,7 @@
     const finalSrc = bustUrl(src);
 
     if (mainImg) {
-      mainImg.onerror = function() {
+      mainImg.onerror = function () {
         if (this.src.split('?')[0].endsWith('.webp')) {
           this.src = this.src.replace(/\.webp(\?|$)/, '.png$1');
         } else if (currentProduct && currentProduct.primary_image && this.src !== currentProduct.primary_image) {
@@ -561,7 +561,7 @@
     }
 
     if (stickyThumb) {
-      stickyThumb.onerror = function() {
+      stickyThumb.onerror = function () {
         if (this.src.split('?')[0].endsWith('.webp')) this.src = this.src.replace(/\.webp(\?|$)/, '.png$1');
       };
       stickyThumb.src = finalSrc;
@@ -766,7 +766,7 @@
           // Strictly isolate gallery to ONLY this chosen color's images
           const colorGallery = getColorGallery(product, selectedColor);
           const firstImg = (colorGallery && colorGallery.length > 0) ? colorGallery[0] : (selectedColor.image || cImg);
-          
+
           updateMainImage(firstImg);
           renderThumbnails(product, firstImg);
           renderVisualShowcase(product, selectedColor);
@@ -1280,7 +1280,7 @@
 
     const syncBundleCartButtons = () => {
       let cart = [];
-      try { cart = JSON.parse(localStorage.getItem('covertok_cart_items_v2') || '[]'); } catch (e) {}
+      try { cart = JSON.parse(localStorage.getItem('covertok_cart_items_v2') || '[]'); } catch (e) { }
       document.querySelectorAll('.bundle-card-add-btn').forEach(btn => {
         const bId = String(btn.getAttribute('data-id') || '');
         const inCart = cart.some(i => String(i.id) === bId);
@@ -1587,11 +1587,11 @@
   function recalculatePrice() {
     if (!currentProduct) return;
 
-    const basePrice = (String(currentProduct.id) === '9888955924778' && selectedCapacityPrice) 
-      ? selectedCapacityPrice 
+    const basePrice = (String(currentProduct.id) === '9888955924778' && selectedCapacityPrice)
+      ? selectedCapacityPrice
       : ((selectedColor && selectedColor.price) ? selectedColor.price : currentProduct.price);
     const origBasePrice = (String(currentProduct.id) === '9888955924778' && selectedCapacityOrig)
-      ? selectedCapacityOrig 
+      ? selectedCapacityOrig
       : (currentProduct.original_price || currentProduct.price);
 
     const addonsSum = selectedAddons.reduce((s, a) => s + a.price, 0);
@@ -1803,7 +1803,7 @@
             cart.push(cartItem);
           }
           localStorage.setItem(CART_KEY, JSON.stringify(cart));
-        } catch(e) {}
+        } catch (e) { }
       }
 
       // Add any selected bundle items
@@ -1977,7 +1977,7 @@
       }
 
       const priceFormatted = `₹${Math.round(p.price).toLocaleString('en-IN')}`;
-      const origPriceFormatted = p.original_price && p.original_price > p.price 
+      const origPriceFormatted = p.original_price && p.original_price > p.price
         ? `₹${Math.round(p.original_price).toLocaleString('en-IN')}`
         : '';
 
@@ -2084,14 +2084,14 @@
             3: parsed[3] || null
           };
         }
-      } catch(e) {}
+      } catch (e) { }
       return { 1: null, 2: null, 3: null };
     }
 
     function saveSlots(slots) {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(slots));
-      } catch(e) {}
+      } catch (e) { }
     }
 
     // Determine if product is eligible for 3-piece combo (strictly items <= ₹799 across eligible categories)
